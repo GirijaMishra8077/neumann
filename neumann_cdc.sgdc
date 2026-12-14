@@ -1,0 +1,26 @@
+# neumann_cdc.sgdc - SpyGlass CDC constraints for neumann_soc (functional mode)
+current_design neumann_soc
+
+# One real clock domain. Period in ns (50 MHz max).
+clock -name clk_i -domain d_core -period 20
+
+# Virtual clock for the outside world (async serial / GPIO inputs).
+clock -name v_ext -domain d_ext -tag v_ext
+
+# Active-low async reset; rst_sync makes it synchronous de-assert inside.
+reset -name rst_ni -value 0
+
+# Functional mode: DFT test enable off.
+set_case_analysis -name test_en_i -value 0
+
+# Async inputs: each one has a 2-flop synchronizer in the RTL
+#   uart_rx_i -> uartPC16550D synchronizer, dbg_rx_i -> uart_rx rx_d/rx_q,
+#   gpio_i    -> gpio_apb synchronizer #(32)
+input -name {uart_rx_i dbg_rx_i gpio_i} -clock v_ext
+
+# SPI / SDC MISO: returned data sampled on the SCK edge that clk_i itself
+# generates (source-synchronous), so treated as clk_i domain.
+input -name {spi_miso_i sdc_miso_i} -clock clk_i
+
+# Static after reset (board strap / tied).
+quasi_static -name {fetch_enable_i}

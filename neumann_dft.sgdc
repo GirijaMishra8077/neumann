@@ -1,0 +1,11 @@
+# neumann_dft.sgdc - SpyGlass DFT (scan-ready) constraints for neumann_soc
+current_design neumann_soc
+
+# Scan / test clock.
+clock -name clk_i -testclock
+
+# Test mode: forces all clock gates open and bypasses the reset synchronizer.
+test_mode -name test_en_i -value 1
+
+# Keep reset inactive during scan shift (rst_ni drives flops directly in test mode).
+test_mode -name rst_ni -value 1 -scanshift
