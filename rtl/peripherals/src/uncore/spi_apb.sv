@@ -101,9 +101,11 @@ module spi_apb import cvw::*; #(parameter cvw_t P) (
   logic        ReceiveFIFOReadInc;
   logic        ReceiveFIFOFull, ReceiveFIFOEmpty;
 
-  /* verilator lint_off UNDRIVEN */
-  logic [2:0]  TransmitWriteWatermarkLevel, ReceiveReadWatermarkLevel; // unused generic FIFO outputs
-  /* verilator lint_on UNDRIVEN */
+  logic [2:0]  TransmitWriteWatermarkLevel, ReceiveReadWatermarkLevel; // unused generic FIFO watermark inputs
+  // Tied off: the TX write-side and RX read-side watermark flags are not used, so their
+  // levels are constant 0 (no floating inputs in lint / synthesis / gate-level sim).
+  assign TransmitWriteWatermarkLevel = 3'b0;
+  assign ReceiveReadWatermarkLevel   = 3'b0;
   logic [7:0]  ReceiveShiftRegEndian;              // Reverses ReceiveShiftReg if Format[2] set (little endian transmission)
 
   // Shift reg signals

@@ -174,6 +174,8 @@ module uncore import cvw::*; #(parameter cvw_t P,
       .PWMIntr, .PWMGPIO);
   end else begin : pwm
     assign PWMIntr = '0; assign PWMGPIO = '0;
+    // APB slot 6 unused: tie off read data / ready so the bridge inputs are not floating
+    assign PRDATA[6] = '0; assign PREADY[6] = 1'b1;
   end
 
   // AHB Read Multiplexer

@@ -5,7 +5,6 @@
 +incdir+rtl/peripherals/config/shared
 +incdir+rtl/core
 
-// ---- CORE-V-Wally subset (package first)
 rtl/peripherals/src/cvw.sv
 rtl/peripherals/src/generic/mux.sv
 rtl/peripherals/src/generic/flop/flop.sv
