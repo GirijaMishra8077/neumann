@@ -1,0 +1,15 @@
+Date Created     : 16-12-2026 11:41:03
+SpyGlass Version : SpyGlass_vW-2024.09-SP2-8
+Project Name     : neumann_lint
+Goal Name        : lint/lint_rtl
+Scenario Name    : default_scenario
+Top              : neumann_soc
+
+Message Summary
+Severity   Non-Waived  Waived
+FATAL           0         0
+ERROR           0         1
+WARNING         3       131
+INFO            3         1
+
+-dashboard_data sync_crossings 

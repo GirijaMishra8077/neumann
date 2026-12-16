@@ -1,0 +1,2863 @@
+<CWD>/home/cdsllab/Neumann/neumann</CWD>
+<ENVVAR>
+	<env name="SHELL">
+		<value>/bin/bash</value>
+	</env>
+	<env name="SESSION_MANAGER">
+		<value>local/unix:@/tmp/.ICE-unix/6329,unix/unix:/tmp/.ICE-unix/6329</value>
+	</env>
+	<env name="LMOD_FAMILY_SYNOPSYS_SPYGLASS_VERSION">
+		<value>W-2024.09-SP2-8</value>
+	</env>
+	<env name="COLORTERM">
+		<value>truecolor</value>
+	</env>
+	<env name="HISTCONTROL">
+		<value>ignoredups</value>
+	</env>
+	<env name="XDG_MENU_PREFIX">
+		<value>gnome-</value>
+	</env>
+	<env name="LMOD_FAMILY_SYNOPSYS_SPYGLASS">
+		<value>synopsys/spyglass</value>
+	</env>
+	<env name="SPYGLASS_ENABLE_SYS_IPC_SERVER">
+		<value>yes</value>
+	</env>
+	<env name="HISTSIZE">
+		<value>1000</value>
+	</env>
+	<env name="HOSTNAME">
+		<value>cdsl18.cdsl.iitbbs.ac.in</value>
+	</env>
+	<env name="SPYGLASS_TCL_SHELL">
+		<value>ok</value>
+	</env>
+	<env name="SPYGLASS_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME</value>
+	</env>
+	<env name="FPATH">
+		<value>/usr/share/lmod/lmod/init/ksh_funcs</value>
+	</env>
+	<env name="SPYGLASS_USE_SNPSMEM">
+		<value>yes</value>
+	</env>
+	<env name="_ModuleTable002_">
+		<value>b3BzeXMvc3B5Z2xhc3MiXSA9IHsKZGVwVCA9IHsKZGVwQSA9IHsKewpzbiA9ICJzeW5vcHN5cy9jb21tb24iLAp2ZXJzaW9uID0gewpraW5kID0gImJvb2wiLAp2YWx1ZSA9IHRydWUsCn0sCn0sCn0sCn0sCmZuID0gIi9jYWQvbW9kdWxlZmlsZXMvc3lub3BzeXMvc3B5Z2xhc3MvVy0yMDI0LjA5LVNQMi04Lmx1YSIsCmZ1bGxOYW1lID0gInN5bm9wc3lzL3NweWdsYXNzL1ctMjAyNC4wOS1TUDItOCIsCmxvYWRPcmRlciA9IDIsCnByb3BUID0ge30sCnN0YWNrRGVwdGggPSAwLApzdGF0dXMgPSAiYWN0aXZlIiwKdXNlck5hbWUgPSAic3lub3BzeXMvc3B5Z2xhc3MvVy0yMDI0LjA5LVNQMi04IiwKd1YgPSAiKncuKnpmaW5hbC0uMDAwMDAyMDI0LjAwMDAwMDAwOS4qc3AuMDAw</value>
+	</env>
+	<env name="GUESTFISH_OUTPUT">
+		<value>\e[0m</value>
+	</env>
+	<env name="SSH_AUTH_SOCK">
+		<value>/run/user/5000/keyring/ssh</value>
+	</env>
+	<env name="__LMOD_REF_COUNT_MODULEPATH">
+		<value>/cad/modulefiles:2;/etc/scl/modulefiles:2;/etc/modulefiles:1;/usr/share/modulefiles:1;/usr/share/modulefiles/Linux:1;/usr/share/modulefiles/Core:1;/usr/share/lmod/lmod/modulefiles/Core:1</value>
+	</env>
+	<env name="SPYGLASS_IPC_SERVER_APP_INFO">
+		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@163</value>
+	</env>
+	<env name="XMODIFIERS">
+		<value>@im=ibus</value>
+	</env>
+	<env name="DESKTOP_SESSION">
+		<value>gnome</value>
+	</env>
+	<env name="LMOD_DIR">
+		<value>/usr/share/lmod/lmod/libexec</value>
+	</env>
+	<env name="SPYGLASS_SPYAUTH_FILE">
+		<value>/tmp/spyAuthFileList4892551797401163</value>
+	</env>
+	<env name="PWD">
+		<value>/home/cdsllab/Neumann/neumann</value>
+	</env>
+	<env name="SPYGLASS_IPC_SERVER_APP_PID">
+		<value>489464</value>
+	</env>
+	<env name="XDG_SESSION_DESKTOP">
+		<value>gnome</value>
+	</env>
+	<env name="LOGNAME">
+		<value>cdsllab</value>
+	</env>
+	<env name="CMD_FILE_PATH">
+		<value>/tmp/cmdfile_489255</value>
+	</env>
+	<env name="XDG_SESSION_TYPE">
+		<value>x11</value>
+	</env>
+	<env name="MODULESHOME">
+		<value>/usr/share/lmod/lmod</value>
+	</env>
+	<env name="SAVE_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+	</env>
+	<env name="MANPATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/power_est/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/morelint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lowpower/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/latch/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/erc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/constraints/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/clock/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/auto-verify/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/help_doc/man:/usr/share/lmod/lmod/share/man:/usr/share/man:</value>
+	</env>
+	<env name="SYSTEMD_EXEC_PID">
+		<value>6346</value>
+	</env>
+	<env name="SG_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME</value>
+	</env>
+	<env name="XAUTHORITY">
+		<value>/run/user/5000/gdm/Xauthority</value>
+	</env>
+	<env name="GUESTFISH_RESTORE">
+		<value>\e[0m</value>
+	</env>
+	<env name="SPYGLASS_LD_PRELOAD">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/libreplacemalloc.so</value>
+	</env>
+	<env name="WINDOWPATH">
+		<value>2</value>
+	</env>
+	<env name="LD_PRELOAD">
+		<value/>
+	</env>
+	<env name="GDM_LANG">
+		<value>en_IN.UTF-8</value>
+	</env>
+	<env name="SPYGLASS_CHECKER_PID_FILE_VAR">
+		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@489255163</value>
+	</env>
+	<env name="__LMOD_REF_COUNT_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:1;/home/cdsllab/.local/bin:1;/home/cdsllab/bin:1;/usr/share/Modules/bin:1;/usr/local/bin:1;/usr/local/sbin:1;/usr/bin:1;/usr/sbin:1</value>
+	</env>
+	<env name="__MODULES_SHARE_MANPATH">
+		<value>:1</value>
+	</env>
+	<env name="HOME">
+		<value>/home/cdsllab</value>
+	</env>
+	<env name="USERNAME">
+		<value>cdsllab</value>
+	</env>
+	<env name="SHLIB_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4:::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4::/usr/lib:/lib</value>
+	</env>
+	<env name="_ModuleTable_Sz_">
+		<value>4</value>
+	</env>
+	<env name="LANG">
+		<value/>
+	</env>
+	<env name="SAVE_CATALOG">
+		<value>PATH</value>
+	</env>
+	<env name="LS_COLORS">
+		<value>rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=01;37;41:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=01;36:*.au=01;36:*.flac=01;36:*.m4a=01;36:*.mid=01;36:*.midi=01;36:*.mka=01;36:*.mp3=01;36:*.mpc=01;36:*.ogg=01;36:*.ra=01;36:*.wav=01;36:*.oga=01;36:*.opus=01;36:*.spx=01;36:*.xspf=01;36:</value>
+	</env>
+	<env name="XDG_CURRENT_DESKTOP">
+		<value>GNOME</value>
+	</env>
+	<env name="SG_CONSOLE_SE">
+		<value>1</value>
+	</env>
+	<env name="VTE_VERSION">
+		<value>6402</value>
+	</env>
+	<env name="SPG_CMD_PARSE_TO_GET_SCREEN_OUT_SETTING">
+		<value>no</value>
+	</env>
+	<env name="LMOD_SETTARG_FULL_SUPPORT">
+		<value>no</value>
+	</env>
+	<env name="GUESTFISH_PS1">
+		<value>\[\e[1;32m\]&gt;&lt;fs&gt;\[\e[0;31m\] </value>
+	</env>
+	<env name="TMPDIR">
+		<value/>
+	</env>
+	<env name="GNOME_TERMINAL_SCREEN">
+		<value>/org/gnome/Terminal/screen/22160e67_b8e8_4382_a374_c8a77b415b35</value>
+	</env>
+	<env name="LMOD_VERSION">
+		<value>9.4.2</value>
+	</env>
+	<env name="SPYGLASS_DW_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/dw_support</value>
+	</env>
+	<env name="_ModuleTable003_">
+		<value>MDAwMDAyLip6ZmluYWwtLjAwMDAwMDAwOC4qemZpbmFsIiwKfSwKfSwKbXBhdGhBID0gewoiL2NhZC9tb2R1bGVmaWxlcyIsICIvZXRjL3NjbC9tb2R1bGVmaWxlcyIsICIvY2FkL21vZHVsZWZpbGVzIiwgIi9ldGMvc2NsL21vZHVsZWZpbGVzIiwgIi9ldGMvbW9kdWxlZmlsZXMiLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxlcyIsICIvdXNyL3NoYXJlL21vZHVsZWZpbGVzL0xpbnV4IiwgIi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvQ29yZSIsICIvdXNyL3NoYXJlL2xtb2QvbG1vZC9tb2R1bGVmaWxlcy9Db3JlIiwKfSwKc3lzdGVtQmFzZU1QQVRIID0gIi9jYWQvbW9kdWxlZmlsZXM6L2V0Yy9zY2wvbW9kdWxlZmlsZXM6L2NhZC9tb2R1bGVmaWxlczovZXRjL3NjbC9tb2R1bGVm</value>
+	</env>
+	<env name="MODULEPATH_ROOT">
+		<value>/usr/share/modulefiles</value>
+	</env>
+	<env name="XDG_SESSION_CLASS">
+		<value>user</value>
+	</env>
+	<env name="SPYGLASS_LICENSE_QUEUING_INTERVAL">
+		<value>24000 10</value>
+	</env>
+	<env name="LMOD_PKG">
+		<value>/usr/share/lmod/lmod</value>
+	</env>
+	<env name="SNPSLMD_LICENSE_FILE">
+		<value>27020@14.139.1.126</value>
+	</env>
+	<env name="TERM">
+		<value>xterm-256color</value>
+	</env>
+	<env name="LESSOPEN">
+		<value>||/usr/bin/lesspipe.sh %s</value>
+	</env>
+	<env name="USER">
+		<value>cdsllab</value>
+	</env>
+	<env name="SG_SPYGLASS_DW_PATH">
+		<value>1</value>
+	</env>
+	<env name="GNOME_TERMINAL_SERVICE">
+		<value>:1.308</value>
+	</env>
+	<env name="MODULES_RUN_QUARANTINE">
+		<value>LD_LIBRARY_PATH LD_PRELOAD</value>
+	</env>
+	<env name="LOADEDMODULES">
+		<value>synopsys/common:synopsys/spyglass/W-2024.09-SP2-8</value>
+	</env>
+	<env name="DISPLAY">
+		<value>:1</value>
+	</env>
+	<env name="LMOD_ROOT">
+		<value>/usr/share/lmod</value>
+	</env>
+	<env name="SHLVL">
+		<value>5</value>
+	</env>
+	<env name="BASH_ENV">
+		<value>/usr/share/lmod/lmod/init/bash</value>
+	</env>
+	<env name="LMOD_sys">
+		<value>Linux</value>
+	</env>
+	<env name="GUESTFISH_INIT">
+		<value>\e[1;34m</value>
+	</env>
+	<env name="QT_IM_MODULE">
+		<value>ibus</value>
+	</env>
+	<env name="SPG_RANDOM">
+		<value>489121</value>
+	</env>
+	<env name="_ModuleTable001_">
+		<value>X01vZHVsZVRhYmxlXyA9IHsKTVR2ZXJzaW9uID0gMywKY19yZWJ1aWxkVGltZSA9IGZhbHNlLApjX3Nob3J0VGltZSA9IGZhbHNlLApkZXB0aFQgPSB7fSwKZmFtaWx5ID0gewpzeW5vcHN5c19zcHlnbGFzcyA9ICJzeW5vcHN5cy9zcHlnbGFzcyIsCn0sCm1UID0gewpbInN5bm9wc3lzL2NvbW1vbiJdID0gewpmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3N5bm9wc3lzL2NvbW1vbi5sdWEiLApmdWxsTmFtZSA9ICJzeW5vcHN5cy9jb21tb24iLApsb2FkT3JkZXIgPSAxLApwcm9wVCA9IHt9LApyZWZfY291bnQgPSAxLApzdGFja0RlcHRoID0gMSwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInN5bm9wc3lzL2NvbW1vbiIsCndWID0gIk0uKnpmaW5hbCIsCn0sClsic3lu</value>
+	</env>
+	<env name="LM_LICENSE_FILE">
+		<value>27020@14.139.1.126</value>
+	</env>
+	<env name="SKIP_PLATFORM_CHECK">
+		<value>1</value>
+	</env>
+	<env name="LD_LIBRARY_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/policy_data/spyglass/design_read:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/Audits:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/adv_lowpower:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/area:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/auto-verify:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/clock:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/constraints:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/cubic_netlist:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft_dsm:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/erc:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/latch:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lint:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lowpower:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/mbist-dft:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/miscellaneous:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/morelint:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/openmore:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/power_est:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/prof:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/rtl2netlist:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/sec:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/simulation:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/spyglass:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc2002:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc2005:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starcad-21:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/timing:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/txv:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme/Parser:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme/Parser/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-perl/lib/5.8.3:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-perl/lib/site_perl/5.8.3:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/lib64/tls:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/python/Linux4/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/Linux4::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-qt/lib/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-nlview/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-boost/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-thirdparty/Linux4:/depot/gcc-4.8.3-patch/lib64:/usr/lib64:/usr/X11R6/lib64:/usr/local/lib64:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-vcst/vcs-mx/linux64/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4:::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4::/usr/lib:/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/zebulib</value>
+	</env>
+	<env name="LC_CTYPE">
+		<value/>
+	</env>
+	<env name="XDG_RUNTIME_DIR">
+		<value>/run/user/5000</value>
+	</env>
+	<env name="SPG_INTRNL_INVCN">
+		<value>1</value>
+	</env>
+	<env name="_ModuleTable004_">
+		<value>aWxlczovZXRjL21vZHVsZWZpbGVzOi91c3Ivc2hhcmUvbW9kdWxlZmlsZXM6L3Vzci9zaGFyZS9tb2R1bGVmaWxlcy9MaW51eDovdXNyL3NoYXJlL21vZHVsZWZpbGVzL0NvcmU6L3Vzci9zaGFyZS9sbW9kL2xtb2QvbW9kdWxlZmlsZXMvQ29yZSIsCn0K</value>
+	</env>
+	<env name="S_COLORS">
+		<value>auto</value>
+	</env>
+	<env name="TCL_LIBRARY">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/tcl</value>
+	</env>
+	<env name="which_declare">
+		<value>declare -f</value>
+	</env>
+	<env name="LC_ALL">
+		<value/>
+	</env>
+	<env name="SPYGLASS_PLATFORM">
+		<value>Linux4</value>
+	</env>
+	<env name="XDG_DATA_DIRS">
+		<value>/home/cdsllab/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/</value>
+	</env>
+	<env name="GDK_BACKEND">
+		<value>x11</value>
+	</env>
+	<env name="PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/scripts:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/bin/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+	</env>
+	<env name="MODULEPATH">
+		<value>/cad/modulefiles:/etc/scl/modulefiles:/etc/modulefiles:/usr/share/modulefiles:/usr/share/modulefiles/Linux:/usr/share/modulefiles/Core:/usr/share/lmod/lmod/modulefiles/Core</value>
+	</env>
+	<env name="GDMSESSION">
+		<value>gnome</value>
+	</env>
+	<env name="_LMFILES_">
+		<value>/cad/modulefiles/synopsys/common.lua:/cad/modulefiles/synopsys/spyglass/W-2024.09-SP2-8.lua</value>
+	</env>
+	<env name="DBUS_SESSION_BUS_ADDRESS">
+		<value>unix:path=/run/user/5000/bus</value>
+	</env>
+	<env name="LMOD_CMD">
+		<value>/usr/share/lmod/lmod/libexec/lmod</value>
+	</env>
+	<env name="MAIL">
+		<value>/var/spool/mail/cdsllab</value>
+	</env>
+	<env name="SPYGLASS_TMPDIR">
+		<value>/tmp</value>
+	</env>
+	<env name="OLDPWD">
+		<value>/home/cdsllab/Neumann</value>
+	</env>
+	<env name="MODULES_CMD">
+		<value>/usr/share/Modules/libexec/modulecmd.tcl</value>
+	</env>
+	<env name="BASH_FUNC_ml%%">
+		<value>() {  eval &quot;$($LMOD_DIR/ml_cmd &quot;$@&quot;)&quot;
+}</value>
+	</env>
+	<env name="BASH_FUNC_which%%">
+		<value>() {  ( alias;
+ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@
+}</value>
+	</env>
+	<env name="BASH_FUNC_clearLmod%%">
+		<value>() {  module --force purge;
+ eval $($LMOD_DIR/clearLMOD_cmd --shell bash --full &quot;$@&quot;)
+}</value>
+	</env>
+	<env name="BASH_FUNC_module%%">
+		<value>() {  if [ -z &quot;${LMOD_SH_DBG_ON+x}&quot; ]; then
+ case &quot;$-&quot; in 
+ *v*x*)
+ __lmod_sh_dbg=&apos;vx&apos;
+ ;;
+ *v*)
+ __lmod_sh_dbg=&apos;v&apos;
+ ;;
+ *x*)
+ __lmod_sh_dbg=&apos;x&apos;
+ ;;
+ esac;
+ fi;
+ if [ -n &quot;${__lmod_sh_dbg:-}&quot; ]; then
+ set +$__lmod_sh_dbg;
+ echo &quot;Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod&apos;s output&quot; 1&gt;&amp;2;
+ fi;
+ __lmod_internal_module_cmd &quot;$@&quot;;
+ __lmod_my_status=$?;
+ if [ -n &quot;${__lmod_sh_dbg:-}&quot; ]; then
+ echo &quot;Shell debugging restarted&quot; 1&gt;&amp;2;
+ set -$__lmod_sh_dbg;
+ fi;
+ unset __lmod_sh_dbg;
+ return $__lmod_my_status
+}</value>
+	</env>
+	<env name="BASH_FUNC___lmod_internal_module_cmd%%">
+		<value>() {  eval &quot;$( __LMOD_PROTECTED_LD_LIBRARY_PATH=${LD_LIBRARY_PATH:-}            __LMOD_PROTECTED_LD_PRELOAD=${LD_PRELOAD:-}                      LD_LIBRARY_PATH=                                LD_PRELOAD=                                      $LMOD_CMD bash --protected_vars &quot;$@&quot;)&quot; &amp;&amp; eval $( LD_LIBRARY_PATH=                                LD_PRELOAD=                             ${LMOD_SETTARG_CMD:-:} -s sh)
+}</value>
+	</env>
+	<env name="BASH_FUNC_clearMT%%">
+		<value>() {  eval $($LMOD_DIR/clearLMOD_cmd --shell bash --simple)
+}</value>
+	</env>
+	<env name="BASH_FUNC_scl%%">
+		<value>() {  if [ &quot;$1&quot; = &quot;load&quot; -o &quot;$1&quot; = &quot;unload&quot; ]; then
+ eval &quot;module $@&quot;;
+ else
+ /usr/bin/scl &quot;$@&quot;;
+ fi
+}</value>
+	</env>
+	<env name="BASH_FUNC__module_raw%%">
+		<value>() {  eval &quot;$(/usr/bin/tclsh &apos;/usr/share/Modules/libexec/modulecmd.tcl&apos; bash &quot;$@&quot;)&quot;;
+ _mlstatus=$?;
+ return $_mlstatus
+}</value>
+	</env>
+	<env name="_">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj/check.Linux4</value>
+	</env>
+	<env name="CONCORDE_HOME">
+		<value>DUMMY_CONCORDE_HOME</value>
+	</env>
+	<env name="FLEXLM_BORROWFILE">
+		<value>/home/cdsllab/.cdsl18.cdsl.iitbbs.ac.in-borrow.txt</value>
+	</env>
+	<env name="METHODOLOGY_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff</value>
+	</env>
+</ENVVAR>
+<ENVFILE>./neumann_lint/neumann_soc/lint/lint_rtl//.sg.env</ENVFILE>
+<SPG_VERSION>SpyGlass_vW-2024.09-SP2-8</SPG_VERSION>
+<MACHINE name="cdsl18.cdsl.iitbbs.ac.in" version="#1 SMP PREEMPT_DYNAMIC Mon Sep 30 11:54:45 EDT 2024"/>
+<Options>
+	<Opt name="--template_info">
+		<value>lint/lint_rtl</value>
+	</Opt>
+	<Opt name="-awl">
+		<value>neumann_lint.awl</value>
+	</Opt>
+	<Opt name="+incdir">
+		<value>config</value>
+		<value>rtl/peripherals/config/shared</value>
+		<value>rtl/core</value>
+	</Opt>
+	<Opt name="-lib">
+		<value>WORK=&gt;./neumann_lint/neumann_soc/WORK</value>
+		<value>SYNOPSYS=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/vhdl_libs/Linux4/SYNOPSYS</value>
+	</Opt>
+	<Opt name="-m">
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+	</Opt>
+	<Opt name="-overloadrules">
+		<value>STARC05-2.1.6.5+severity=Warning</value>
+		<value>STARC05-2.3.1.2c+severity=Error</value>
+		<value>W421+severity=Error</value>
+		<value>sim_race02+severity=Warning</value>
+		<value>W416+severity=Error</value>
+		<value>PragmaComments-ML+severity=Data</value>
+		<value>STARC05-2.10.2.3+severity=Warning</value>
+		<value>STARC05-2.11.3.1+severity=Warning</value>
+		<value>STARC05-2.3.1.5b+severity=Error</value>
+		<value>W289+severity=Error</value>
+		<value>W293+severity=Error</value>
+		<value>W352+severity=Error</value>
+		<value>W398+severity=Error</value>
+		<value>W422+severity=Error</value>
+		<value>W71+severity=Error</value>
+		<value>ParamWidthMismatch-ML+severity=Warning</value>
+		<value>ReportPortInfo-ML+severity=Data</value>
+		<value>STARC05-2.1.3.1+severity=Warning</value>
+		<value>STARC05-2.1.5.3+severity=Warning</value>
+		<value>STARC05-2.2.3.3+severity=Warning</value>
+		<value>STARC05-2.3.1.6+severity=Warning</value>
+		<value>W110+severity=Error</value>
+		<value>W122+severity=Error</value>
+		<value>W123+severity=Error</value>
+		<value>W19+severity=Error</value>
+		<value>W218+severity=Error</value>
+		<value>W505+severity=Error</value>
+		<value>W66+severity=Error</value>
+		<value>InferLatch+severity=Error</value>
+		<value>RegInputOutput-ML+severity=Data</value>
+		<value>STARC05-2.3.4.1v+severity=Warning</value>
+		<value>STARC05-2.5.1.7+severity=Warning</value>
+		<value>STARC05-2.5.1.9+severity=Warning</value>
+		<value>W336+severity=Error</value>
+		<value>W414+severity=Error</value>
+		<value>W450L+severity=Warning</value>
+		<value>UndrivenInTerm-ML+severity=Error</value>
+		<value>BufClock+severity=Warning</value>
+		<value>checkPinConnectedToSupply+severity=Error</value>
+		<value>CombLoop+msgLabel=CombLoop+severity=Error</value>
+		<value>FlopClockConstant+msgLabel=FlopClockConstant+severity=Error</value>
+		<value>LatchFeedback+severity=Error</value>
+		<value>STARC05-1.2.1.2+severity=Error</value>
+		<value>STARC05-1.3.1.3+severity=Warning</value>
+		<value>STARC05-1.4.3.4+severity=Warning</value>
+		<value>STARC05-2.1.4.5+severity=Warning</value>
+		<value>STARC05-2.4.1.5+severity=Error</value>
+		<value>W415+msgLabel=W415+severity=Error</value>
+	</Opt>
+	<Opt name="-policy">
+		<value>openmore</value>
+		<value>starc</value>
+		<value>starc2005</value>
+		<value>erc</value>
+		<value>simulation</value>
+		<value>lint</value>
+		<value>latch</value>
+		<value>spyglass</value>
+		<value>morelint</value>
+		<value>timing</value>
+	</Opt>
+	<Opt name="-report">
+		<value>moresimple</value>
+		<value>runsummary</value>
+	</Opt>
+	<Opt name="-rules">
+		<value>badimplicitSM1</value>
+		<value>badimplicitSM2</value>
+		<value>badimplicitSM4</value>
+		<value>BlockHeader</value>
+		<value>bothedges</value>
+		<value>STARC05-2.1.6.5</value>
+		<value>STARC05-2.3.1.2c</value>
+		<value>W421</value>
+		<value>W442a</value>
+		<value>W442b</value>
+		<value>W442c</value>
+		<value>W442f</value>
+		<value>sim_race02</value>
+		<value>W110a</value>
+		<value>W416</value>
+		<value>CheckDelayTimescale-ML</value>
+		<value>PragmaComments-ML</value>
+		<value>STARC05-2.10.2.3</value>
+		<value>STARC05-2.11.3.1</value>
+		<value>STARC05-2.3.1.5b</value>
+		<value>W215</value>
+		<value>W216</value>
+		<value>W289</value>
+		<value>W292</value>
+		<value>W293</value>
+		<value>W317</value>
+		<value>W352</value>
+		<value>W398</value>
+		<value>W422</value>
+		<value>W424</value>
+		<value>W426</value>
+		<value>W467</value>
+		<value>W480</value>
+		<value>W481a</value>
+		<value>W481b</value>
+		<value>W496a</value>
+		<value>W496b</value>
+		<value>W71</value>
+		<value>NoAssignX-ML</value>
+		<value>NoXInCase-ML</value>
+		<value>ParamWidthMismatch-ML</value>
+		<value>ReportPortInfo-ML</value>
+		<value>STARC05-2.1.3.1</value>
+		<value>STARC05-2.1.5.3</value>
+		<value>STARC05-2.2.3.3</value>
+		<value>STARC05-2.3.1.6</value>
+		<value>W110</value>
+		<value>W116</value>
+		<value>W122</value>
+		<value>W123</value>
+		<value>W19</value>
+		<value>W218</value>
+		<value>W240</value>
+		<value>W263</value>
+		<value>W337</value>
+		<value>W362</value>
+		<value>W486</value>
+		<value>W499</value>
+		<value>W502</value>
+		<value>W505</value>
+		<value>W66</value>
+		<value>InferLatch</value>
+		<value>RegInputOutput-ML</value>
+		<value>STARC05-2.3.4.1v</value>
+		<value>STARC05-2.5.1.7</value>
+		<value>STARC05-2.5.1.9</value>
+		<value>STARC05-2.10.3.2a</value>
+		<value>W336</value>
+		<value>W414</value>
+		<value>W450L</value>
+		<value>UndrivenInTerm-ML</value>
+		<value>BufClock</value>
+		<value>checkPinConnectedToSupply</value>
+		<value>CombLoop</value>
+		<value>FlopClockConstant</value>
+		<value>FlopEConst</value>
+		<value>FlopSRConst</value>
+		<value>LatchFeedback</value>
+		<value>STARC05-1.2.1.2</value>
+		<value>STARC05-1.3.1.3</value>
+		<value>STARC05-1.4.3.4</value>
+		<value>STARC05-2.1.4.5</value>
+		<value>STARC05-2.4.1.5</value>
+		<value>STARC05-2.5.1.2</value>
+		<value>W392</value>
+		<value>W415</value>
+		<value>STARC05-2.10.1.4a</value>
+		<value>STARC05-2.10.1.4b</value>
+		<value>W156</value>
+		<value>STARC05-2.3.3.1</value>
+		<value>W415a</value>
+		<value>W287b</value>
+		<value>W224</value>
+		<value>W287a</value>
+		<value>W528</value>
+		<value>mixedsenselist</value>
+		<value>W339a</value>
+	</Opt>
+	<Opt name="-template">
+		<value>lint/lint_rtl</value>
+	</Opt>
+	<Opt name="-top">
+		<value>neumann_soc</value>
+	</Opt>
+	<Opt name="-verilog_files">
+		<value>rtl/peripherals/src/cvw.sv</value>
+		<value>rtl/peripherals/src/generic/mux.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flop.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopen.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopenl.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopenr.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopr.sv</value>
+		<value>rtl/peripherals/src/generic/flop/synchronizer.sv</value>
+		<value>rtl/peripherals/src/generic/mem/ram1p1rwbe.sv</value>
+		<value>synth/rtl_synth/rom1p1r_bootrom.sv</value>
+		<value>rtl/peripherals/src/mmu/adrdec.sv</value>
+		<value>rtl/peripherals/src/mmu/adrdecs.sv</value>
+		<value>rtl/peripherals/src/uncore/ahbapbbridge.sv</value>
+		<value>rtl/peripherals/src/uncore/clint_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/plic_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/uartPC16550D.sv</value>
+		<value>rtl/peripherals/src/uncore/uart_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/gpio_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_fifo.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_controller.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/pwm_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/rom_ahb.sv</value>
+		<value>rtl/peripherals/src/uncore/ram_ahb.sv</value>
+		<value>rtl/peripherals/src/uncore/uncore.sv</value>
+		<value>rtl/core/cluster_clock_gating.sv</value>
+		<value>rtl/core/rv32i_alu.v</value>
+		<value>rtl/core/rv32i_compressed_decoder.v</value>
+		<value>rtl/core/rv32i_controller.v</value>
+		<value>rtl/core/rv32i_cs_registers.v</value>
+		<value>rtl/core/rv32i_debug_unit.v</value>
+		<value>rtl/core/rv32i_decoder.v</value>
+		<value>rtl/core/rv32i_ex_block.v</value>
+		<value>rtl/core/rv32i_fetch_fifo.v</value>
+		<value>rtl/core/rv32i_id_stage.v</value>
+		<value>rtl/core/rv32i_if_stage.v</value>
+		<value>rtl/core/rv32i_int_controller.v</value>
+		<value>rtl/core/rv32i_load_store_unit.v</value>
+		<value>rtl/core/rv32i_prefetch_buffer.v</value>
+		<value>rtl/core/rv32i_register_file.v</value>
+		<value>rtl/core/rv32i_core.v</value>
+		<value>rtl/debug/uart_rx.v</value>
+		<value>rtl/debug/uart_tx.v</value>
+		<value>rtl/debug/uart_debug_unit.v</value>
+		<value>rtl/sys/rst_sync.v</value>
+		<value>rtl/sys/irq_enc.v</value>
+		<value>rtl/bus/ebu3.sv</value>
+		<value>rtl/bus/obi2ahb_i.v</value>
+		<value>rtl/bus/obi2ahb_d.v</value>
+		<value>rtl/top/neumann_soc.sv</value>
+	</Opt>
+	<Opt name="+vlogarg">
+		<value>+suppress+36</value>
+	</Opt>
+	<Opt name="--stime">
+		<value>11:36:03 AM on Dec 16 2026</value>
+	</Opt>
+	<Opt name="-blackboxdir">
+		<value>inout</value>
+	</Opt>
+	<Opt name="-dbdir">
+		<value>./neumann_lint/neumann_soc/.SG_SaveRestoreDB</value>
+	</Opt>
+	<Opt name="-debuglevel">
+		<value>0</value>
+	</Opt>
+	<Opt name="-enable_save_restore_builtin">
+		<value>true</value>
+	</Opt>
+	<Opt name="-gateslibtype">
+		<value>0</value>
+	</Opt>
+	<Opt name="-logfile">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass.log</value>
+	</Opt>
+	<Opt name="-mthresh">
+		<value>200000</value>
+	</Opt>
+	<Opt name="-projectwdir">
+		<value>./neumann_lint</value>
+	</Opt>
+	<Opt name="-savedb">
+		<value>./neumann_lint/neumann_soc/.SG_SaveRestoreDB</value>
+	</Opt>
+	<Opt name="-sortmethod">
+		<value>du</value>
+	</Opt>
+	<Opt name="-templatedir">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff</value>
+	</Opt>
+	<Opt name="-vdbfile">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass.vdb</value>
+	</Opt>
+	<Opt name="-wdir">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl</value>
+	</Opt>
+	<Opt name="-work">
+		<value>WORK</value>
+	</Opt>
+	<Opt name="-64bit">
+		<value>yes</value>
+	</Opt>
+	<Opt name="--end_of_user_arg">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-batch">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-enable_fast_traversal">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-enable_save_restore">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-enableSV09">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-inferblackbox">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-nl">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-sdc2sgdc">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-mixed">
+		<value>yes</value>
+	</Opt>
+</Options>
+<TOP_MODULE>neumann_soc</TOP_MODULE>
+<GOAL_NAME>lint/lint_rtl</GOAL_NAME>
+<FILES>
+	<FILE name="neumann_lint.awl" type="AWL"/>
+</FILES>
+<SPG_LOG>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass.log</SPG_LOG>
+<CMD_STRING> -batch -project neumann_lint.prj -goal lint/lint_rtl -64bit</CMD_STRING>
+<Module_Perf>
+	<Module name="WORK_flopen_11">
+		<Memory>-131104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopen_12">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopen_32">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopenr_1">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopenr_34">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopenr_7">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopr_1">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopr_14">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_ram1p1rwbe_0_2048_32_0">
+		<Memory>97688</Memory>
+		<Time>4</Time>
+	</Module>
+	<Module name="WORK_ram1p1rwbe_0_4096_32_0">
+		<Memory>136088</Memory>
+		<Time>14</Time>
+	</Module>
+	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_11">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_4">
+		<Memory>88</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_synchronizer_32">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_synchronizer_5">
+		<Memory>88</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="adrdec">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="adrdecs">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="ahbapbbridge">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="clint_apb">
+		<Memory>-56</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="cluster_clock_gating">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="ebu3">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="flop">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="flopenl">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="gpio_apb">
+		<Memory>-104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="irq_enc">
+		<Memory>-134640</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="mux2">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="neumann_soc">
+		<Memory>48</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="obi2ahb_d">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="obi2ahb_i">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="plic_apb">
+		<Memory>152</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rom1p1r">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rom_ahb">
+		<Memory>112</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rst_sync">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_alu">
+		<Memory>288</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_compressed_decoder">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_controller">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_core">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_cs_registers">
+		<Memory>168</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_debug_unit">
+		<Memory>-72</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_decoder">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_ex_block">
+		<Memory>-56</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_fetch_fifo">
+		<Memory>72</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_id_stage">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_if_stage">
+		<Memory>96</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_int_controller">
+		<Memory>88</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_load_store_unit">
+		<Memory>-56</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_prefetch_buffer">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_register_file">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="spi_apb">
+		<Memory>-136</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="spi_controller">
+		<Memory>-88</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="spi_fifo">
+		<Memory>168</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uartPC16550D">
+		<Memory>544</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_apb">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_debug_unit">
+		<Memory>40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_rx">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_tx">
+		<Memory>-72</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uncore">
+		<Memory>0</Memory>
+		<Time>0</Time>
+	</Module>
+</Module_Perf>
+<NOM_DESIGN>
+	<Modules>56</Modules>
+	<Instances>295991</Instances>
+	<Nets>316916</Nets>
+	<Terminals>1338063</Terminals>
+	<MAX>184355</MAX>
+	<Avg>5285</Avg>
+</NOM_DESIGN>
+<FLAT_DESIGN>
+	<Instances>298473</Instances>
+	<Nets>311786</Nets>
+	<Terminals>1334889</Terminals>
+	<Paths>125</Paths>
+	<Ports>124</Ports>
+	<BBOX_Inst>0</BBOX_Inst>
+	<LIB_Inst>0</LIB_Inst>
+	<ILM_Inst>0</ILM_Inst>
+</FLAT_DESIGN>
+<BlackBox/>
+<WAIVER_COUNT>
+	<Applied>22</Applied>
+	<Reduntant>0</Reduntant>
+	<Viol_Waived>133</Viol_Waived>
+</WAIVER_COUNT>
+<PEAK_MEMORY>4573388</PEAK_MEMORY>
+<Parameters>
+	<Param name="-W116_vhdl_only">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-W416_vhdl_only">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-add_signature_expression">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-allow_cascaded_cgc">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-allow_clk_in_condition">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-allow_clock_on_output_port">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-allow_combo_logic_base">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-allviol">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-assume_driver_load">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-attach_violation_tag">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-buf_count">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-checkInHierarchy">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-checkOperatorOverload">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-checkRTLCInst">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-check_any_bit_for_xz">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_assert">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_assign_pattern">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_bbox_driver">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_block_comments">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_clock_cell">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-check_clock_group_violations">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_complete_design">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_concat_max_width">
+		<DefaultValue>W164b,W164b_a,W164b_b</DefaultValue>
+		<Value>W164b,W164b_a,W164b_b</Value>
+	</Param>
+	<Param name="-check_concat_min_width">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_counter_assignment">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_default_value">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-check_enum_decl">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_explicit_width">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_gate_primitives">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_genvar">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_implicit_senselist">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_initialization_assignment">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_inst_connections">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_latch">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_loop_breakers">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_only_cell_attr">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_pad_concat">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_parameter">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_sequential">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_shifted_only">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_shifted_width">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_sign_extend">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_static_case_selector">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_static_value">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_task_calls">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_temporary_flop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_xassign_casedefault">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-checkblocking">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-checkconstassign">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-checkfullbus">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-checkfullrecord">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-checkfullstruct">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-checknonblocking">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-checksyncreset">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-chkTopModule">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-clk_EnableLatch">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-combloop_waiver_compat">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-considerInoutAsOutput">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-consider_sub_as_add">
+		<DefaultValue>W362,W362a,W362b,W110,W110_a,W110_b</DefaultValue>
+		<Value>W362,W362a,W362b,W110,W110_a,W110_b</Value>
+	</Param>
+	<Param name="-debug_proc">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-depth_ml">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-disable_flattened_net">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-disable_rtl_deadcode">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-disable_signal_usage_report">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-do_not_run_W71">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-dump_array_bits">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-effort_level">
+		<DefaultValue>100</DefaultValue>
+		<Value>100</Value>
+	</Param>
+	<Param name="-enableE2Q">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-enable_busmerging">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-enable_csv">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-enable_latch_based_clusters">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-enable_rtl_deadcode">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-evaluate_for_loops">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-fast">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-filter_mark_open">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-force_genclk_for_txv">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-generate_connpoint_report">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_case_select">
+		<DefaultValue>64</DefaultValue>
+		<Value>64</Value>
+	</Param>
+	<Param name="-handle_equivalent_drivers">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_greybox">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-handle_hier_clock_reset">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_large_bus">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-handle_latch_setreset">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_mux_select">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_negation_semantics">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_shift_op">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_static_caselabels">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-handle_zero_padding">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignoreCellName">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-ignoreLatchHierarchy">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-ignoreModuleInstance">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-ignoreRealLatch">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignoreRtlBuffer">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignoreSRlatch">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignoreSeqProcess">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_auto_function_return">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_bitwise_assign_in_forloop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_bitwiseor_assignment">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_case_compare_op">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_case_inside">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_cell">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-ignore_concat_expr">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_const_outport">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_default_supply">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_deliberately_unconnected">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_explicit_ports">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_flops">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_forloop_indexes">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_fsm_counter">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_fullcase_default">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_greybox_driver">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_hanging_flop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_hier_scope_var">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_if_case_statement">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_inout">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_integer">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_integer_constant_labels">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_interface_locals">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_internal_loops">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_internal_nets">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_iopad">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_libcell_traversal">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_local_variables">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_memory">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_modulo">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_mult_and_div">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_multi_assign_in_forloop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_multi_assign_in_genforblock">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_nonBlockCondition">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_non_reset">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_nonstatic_counter">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_padding">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_param_case_condition">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_param_type">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_parameter">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_qmark">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_reinitialization">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_sca_constant">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_signed_expressions">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_sync_reset">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_truncation">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_typedefs_enum">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_unique_and_priority">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_unloaded_inst">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_unloaded_port">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_unused_flop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_wildcard_operators">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_within_range_labels">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-inv_count">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-latch_chain_max_length">
+		<DefaultValue>2</DefaultValue>
+		<Value>2</Value>
+	</Param>
+	<Param name="-library_gen_clock_naming">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-loop_unroll_effort">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-lp_ignore_SGDC_rules">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-lp_instr_disable_isolation">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-lp_instr_disable_level_shift">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-lp_instr_disable_retention">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-max_flop_count">
+		<DefaultValue>3</DefaultValue>
+		<Value>3</Value>
+	</Param>
+	<Param name="-net_count">
+		<DefaultValue>10</DefaultValue>
+		<Value>10</Value>
+	</Param>
+	<Param name="-netlist_clock_polarity">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-new_flow_width">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-no_strict">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-nocheck_always_init">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-nocheckoverflow">
+		<DefaultValue>ImproperRangeIndex-ML,LINT_IMPROPER_RANGE_INDEX,MTK_ImproperRangeIndex</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-not_used_signal">
+		<DefaultValue>nil</DefaultValue>
+		<Value>nil</Value>
+	</Param>
+	<Param name="-overlappingLatchLoops">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-overlappingLoops">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-pe_calibration_data_dir">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-pe_ignore_SGDC_rules">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-pe_use_calibration_data">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-populate_comboelements_for_minmax_in_fromto">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-post_clock_group_population">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-pragma_list_ml">
+		<DefaultValue>synopsys</DefaultValue>
+		<Value>synopsys</Value>
+	</Param>
+	<Param name="-preserve_path">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-process_complete_condop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-pt">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-qual_prop_beyond_quasi_dest">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-reportHangingLatch">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-reportLatchHierarchy">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-reportLibLatch">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_all_assignment">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_all_connections">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_all_messages">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_all_pins">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_all_rst">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_all_rst_count">
+		<DefaultValue>999999</DefaultValue>
+		<Value>999999</Value>
+	</Param>
+	<Param name="-report_allclk">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_allclk_optimized">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_assignment">
+		<DefaultValue>default</DefaultValue>
+		<Value>default</Value>
+	</Param>
+	<Param name="-report_at_func_call">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_blackbox_inst">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_boundary_nets">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_clock_reset_loops">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_clock_use">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_const_connect">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_constant_functions">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_declare_line">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_expr_type">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_floating_source">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_flop_clock_loop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_flop_reset_loop">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_hierarchy">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_inferred_cell">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-report_module_configuration">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_mux_select">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-report_only_bitwise">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_only_from_one_hierarchy">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_reason">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_single_violation">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_sorted_order">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-report_static_assign">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_struct_name_only">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_through_mux">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-report_violation_type">
+		<DefaultValue>both</DefaultValue>
+		<Value>both</Value>
+	</Param>
+	<Param name="-reportalwayslatch">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-reportconstassign">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-reportsimilarassgn">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-reset_synchronizer_modname">
+		<DefaultValue>sgdummy1,sgdummy2</DefaultValue>
+		<Value>sgdummy1,sgdummy2</Value>
+	</Param>
+	<Param name="-search_const_net_extended">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-show_all_sdc_violations">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-show_connected_net">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-show_sdc_progress">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-sign_extend_func_names">
+		<DefaultValue>EXTEND,resize</DefaultValue>
+		<Value>EXTEND,resize</Value>
+	</Param>
+	<Param name="-simplesense">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-skip_fl_check_on_constant">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-skip_lib_cell_checking">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-stop_at_no_func_view">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-strict">
+		<DefaultValue>no</DefaultValue>
+		<Value>W342,W343</Value>
+	</Param>
+	<Param name="-supplyHigh">
+		<DefaultValue>__null__</DefaultValue>
+		<Value>__null__</Value>
+	</Param>
+	<Param name="-supplyLow">
+		<DefaultValue>__null__</DefaultValue>
+		<Value>__null__</Value>
+	</Param>
+	<Param name="-suppress_sdc_violation_in_abstract">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_cache_empty_collections">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_disable_caching">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_disable_ignored_command_dump">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-tc_enable_sdc_393">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_ignored_commands">
+		<DefaultValue>unspecified</DefaultValue>
+		<Value>unspecified</Value>
+	</Param>
+	<Param name="-tc_stop_parsing_ignored_commands">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-traverse_function">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-traverse_through_mux">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-treat_latch_as_combinational">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-truncate_through">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-use_carry_bit">
+		<DefaultValue>W164a,W164b</DefaultValue>
+		<Value>W164a,W164b</Value>
+	</Param>
+	<Param name="-use_lrm_width">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-use_natural_width">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-use_secondary_message">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-waiver_compat">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-write_sdc">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+</Parameters>
+<RULES>
+	<Rule name="Ac_svasetup01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="AcOvlRtl">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="AcOvlRtl">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_meta_delay01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_vhMeta01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="SGDC_meta_design_hier01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Ac_multitop01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_deltaDelay">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_deltaDelay">
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_syncResetStyleRTL">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Ac_classify_param01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Pragma_setupa">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_cdc_save_license01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PEMVDD01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK56">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK43">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK18">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK09">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PESVASETUP01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK04">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="SGDC_power_est29">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.5.1.9">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.1.6.5">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-1.2.1.2">
+		<Time>0</Time>
+		<Memory>1224</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.4.1.5">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.5.1.7">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.5.1.7">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="NoXInCase-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Postreqs_Usage_ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_CheckTimeUnitandPrecision-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="CheckDelayTimescale-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="ParamWidthMismatch-ML">
+		<Time>0</Time>
+		<Memory>256</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="NoAssignX-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_Elab_Hier_Dialog">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PragmaComments-ML">
+		<Time>0</Time>
+		<Memory>-72</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PragmaComments-ML">
+		<Time>0</Time>
+		<Memory>200</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_ReportPortInfo-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_ReportPortInfo-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="ReportPortInfo-ML">
+		<Time>0</Time>
+		<Memory>-32</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="RegInputOutput-ML">
+		<RULE_PARAM name="-chkTopModule" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_RegInputOutputs">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="CheckDelayFlopRacePreReq_2-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_ConstantInput-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="UndrivenInTerm-ML">
+		<RULE_PARAM name="-checkRTLCInst" value="yes"/>
+		<RULE_PARAM name="-checkfullbus" value="yes"/>
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="HangingNetPreReq-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W450L">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="LatchFeedback">
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_RTLSchematic">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="LINT_portReten">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_Usage">
+		<Time>0</Time>
+		<Memory>-432</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W415">
+		<RULE_PARAM name="-assume_driver_load" value="yes"/>
+		<RULE_PARAM name="-checkconstassign" value="yes"/>
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>-160</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W392">
+		<Time>0</Time>
+		<Memory>5960</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W528">
+		<RULE_PARAM name="-checkfullbus" value="yes"/>
+		<RULE_PARAM name="-checkfullrecord" value="yes"/>
+		<RULE_PARAM name="-handle_large_bus" value="yes"/>
+		<Time>0</Time>
+		<Memory>640</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W528">
+		<RULE_PARAM name="-checkfullbus" value="yes"/>
+		<RULE_PARAM name="-checkfullrecord" value="yes"/>
+		<RULE_PARAM name="-handle_large_bus" value="yes"/>
+		<Time>0</Time>
+		<Memory>-80</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W505">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W505">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W467">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W467">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W424">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W424">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W421">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W421">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W398">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W398">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W293">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W293">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W287b">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W287b">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W287a">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W287a">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>384</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W240">
+		<RULE_PARAM name="-checkfullbus" value="yes"/>
+		<RULE_PARAM name="-checkfullrecord" value="yes"/>
+		<RULE_PARAM name="-handle_large_bus" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W240">
+		<RULE_PARAM name="-checkfullbus" value="yes"/>
+		<RULE_PARAM name="-checkfullrecord" value="yes"/>
+		<RULE_PARAM name="-handle_large_bus" value="yes"/>
+		<Time>0</Time>
+		<Memory>256</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="W71">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W71">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>896</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="preReq_functional_lint">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W110a">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="mixedsenselist">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W416">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W292">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W156">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W123">
+		<RULE_PARAM name="-checkfullrecord" value="yes"/>
+		<RULE_PARAM name="-handle_large_bus" value="yes"/>
+		<RULE_PARAM name="-ignoreModuleInstance" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W122">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W116">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="BlockHeader">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W422">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W414">
+		<RULE_PARAM name="-treat_latch_as_combinational" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W336">
+		<RULE_PARAM name="-treat_latch_as_combinational" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W502">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W499">
+		<RULE_PARAM name="-handle_large_bus" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W486">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W481b">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W481a">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W480">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W426">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W422">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W415a">
+		<Time>0</Time>
+		<Memory>528</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W362">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W352">
+		<Time>0</Time>
+		<Memory>256</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W416">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W337">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W317">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W289">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W263">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W224">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W218">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W216">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W215">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W156">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W123">
+		<RULE_PARAM name="-checkfullrecord" value="yes"/>
+		<RULE_PARAM name="-handle_large_bus" value="yes"/>
+		<RULE_PARAM name="-ignoreModuleInstance" value="yes"/>
+		<Time>0</Time>
+		<Memory>256</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W116">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W66">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W19">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W496b">
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W496a">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W122">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W110">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="bothedges">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="badimplicitSM4">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="badimplicitSM2">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="badimplicitSM1">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="mixedsenselist">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W442f">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W442c">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W442b">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W442a">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="W339a">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PrereqRCAUsage">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="sim_race02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="checkPinConnectedToSupply">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="FlopEConst">
+		<RULE_PARAM name="-report_inferred_cell" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="FlopSRConst">
+		<RULE_PARAM name="-report_inferred_cell" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="FlopClockConstant">
+		<RULE_PARAM name="-report_inferred_cell" value="yes"/>
+		<Time>0</Time>
+		<Memory>28880</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.3.4.1v">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.10.1.4b">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.10.1.4a">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.3.1.2c">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.1.3.1">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-1.4.3.4">
+		<Time>0</Time>
+		<Memory>112</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-1.3.1.3">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="STARC05-2.5.1.2">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="preReq_ConsCase">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.11.3.1">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.3.3.1">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.11.3.1">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>384</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.10.3.2a">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.10.2.3">
+		<Time>0</Time>
+		<Memory>256</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.3.3.1">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.3.1.6">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.3.1.5b">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.2.3.3">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>-16</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.1.5.3">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="STARC05-2.1.4.5">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="CombLoop">
+		<RULE_PARAM name="-enableE2Q" value="yes"/>
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>896</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereq_IntClock">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="BufClock">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>3912</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="InferLatch">
+		<RULE_PARAM name="-strict" value="W342,W343"/>
+		<Time>0</Time>
+		<Memory>-160</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_InferLatch">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="WRN_1024">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="ElabSummary">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="DetectTopDesignUnits">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+</RULES>
+<RUN_MODE>
+	<Save>1</Save>
+</RUN_MODE>
+<REPORTS>
+	<Report name="moresimple">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass_reports/moresimple.rpt</value>
+	</Report>
+	<Report/>
+	<Report name="no_msg_reporting_rules">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass_reports/no_msg_reporting_rules.rpt</value>
+	</Report>
+	<Report name="W415_Report">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass_reports/lint/W415_Report.rpt</value>
+	</Report>
+	<Report name="CombLoopReport">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass_reports/openmore/CombLoopReport.rpt</value>
+	</Report>
+	<Report name="waiver">
+		<value>./neumann_lint/neumann_soc/lint/lint_rtl/spyglass_reports/waiver.rpt</value>
+	</Report>
+</REPORTS>
+<VIOL_SUMMARY>
+	<FATAL>0</FATAL>
+	<ERROR>0</ERROR>
+	<WARNING>3</WARNING>
+	<INFO>3</INFO>
+</VIOL_SUMMARY>
+<Exit_code>0</Exit_code>
+<Total_time>300</Total_time>

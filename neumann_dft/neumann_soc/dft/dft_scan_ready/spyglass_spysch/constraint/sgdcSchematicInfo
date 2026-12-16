@@ -1,0 +1,14 @@
+##Header_Start
+##Spyglass_Version:SpyGlass_vW-2024.09-SP2-8
+##Header_End
+
+##File_ID::1
+
+##File_Name::neumann_dft.sgdc@@Design_Unit::neumann_soc
+##Pattern::clk_i@@Line_no::5@@Delim::%@@%neumann_soc.clk_i%
+##Line_no::5@@port@@neumann_soc.clk_i
+##Pattern::test_en_i@@Line_no::8@@Delim::%@@%neumann_soc.test_en_i%
+##Line_no::8@@port@@neumann_soc.test_en_i
+##Pattern::rst_ni@@Line_no::11@@Delim::%@@%neumann_soc.rst_ni%
+##Line_no::11@@port@@neumann_soc.rst_ni
+

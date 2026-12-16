@@ -1,0 +1,168 @@
+#x STXT_BEGIN ST.1
+#x STXT_END ST.1
+#x STXT_BEGIN ST.2
+#x STXT_BEGIN ST.3
+#x STXT_END ST.3
+#x STXT_BEGIN ST.4
+#x STXT_BEGIN ST.5
+UTILITY FaultBrowser
+VERSION 3.8.2
+ATTRIBUTES 0
+TABINFO 1,Stuck-At Coverage Report,enabled
+
+TAB 0
+TYPE FaultTree
+COLOR_SET 0xff0000,50,0xff6666,75,0x99cc00,90,0x006600,100
+STRLEN_SEPARATOR @@
+cross_probe_format gui_load_schematic [dft_get_pin_list -hierarchy %h -analysisName Info_coverage] -is
+add_context_menu -label "Probe Full Hierarchy" -command {gui_load_schematic [dft_get_pin_list -hierarchy %h -view full_hierarchy -analysisName Info_coverage] -is}
+add_context_menu -label "Probe This Instance" -command {gui_load_schematic [dft_get_pin_list -hierarchy %h -view this_instance -analysisName Info_coverage] -is}
+COLUMNS Instance Hierarchy,TREE,Module Name,TEXT,Fault Coverage (%),NUM,Test Coverage (%),NUM,Fault Coverage Loss (%),NUM,Test Coverage Loss (%),NUM,Total Fault Number,NUM,FC,NUM,!DT,NUM,DT,NUM,SR,NUM,UU,NUM,TI,NUM, BL,NUM, LR,NUM,UT,NUM,Color Range,COLOR,Scale,SCALEVALUE
+COLUMN_UNIT 2, 
+SEARCHABLE_COLUMNS 0,1
+
+DATA
+11@@neumann_soc11@@neumann_soc5@@99.955@@99.954@@0.054@@0.057@@26700167@@25578964@@10487@@25565506@@1121201@@03@@1391@@01@@03@@1595@@99.003@@100
+18@@neumann_soc.u_core10@@rv32i_core5@@98.265@@98.264@@0.054@@0.055@@721005@@689764@@10425@@677764@@31241@@01@@11@@01@@03@@1575@@98.003@@100
+29@@neumann_soc.u_core.id_stage_i14@@rv32i_id_stage5@@95.575@@95.584@@0.054@@0.055@@284245@@266064@@10225@@254284@@18181@@01@@11@@01@@03@@1555@@95.003@@100
+41@@neumann_soc.u_core.id_stage_i.registers_i19@@rv32i_register_file5@@93.915@@93.914@@0.044@@0.045@@165645@@164323@@8465@@154313@@1321@@01@@01@@01@@03@@1555@@93.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[16].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[1].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[2].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[3].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[4].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[5].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[6].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[7].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[8].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+65@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[9].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[10].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[11].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[12].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[13].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[14].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[15].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[31].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[17].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[18].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[19].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[20].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[21].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[22].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[23].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[24].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[25].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[26].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[27].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[28].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[29].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+66@@neumann_soc.u_core.id_stage_i.registers_i.\g_reg[30].g_cg.CG_Inst 20@@cluster_clock_gating5@@40.915@@40.914@@0.004@@0.002@@222@@221@@81@@91@@01@@01@@01@@01@@01@@55@@40.003@@100
+39@@neumann_soc.u_core.id_stage_i.decoder_i13@@rv32i_decoder5@@97.405@@97.404@@0.004@@0.004@@26224@@23862@@624@@23243@@2361@@01@@01@@01@@01@@05@@97.003@@100
+46@@neumann_soc.u_core.id_stage_i.int_controller_i20@@rv32i_int_controller5@@99.556@@100.004@@0.004@@0.003@@2343@@2201@@03@@2192@@141@@01@@11@@01@@01@@06@@100.003@@100
+42@@neumann_soc.u_core.id_stage_i.controller_i16@@rv32i_controller6@@100.006@@100.004@@0.004@@0.004@@23324@@21561@@04@@21563@@1761@@01@@01@@01@@01@@06@@100.003@@100
+29@@neumann_soc.u_core.debug_unit16@@rv32i_debug_unit5@@99.505@@99.504@@0.004@@0.004@@42184@@40242@@204@@40043@@1941@@01@@01@@01@@01@@05@@99.003@@100
+33@@neumann_soc.u_core.cs_registers_i18@@rv32i_cs_registers6@@100.006@@100.004@@0.004@@0.005@@106785@@104101@@05@@104103@@2681@@01@@01@@01@@01@@06@@100.003@@100
+29@@neumann_soc.u_core.load_store21@@rv32i_load_store_unit6@@100.006@@100.004@@0.004@@0.004@@53164@@52741@@04@@52742@@421@@01@@01@@01@@01@@06@@100.003@@100
+23@@neumann_soc.u_core.clk120@@cluster_clock_gating5@@75.005@@75.004@@0.004@@0.002@@221@@81@@01@@62@@141@@01@@01@@01@@01@@25@@75.003@@100
+27@@neumann_soc.u_core.ex_block14@@rv32i_ex_block6@@100.006@@100.004@@0.004@@0.004@@48404@@46881@@04@@46883@@1521@@01@@01@@01@@01@@06@@100.003@@100
+33@@neumann_soc.u_core.ex_block.alu_i9@@rv32i_alu6@@100.006@@100.004@@0.004@@0.004@@45704@@44221@@04@@44223@@1481@@01@@01@@01@@01@@06@@100.003@@100
+38@@neumann_soc.u_core.rv32i_if_stage_inst14@@rv32i_if_stage6@@100.006@@100.004@@0.004@@0.005@@180385@@174601@@05@@174603@@5781@@01@@01@@01@@01@@06@@100.003@@100
+55@@neumann_soc.u_core.rv32i_if_stage_inst.compressed_dec_i24@@rv32i_compressed_decoder6@@100.006@@100.004@@0.004@@0.004@@30324@@27781@@04@@27783@@2541@@01@@01@@01@@01@@06@@100.003@@100
+49@@neumann_soc.u_core.rv32i_if_stage_inst.prefetch_i21@@rv32i_prefetch_buffer6@@100.006@@100.004@@0.004@@0.005@@129225@@128201@@05@@128203@@1021@@01@@01@@01@@01@@06@@100.003@@100
+56@@neumann_soc.u_core.rv32i_if_stage_inst.prefetch_i.fifo_i16@@rv32i_fetch_fifo6@@100.006@@100.004@@0.004@@0.005@@110305@@110261@@05@@110261@@41@@01@@01@@01@@01@@06@@100.003@@100
+20@@neumann_soc.u_uncore6@@uncore5@@99.996@@100.004@@0.004@@0.007@@17489107@@16739161@@47@@16737955@@749941@@03@@1171@@01@@01@@05@@99.003@@100
+30@@neumann_soc.u_uncore.\sdc.sdc 7@@spi_apb5@@99.745@@99.984@@0.004@@0.004@@89284@@84181@@24@@83963@@5101@@02@@201@@01@@01@@05@@99.003@@100
+42@@neumann_soc.u_uncore.\sdc.sdc .framedirreg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+37@@neumann_soc.u_uncore.\sdc.sdc .rxFIFO8@@spi_fifo5@@99.656@@100.004@@0.004@@0.004@@11924@@11341@@04@@11302@@581@@01@@41@@01@@01@@06@@100.003@@100
+44@@neumann_soc.u_uncore.\sdc.sdc .rxfifowincreg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+44@@neumann_soc.u_uncore.\sdc.sdc .rxfiforincreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+37@@neumann_soc.u_uncore.\sdc.sdc .txFIFO8@@spi_fifo5@@99.656@@100.004@@0.004@@0.004@@11924@@11321@@04@@11282@@601@@01@@41@@01@@01@@06@@100.003@@100
+40@@neumann_soc.u_uncore.\sdc.sdc .txrincreg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+40@@neumann_soc.u_uncore.\sdc.sdc .txwincreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+41@@neumann_soc.u_uncore.\sdc.sdc .controller14@@spi_controller6@@100.006@@100.004@@0.004@@0.004@@21524@@20581@@04@@20582@@941@@01@@01@@01@@01@@06@@100.003@@100
+30@@neumann_soc.u_uncore.\spi.spi 7@@spi_apb5@@99.745@@99.984@@0.004@@0.004@@89284@@84181@@24@@83963@@5101@@02@@201@@01@@01@@05@@99.003@@100
+42@@neumann_soc.u_uncore.\spi.spi .framedirreg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+37@@neumann_soc.u_uncore.\spi.spi .rxFIFO8@@spi_fifo5@@99.656@@100.004@@0.004@@0.004@@11924@@11341@@04@@11302@@581@@01@@41@@01@@01@@06@@100.003@@100
+44@@neumann_soc.u_uncore.\spi.spi .rxfifowincreg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+44@@neumann_soc.u_uncore.\spi.spi .rxfiforincreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+37@@neumann_soc.u_uncore.\spi.spi .txFIFO8@@spi_fifo5@@99.656@@100.004@@0.004@@0.004@@11924@@11321@@04@@11282@@601@@01@@41@@01@@01@@06@@100.003@@100
+40@@neumann_soc.u_uncore.\spi.spi .txrincreg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+40@@neumann_soc.u_uncore.\spi.spi .txwincreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+41@@neumann_soc.u_uncore.\spi.spi .controller14@@spi_controller6@@100.006@@100.004@@0.004@@0.004@@21524@@20581@@04@@20582@@941@@01@@01@@01@@01@@06@@100.003@@100
+39@@neumann_soc.u_uncore.hselbridgedelayreg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+33@@neumann_soc.u_uncore.hseldelayreg7@@flopenl5@@98.356@@100.004@@0.004@@0.003@@2263@@1821@@03@@1792@@441@@01@@31@@01@@01@@06@@100.003@@100
+31@@neumann_soc.u_uncore.deferr2reg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+31@@neumann_soc.u_uncore.deferr1reg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+34@@neumann_soc.u_uncore.\clint.clint 9@@clint_apb6@@100.006@@100.004@@0.004@@0.004@@43484@@41941@@04@@41943@@1541@@01@@01@@01@@01@@06@@100.003@@100
+33@@neumann_soc.u_uncore.ahbapbbridge12@@ahbapbbridge5@@99.966@@100.004@@0.004@@0.004@@24824@@23401@@04@@23393@@1421@@01@@11@@01@@01@@06@@100.003@@100
+43@@neumann_soc.u_uncore.ahbapbbridge.enablereg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+46@@neumann_soc.u_uncore.ahbapbbridge.inittransreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+40@@neumann_soc.u_uncore.ahbapbbridge.selreg7@@flopenr5@@99.096@@100.004@@0.004@@0.003@@1163@@1101@@03@@1091@@61@@01@@11@@01@@01@@06@@100.003@@100
+42@@neumann_soc.u_uncore.ahbapbbridge.writereg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+41@@neumann_soc.u_uncore.ahbapbbridge.addrreg6@@flopen6@@100.006@@100.004@@0.004@@0.003@@2563@@2561@@03@@2561@@01@@01@@01@@01@@01@@06@@100.003@@100
+28@@neumann_soc.u_uncore.adrdecs7@@adrdecs6@@100.006@@100.004@@0.004@@0.004@@61984@@19281@@04@@19284@@42701@@01@@01@@01@@01@@06@@100.003@@100
+35@@neumann_soc.u_uncore.adrdecs.pwmdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5101@@01@@01@@03@@5101@@01@@01@@01@@01@@06@@100.003@@100
+35@@neumann_soc.u_uncore.adrdecs.spidec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@2221@@03@@2223@@2881@@01@@01@@01@@01@@06@@100.003@@100
+35@@neumann_soc.u_uncore.adrdecs.sdcdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@2221@@03@@2223@@2881@@01@@01@@01@@01@@06@@100.003@@100
+36@@neumann_soc.u_uncore.adrdecs.plicdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5102@@821@@02@@823@@4281@@01@@01@@01@@01@@06@@100.003@@100
+36@@neumann_soc.u_uncore.adrdecs.uartdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@3121@@03@@3123@@1981@@01@@01@@01@@01@@06@@100.003@@100
+36@@neumann_soc.u_uncore.adrdecs.gpiodec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@2621@@03@@2623@@2481@@01@@01@@01@@01@@06@@100.003@@100
+37@@neumann_soc.u_uncore.adrdecs.clintdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@1821@@03@@1823@@3281@@01@@01@@01@@01@@06@@100.003@@100
+41@@neumann_soc.u_uncore.adrdecs.uncoreramdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@1821@@03@@1823@@3281@@01@@01@@01@@01@@06@@100.003@@100
+39@@neumann_soc.u_uncore.adrdecs.bootromdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@2221@@03@@2223@@2881@@01@@01@@01@@01@@06@@100.003@@100
+36@@neumann_soc.u_uncore.adrdecs.ddr4dec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5103@@1821@@03@@1823@@3281@@01@@01@@01@@01@@06@@100.003@@100
+36@@neumann_soc.u_uncore.adrdecs.iromdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5101@@01@@01@@03@@5101@@01@@01@@01@@01@@06@@100.003@@100
+36@@neumann_soc.u_uncore.adrdecs.dtimdec6@@adrdec6@@100.006@@100.004@@0.004@@0.003@@5101@@01@@01@@03@@5101@@01@@01@@01@@01@@06@@100.003@@100
+38@@neumann_soc.u_uncore.\bootrom.bootrom 7@@rom_ahb5@@99.456@@100.004@@0.004@@0.004@@58784@@58701@@04@@58381@@81@@02@@321@@01@@01@@06@@100.003@@100
+45@@neumann_soc.u_uncore.\bootrom.bootrom .memory7@@rom1p1r5@@99.456@@100.004@@0.004@@0.004@@58704@@58701@@04@@58381@@01@@02@@321@@01@@01@@06@@100.003@@100
+32@@neumann_soc.u_uncore.\gpio.gpio 8@@gpio_apb6@@100.006@@100.004@@0.004@@0.005@@151625@@137181@@05@@137184@@14441@@01@@01@@01@@01@@06@@100.003@@100
+40@@neumann_soc.u_uncore.\gpio.gpio .edgereg4@@flop6@@100.006@@100.004@@0.004@@0.003@@1923@@1921@@03@@1921@@01@@01@@01@@01@@01@@06@@100.003@@100
+42@@neumann_soc.u_uncore.\gpio.gpio .inputsync12@@synchronizer6@@100.006@@100.004@@0.004@@0.003@@5123@@5121@@03@@5121@@01@@01@@01@@01@@01@@06@@100.003@@100
+32@@neumann_soc.u_uncore.\plic.plic 8@@plic_apb5@@99.886@@100.004@@0.004@@0.005@@146165@@138401@@05@@138233@@7761@@02@@171@@01@@01@@06@@100.003@@100
+47@@neumann_soc.u_uncore.\plic.plic .intPendingFlop5@@flopr6@@100.006@@100.004@@0.004@@0.003@@1723@@1721@@03@@1721@@01@@01@@01@@01@@01@@06@@100.003@@100
+35@@neumann_soc.u_uncore.\uartgen.uart 8@@uart_apb5@@99.936@@100.004@@0.004@@0.005@@155425@@143741@@05@@143644@@11681@@02@@101@@01@@01@@06@@100.003@@100
+42@@neumann_soc.u_uncore.\uartgen.uart .uartPC12@@uartPC16550D5@@99.936@@100.004@@0.004@@0.005@@153305@@141661@@05@@141564@@11641@@02@@101@@01@@01@@06@@100.003@@100
+59@@neumann_soc.u_uncore.\uartgen.uart .uartPC.squashTHRE_IPreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+52@@neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync12@@synchronizer5@@95.006@@100.004@@0.004@@0.002@@802@@801@@02@@761@@01@@01@@41@@01@@01@@06@@100.003@@100
+30@@neumann_soc.u_uncore.\ram.ram 7@@ram_ahb6@@100.006@@100.004@@0.004@@0.007@@16648187@@15990781@@07@@15990645@@657401@@02@@141@@01@@01@@06@@100.003@@100
+42@@neumann_soc.u_uncore.\ram.ram .memwritereg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+37@@neumann_soc.u_uncore.\ram.ram .adrmux4@@mux26@@100.006@@100.004@@0.004@@0.003@@2722@@961@@02@@963@@1761@@01@@01@@01@@01@@06@@100.003@@100
+39@@neumann_soc.u_uncore.\ram.ram .readyreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+39@@neumann_soc.u_uncore.\ram.ram .haddrreg7@@flopenr5@@99.596@@100.004@@0.004@@0.003@@4943@@4821@@03@@4802@@121@@01@@21@@01@@01@@06@@100.003@@100
+37@@neumann_soc.u_uncore.\ram.ram .memory10@@ram1p1rwbe6@@100.006@@100.004@@0.004@@0.007@@16639347@@15983961@@07@@15983845@@655381@@02@@121@@01@@01@@06@@100.003@@100
+50@@neumann_soc.u_uncore.\ram.ram .memory.\ram.adrreg 6@@flopen5@@87.506@@100.004@@0.004@@0.002@@962@@961@@02@@841@@01@@02@@121@@01@@01@@06@@100.003@@100
+17@@neumann_soc.u_rst8@@rst_sync5@@85.715@@88.894@@0.004@@0.002@@282@@281@@22@@241@@01@@01@@11@@01@@01@@15@@88.003@@100
+17@@neumann_soc.u_irq7@@irq_enc6@@100.006@@100.004@@0.004@@0.002@@582@@541@@02@@541@@41@@01@@01@@01@@01@@06@@100.003@@100
+16@@neumann_soc.u_bi9@@obi2ahb_i6@@100.006@@100.004@@0.004@@0.003@@3503@@2941@@03@@2942@@561@@01@@01@@01@@01@@06@@100.003@@100
+17@@neumann_soc.u_ebu4@@ebu36@@100.006@@100.004@@0.004@@0.004@@11503@@9901@@03@@9903@@1601@@01@@01@@01@@01@@06@@100.003@@100
+16@@neumann_soc.u_bg9@@obi2ahb_d6@@100.006@@100.004@@0.004@@0.004@@17364@@16801@@04@@16802@@561@@01@@01@@01@@01@@06@@100.003@@100
+16@@neumann_soc.u_bd9@@obi2ahb_d6@@100.006@@100.004@@0.004@@0.004@@17364@@17001@@04@@17002@@361@@01@@01@@01@@01@@06@@100.003@@100
+17@@neumann_soc.u_dbg15@@uart_debug_unit5@@99.936@@100.004@@0.004@@0.005@@104344@@97281@@04@@97213@@7061@@01@@71@@01@@01@@06@@100.003@@100
+22@@neumann_soc.u_dbg.u_tx7@@uart_tx5@@99.916@@100.004@@0.004@@0.004@@12524@@11441@@04@@11433@@1081@@01@@11@@01@@01@@06@@100.003@@100
+22@@neumann_soc.u_dbg.u_rx7@@uart_rx5@@99.936@@100.004@@0.004@@0.004@@16064@@14601@@04@@14593@@1461@@01@@11@@01@@01@@06@@100.003@@100
+18@@neumann_soc.u_dram7@@ram_ahb6@@100.006@@100.004@@0.004@@0.006@@8332566@@8002761@@06@@8002635@@329801@@02@@131@@01@@01@@06@@100.003@@100
+30@@neumann_soc.u_dram.memwritereg7@@flopenr6@@100.006@@100.004@@0.004@@0.002@@322@@321@@02@@321@@01@@01@@01@@01@@01@@06@@100.003@@100
+25@@neumann_soc.u_dram.adrmux4@@mux26@@100.006@@100.004@@0.004@@0.003@@2722@@881@@02@@883@@1841@@01@@01@@01@@01@@06@@100.003@@100
+27@@neumann_soc.u_dram.readyreg5@@flopr6@@100.006@@100.004@@0.004@@0.002@@162@@161@@02@@161@@01@@01@@01@@01@@01@@06@@100.003@@100
+27@@neumann_soc.u_dram.haddrreg7@@flopenr5@@99.596@@100.004@@0.004@@0.003@@4943@@4821@@03@@4802@@121@@01@@21@@01@@01@@06@@100.003@@100
+25@@neumann_soc.u_dram.memory10@@ram1p1rwbe6@@100.006@@100.004@@0.004@@0.006@@8323726@@7996021@@06@@7995915@@327701@@02@@111@@01@@01@@06@@100.003@@100
+38@@neumann_soc.u_dram.memory.\ram.adrreg 6@@flopen5@@87.506@@100.004@@0.004@@0.002@@882@@881@@02@@771@@01@@02@@111@@01@@01@@06@@100.003@@100
+
+END_DATA
+END_TAB
+#x STXT_END ST.5
+#x STXT_BEGIN ST.6
+#x STXT_END ST.6
+#x STXT_BEGIN ST.7
+#x STXT_BEGIN ST.8
+#x STXT_END ST.8
+#x STXT_BEGIN ST.9
+#x STXT_BEGIN ST.10
+#x STXT_END ST.10
+#x STXT_BEGIN ST.11
+#x STXT_BEGIN ST.12
+#x STXT_END ST.12
+#x STXT_BEGIN ST.13
+#x STXT_BEGIN ST.14
+#x STXT_END ST.14
+#x STXT_BEGIN ST.15

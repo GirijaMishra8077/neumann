@@ -1,0 +1,6 @@
+current_mode@@@@0@@@@
+sgdc@@clock@@clock-nameclk_i-domaind_core-period20@@clock -name clk_i -domain d_core -period 20@@@neumann_cdc.sgdc:5
+sgdc@@clock@@clock-name"v_ext"-tagv_ext-domaind_ext-virtual_clock@@clock -tag v_ext -domain d_ext  -name  q%v_ext% -virtual_clock@@@neumann_cdc.sgdc:8
+sgdc@@reset@@reset-namerst_ni-value0-async@@reset -name rst_ni -value 0@@@neumann_cdc.sgdc:11
+sgdc@@set_case_analysis@@set_case_analysis-nametest_en_i-value"0"@@set_case_analysis -name test_en_i -value 0@@@neumann_cdc.sgdc:14
+sgdc@@quasi_static@@quasi_static-namefetch_enable_i@@quasi_static -name {fetch_enable_i}@@@neumann_cdc.sgdc:26

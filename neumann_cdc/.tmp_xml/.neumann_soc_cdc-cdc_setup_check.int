@@ -1,0 +1,8 @@
+INPUT@@/home/cdsllab/Neumann/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports@@/home/cdsllab/Neumann/neumann/neumann_cdc/html_reports/data_files/@@neumann_soc@@cdc-cdc_setup_check@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/waiver.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_waiver.rpt@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/moresimple.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_moresimple.rpt@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/no_msg_reporting_rules.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_no_msg_reporting_rules.rpt@@
+REGEN@@/home/cdsllab/Neumann/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/CDC-report.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_CDC-report.rpt.html@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/CDC-report.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_CDC-report.rpt@@
+PROCESS@@timing@@starc@@openmore@@morelint@@lowpower@@lint@@erc@@area@@Audits@@dft@@dft_dsm@@latch@@miscellaneous@@power_est@@simulation@@starc2002@@starc2005@@clock-reset@@SpyGlass
+COPY@@/home/cdsllab/Neumann/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass.log@@data_files/neumann_soc_cdc-cdc_setup_check_spyglass.log@@

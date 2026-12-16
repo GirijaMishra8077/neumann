@@ -1,0 +1,10 @@
+rst_sync@@@@neumann_soc.u_rst
+rv32i_core@@@@neumann_soc.u_core
+uart_debug_unit@@@@neumann_soc.u_dbg
+obi2ahb_i@@@@neumann_soc.u_bi
+obi2ahb_d@@@@neumann_soc.u_bd
+obi2ahb_d@@@@neumann_soc.u_bg
+ebu3@@@@neumann_soc.u_ebu
+uncore@@@@neumann_soc.u_uncore
+ram_ahb@@@@neumann_soc.u_dram
+irq_enc@@@@neumann_soc.u_irq

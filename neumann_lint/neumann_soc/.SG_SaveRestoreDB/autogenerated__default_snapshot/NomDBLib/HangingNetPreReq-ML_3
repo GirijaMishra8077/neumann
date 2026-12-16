@@ -1,0 +1,6 @@
+#delibOpen uncore_\uartgen.uart _RTSb
+#delibOpen uncore_\uartgen.uart _DTRb
+#delibOpen uncore_\uartgen.uart _OUT1b
+#delibOpen uncore_\uartgen.uart _OUT2b
+#delibOpen uncore_\uartgen.uart _TXRDYb
+#delibOpen uncore_\uartgen.uart _RXRDYb

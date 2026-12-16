@@ -1,0 +1,21 @@
+SCHEMA@@PName@@Dir@@Msb@@Lsb@@Desc@@DU@@DU_BBOX
+VALUE@@clk_i@@INPUT@@0@@0@@core clock gates (0 = none, FPGA)@@neumann_soc@@No
+VALUE@@rst_ni@@INPUT@@0@@0@@-@@neumann_soc@@No
+VALUE@@test_en_i@@INPUT@@0@@0@@DFT: clock-gate enable / reset b...@@neumann_soc@@No
+VALUE@@fetch_enable_i@@INPUT@@0@@0@@1: core starts fetching after re...@@neumann_soc@@No
+VALUE@@dbg_rx_i@@INPUT@@0@@0@@UART debug link (our debug unit)@@neumann_soc@@No
+VALUE@@dbg_tx_o@@OUTPUT@@0@@0@@-@@neumann_soc@@No
+VALUE@@dbg_halted_o@@OUTPUT@@0@@0@@core halted by debug (LED)@@neumann_soc@@No
+VALUE@@uart_rx_i@@INPUT@@0@@0@@application UART (Wally 16550)@@neumann_soc@@No
+VALUE@@uart_tx_o@@OUTPUT@@0@@0@@-@@neumann_soc@@No
+VALUE@@gpio_i@@INPUT@@31@@0@@GPIO@@neumann_soc@@No
+VALUE@@gpio_o@@OUTPUT@@31@@0@@-@@neumann_soc@@No
+VALUE@@gpio_oe_o@@OUTPUT@@31@@0@@-@@neumann_soc@@No
+VALUE@@spi_miso_i@@INPUT@@0@@0@@SPI master (boot flash)@@neumann_soc@@No
+VALUE@@spi_mosi_o@@OUTPUT@@0@@0@@-@@neumann_soc@@No
+VALUE@@spi_cs_o@@OUTPUT@@3@@0@@-@@neumann_soc@@No
+VALUE@@spi_sck_o@@OUTPUT@@0@@0@@-@@neumann_soc@@No
+VALUE@@sdc_miso_i@@INPUT@@0@@0@@SDC = Wally's 2nd SPI master (SD...@@neumann_soc@@No
+VALUE@@sdc_mosi_o@@OUTPUT@@0@@0@@-@@neumann_soc@@No
+VALUE@@sdc_cs_o@@OUTPUT@@3@@0@@-@@neumann_soc@@No
+VALUE@@sdc_sck_o@@OUTPUT@@0@@0@@-@@neumann_soc@@No

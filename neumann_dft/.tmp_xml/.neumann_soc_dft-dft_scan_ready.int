@@ -1,0 +1,9 @@
+INPUT@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports@@/home/cdsllab/Neumann/neumann/neumann_dft/html_reports/data_files/@@neumann_soc@@dft-dft_scan_ready@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/moresimple.rpt@@data_files/neumann_soc_dft-dft_scan_ready_moresimple.rpt@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/no_msg_reporting_rules.rpt@@data_files/neumann_soc_dft-dft_scan_ready_no_msg_reporting_rules.rpt@@
+REGEN@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/dft/stuck_at_coverage.rpt@@data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage.rpt.html@@
+REGEN@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/dft/stuck_at_coverage_audit.rpt@@data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage_audit.rpt.html@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/dft/stuck_at_coverage.rpt@@data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage.rpt@@
+COPY@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/dft/stuck_at_coverage_audit.rpt@@data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage_audit.rpt@@
+PROCESS@@timing@@starc@@openmore@@morelint@@lowpower@@lint@@erc@@area@@Audits@@clock-reset@@dft_dsm@@latch@@miscellaneous@@power_est@@simulation@@starc2002@@starc2005@@dft@@SpyGlass
+COPY@@/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass.log@@data_files/neumann_soc_dft-dft_scan_ready_spyglass.log@@

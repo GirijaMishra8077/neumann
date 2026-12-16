@@ -1,0 +1,15 @@
+Date Created     : 16-12-2026 12:03:25
+SpyGlass Version : SpyGlass_vW-2024.09-SP2-8
+Project Name     : neumann_cdc
+Goal Name        : cdc/cdc_setup_check
+Scenario Name    : default_scenario
+Top              : neumann_soc
+
+Message Summary
+Severity   Non-Waived  Waived
+FATAL           0         0
+ERROR           0         0
+WARNING         3         3
+INFO           42         0
+
+-dashboard_data sync_crossings 0

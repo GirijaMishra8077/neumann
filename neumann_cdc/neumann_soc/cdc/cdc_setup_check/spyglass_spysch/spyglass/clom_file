@@ -1,0 +1,173 @@
+##This file is genrated to have command line decompiled Info even in Console
+##(To generate SIGN_OFF report having command line decompiled)
+Run Setup Info
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+===============================================================================
+Option          Value             Origin  File                           LineNo
+===============================================================================
++incdir         config            CmdLine -                              -
+                rtl/peripherals/config/shared CmdLine -                              -
+                rtl/core          CmdLine -                              -
+--goal_info     cdc/cdc_setup_check@ CmdLine -                              -
+--strict_sgdc_check <ON>              Config  $SPYGLASS_HOME/.spyglass.setup 40
+-awl            neumann_lint.awl  CmdLine -                              -
+-batch          <ON>              CmdLine -                              -
+-dbdir          ./neumann_cdc/neumann_soc/.SG_SaveRestoreDB CmdLine -                              -
+-enableSV09     <ON>              CmdLine -                              -
+-enable_const_prop_thru_seq <ON>              CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 60
+-enable_save_restore <ON>              CmdLine -                              -
+-enable_save_restore_builtin true              CmdLine -                              -
+-ignorerules    QualifierSetup    CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 138
+-inferblackbox  <ON>              Config  $SPYGLASS_HOME/.spyglass.setup 30
+-lib            WORK=>./neumann_cdc/neumann_soc/WORK CmdLine -                              -
+                SYNOPSYS=>$SPYGLASS_HOME/vhdl_libs/Linux4/SYNOPSYS Config  $SPYGLASS_HOME/.spyglass.setup 25
+-mixed          <ON>              CmdLine -                              -
+-mthresh        200000            CmdLine -                              -
+-nl             <ON>              CmdLine -                              -
+-overloadrules  Clock_info03a+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 80
+                Clock_info05+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 83
+                Clock_info05a+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 86
+                Clock_info05b+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 89
+                Ac_resetvalue01+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 92
+                Reset_info09a+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 95
+                Clock_converge01+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 98
+                Reset_check03+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 103
+                Reset_check11+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 106
+                Reset_check12+severity=Error+msgLabel=NORMAL_WARNING CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 109
+                Reset_check12+severity=Info+msgLabel=CORNER_WARNING CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 110
+                Clock_info03c+severity=Error CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 115
+-policy         clock-reset       CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 53
+-projectwdir    ./neumann_cdc     CmdLine -                              -
+-report         moresimple        Config  $SPYGLASS_HOME/.spyglass.setup 17
+-rules          Clock_info03a     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 79
+                Clock_info05      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 82
+                Clock_info05b     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 88
+                Ac_resetvalue01   CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 91
+                Reset_info09a     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 94
+                Clock_converge01  CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 97
+                Ar_converge01     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 100
+                Reset_check03     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 102
+                Reset_check11     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 105
+                Reset_check12     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 108
+                Clock_info03b     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 112
+                Clock_info03c     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 114
+                Setup_port01      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 117
+                Setup_blackbox01  CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 119
+                Clock_check10     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 121
+                Clock_info15      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 123
+                Ar_syncrst_setupcheck01 CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 125
+                Info_Case_Analysis CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 127
+                Clock_info05c     CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 129
+                FalsePathSetup    CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 130
+                Setup_library01   CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 132
+                Clock_info01      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 134
+                Reset_info01      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 136
+-sdc_generate_cfp yes               CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 69
+-sgdc           neumann_cdc.sgdc  CmdLine -                              -
+-sortmethod     du                Config  $SPYGLASS_HOME/.spyglass.setup 27
+-template       cdc/cdc_setup_check CmdLine -                              -
+-templatedir    /cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff CmdLine -                              -
+-top            neumann_soc       CmdLine -                              -
+-use_advcdc_features <ON>              CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 61
+-wdir           ./neumann_cdc/neumann_soc/cdc/cdc_setup_check CmdLine -                              -
+<design_files>  rtl/bus/ebu3.sv   APICall -                              -
+                rtl/bus/obi2ahb_d.v APICall -                              -
+                rtl/bus/obi2ahb_i.v APICall -                              -
+                rtl/core/cluster_clock_gating.sv APICall -                              -
+                rtl/core/rv32i_alu.v APICall -                              -
+                rtl/core/rv32i_compressed_decoder.v APICall -                              -
+                rtl/core/rv32i_controller.v APICall -                              -
+                rtl/core/rv32i_core.v APICall -                              -
+                rtl/core/rv32i_cs_registers.v APICall -                              -
+                rtl/core/rv32i_debug_unit.v APICall -                              -
+                rtl/core/rv32i_decoder.v APICall -                              -
+                rtl/core/rv32i_ex_block.v APICall -                              -
+                rtl/core/rv32i_fetch_fifo.v APICall -                              -
+                rtl/core/rv32i_id_stage.v APICall -                              -
+                rtl/core/rv32i_if_stage.v APICall -                              -
+                rtl/core/rv32i_int_controller.v APICall -                              -
+                rtl/core/rv32i_load_store_unit.v APICall -                              -
+                rtl/core/rv32i_prefetch_buffer.v APICall -                              -
+                rtl/core/rv32i_register_file.v APICall -                              -
+                rtl/debug/uart_debug_unit.v APICall -                              -
+                rtl/debug/uart_rx.v APICall -                              -
+                rtl/debug/uart_tx.v APICall -                              -
+                rtl/peripherals/src/cvw.sv APICall -                              -
+                rtl/peripherals/src/generic/flop/flop.sv APICall -                              -
+                rtl/peripherals/src/generic/flop/flopen.sv APICall -                              -
+                rtl/peripherals/src/generic/flop/flopenl.sv APICall -                              -
+                rtl/peripherals/src/generic/flop/flopenr.sv APICall -                              -
+                rtl/peripherals/src/generic/flop/flopr.sv APICall -                              -
+                rtl/peripherals/src/generic/flop/synchronizer.sv APICall -                              -
+                rtl/peripherals/src/generic/mem/ram1p1rwbe.sv APICall -                              -
+                rtl/peripherals/src/generic/mux.sv APICall -                              -
+                rtl/peripherals/src/mmu/adrdec.sv APICall -                              -
+                rtl/peripherals/src/mmu/adrdecs.sv APICall -                              -
+                rtl/peripherals/src/uncore/ahbapbbridge.sv APICall -                              -
+                rtl/peripherals/src/uncore/clint_apb.sv APICall -                              -
+                rtl/peripherals/src/uncore/gpio_apb.sv APICall -                              -
+                rtl/peripherals/src/uncore/plic_apb.sv APICall -                              -
+                rtl/peripherals/src/uncore/pwm_apb.sv APICall -                              -
+                rtl/peripherals/src/uncore/ram_ahb.sv APICall -                              -
+                rtl/peripherals/src/uncore/rom_ahb.sv APICall -                              -
+                rtl/peripherals/src/uncore/spi_apb.sv APICall -                              -
+                rtl/peripherals/src/uncore/spi_controller.sv APICall -                              -
+                rtl/peripherals/src/uncore/spi_fifo.sv APICall -                              -
+                rtl/peripherals/src/uncore/uartPC16550D.sv APICall -                              -
+                rtl/peripherals/src/uncore/uart_apb.sv APICall -                              -
+                rtl/peripherals/src/uncore/uncore.sv APICall -                              -
+                rtl/sys/irq_enc.v APICall -                              -
+                rtl/sys/rst_sync.v APICall -                              -
+                rtl/top/neumann_soc.sv APICall -                              -
+                synth/rtl_synth/rom1p1r_bootrom.sv APICall -                              -
+
+
+Rules Parameter
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+===============================================================================
+Parameter       Origin  File                           LineNo
+===============================================================================
+-cdc_reduce_pessimism CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 72
+VALUE -- +use_multi_arc
+(KNOWN_PARAM)
+-enable_debug_data CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 67
+VALUE -- yes
+(KNOWN_PARAM)
+-handle_combo_arc CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 70
+VALUE -- yes
+(KNOWN_PARAM)
+-hier_wild_card CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 68
+VALUE -- no
+(KNOWN_PARAM)
+-use_inferred_abstract_port CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 71
+VALUE -- yes
+(KNOWN_PARAM)
+
+
+Policy Info
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+===============================================================================
+NameOfPolicy    VersionNumber   Path (from where policy loaded)
+===============================================================================
+spyglass        SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/spyglass
+clock-reset     SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/clock
+timing          SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/timing
+starcad-21      SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starcad-21
+starc2005       SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starc2005
+starc2002       SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starc2002
+starc           SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starc
+simulation      SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/simulation
+power_est       SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/power_est
+openmore        SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/openmore
+morelint        SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/morelint
+miscellaneous   SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/miscellaneous
+lowpower        5.6.1           $SPYGLASS_HOME/policies/lowpower
+lint            SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/lint
+latch           SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/latch
+erc             SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/erc
+dft_dsm         SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/dft_dsm
+dft             SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/dft
+area            SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/area
+Audits          SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/Audits
+
+

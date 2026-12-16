@@ -1,0 +1,88 @@
+rv32i_core,rtl/top/neumann_soc.sv_86,1,clock_en_i,1'b1
+rv32i_core,rtl/top/neumann_soc.sv_86,1,core_id_i,4'd0
+rv32i_core,rtl/top/neumann_soc.sv_86,1,cluster_id_i,6'd0
+rv32i_core,rtl/top/neumann_soc.sv_86,1,boot_addr_i,BOOT_ADDR
+rv32i_core,rtl/top/neumann_soc.sv_86,1,debug_halt_i,1'b0
+rv32i_core,rtl/top/neumann_soc.sv_86,1,debug_resume_i,1'b0
+cluster_clock_gating,rtl/core/rv32i_register_file.v_62,1,1
+ram_ahb,rtl/peripherals/src/uncore/uncore.sv_103,1,1
+rom_ahb,rtl/peripherals/src/uncore/uncore.sv_109,1,1
+clint_apb,rtl/peripherals/src/uncore/uncore.sv_116,1,1
+plic_apb,rtl/peripherals/src/uncore/uncore.sv_124,1,1
+gpio_apb,rtl/peripherals/src/uncore/uncore.sv_133,1,1
+gpio_apb,rtl/peripherals/src/uncore/uncore.sv_133,1,iof1,'0
+uart_apb,rtl/peripherals/src/uncore/uncore.sv_142,1,1
+uart_apb,rtl/peripherals/src/uncore/uncore.sv_142,1,DSRb,1'b1
+uart_apb,rtl/peripherals/src/uncore/uncore.sv_142,1,DCDb,1'b1
+uart_apb,rtl/peripherals/src/uncore/uncore.sv_142,1,CTSb,1'b0
+uart_apb,rtl/peripherals/src/uncore/uncore.sv_142,1,RIb,1'b1
+spi_apb,rtl/peripherals/src/uncore/uncore.sv_153,1,1
+spi_apb,rtl/peripherals/src/uncore/uncore.sv_162,1,1
+pwm_apb,rtl/peripherals/src/uncore/uncore.sv_171,1,1
+adrdecs,rtl/peripherals/src/uncore/uncore.sv_89,1,AccessRW,1'b1
+adrdecs,rtl/peripherals/src/uncore/uncore.sv_89,1,AccessRX,1'b1
+adrdecs,rtl/peripherals/src/uncore/uncore.sv_89,1,AccessRWXC,1'b1
+flopenl,rtl/peripherals/src/uncore/uncore.sv_215,1,val,13'b1
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_37,1,Base,P.DTIM_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_37,1,Range,P.DTIM_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_37,1,Supported,P.DTIM_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_37,1,SizeMask,SUPPORTED_SIZE
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_38,1,Base,P.IROM_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_38,1,Range,P.IROM_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_38,1,Supported,P.IROM_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_38,1,SizeMask,SUPPORTED_SIZE
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_39,1,Base,P.EXT_MEM_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_39,1,Range,P.EXT_MEM_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_39,1,Supported,P.EXT_MEM_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_39,1,SizeMask,SUPPORTED_SIZE
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_40,1,Base,P.BOOTROM_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_40,1,Range,P.BOOTROM_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_40,1,Supported,P.BOOTROM_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_40,1,SizeMask,SUPPORTED_SIZE
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_41,1,Base,P.UNCORE_RAM_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_41,1,Range,P.UNCORE_RAM_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_41,1,Supported,P.UNCORE_RAM_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_41,1,SizeMask,SUPPORTED_SIZE
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_42,1,Base,P.CLINT_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_42,1,Range,P.CLINT_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_42,1,Supported,P.CLINT_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_42,1,SizeMask,SUPPORTED_SIZE
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_43,1,Base,P.GPIO_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_43,1,Range,P.GPIO_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_43,1,Supported,P.GPIO_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_43,1,SizeMask,SIZE_W
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_44,1,Base,P.UART_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_44,1,Range,P.UART_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_44,1,Supported,P.UART_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_44,1,SizeMask,SIZE_B
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_45,1,Base,P.PLIC_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_45,1,Range,P.PLIC_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_45,1,Supported,P.PLIC_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_45,1,SizeMask,SIZE_W
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_46,1,Base,P.SDC_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_46,1,Range,P.SDC_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_46,1,Supported,P.SDC_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_46,1,SizeMask,(SUPPORTED_SIZE & SIZE_WD)
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_47,1,Base,P.SPI_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_47,1,Range,P.SPI_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_47,1,Supported,P.SPI_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_47,1,SizeMask,SIZE_W
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_48,1,Base,P.PWM_BASE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_48,1,Range,P.PWM_RANGE[(P.PA_BITS - 1):0] 
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_48,1,Supported,P.PWM_SUPPORTED
+adrdec,rtl/peripherals/src/mmu/adrdecs.sv_48,1,SizeMask,SIZE_W
+flopenr,rtl/peripherals/src/uncore/ram_ahb.sv_71,1,1
+ram1p1rwbe,rtl/peripherals/src/uncore/ram_ahb.sv_62,1,ce,1'b1
+ram1p1rwbe_64x128,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_40,1,1
+ram1p1rwbe_64x44,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_50,1,1
+ram1p1rwbe_64x22,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_60,1,1
+flopen,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_91,1,1
+rom1p1r,rtl/peripherals/src/uncore/rom_ahb.sv_38,1,ce,1'b1
+spi_fifo,rtl/peripherals/src/uncore/spi_apb.sv_277,1,wen,1'b1
+spi_fifo,rtl/peripherals/src/uncore/spi_apb.sv_300,1,ren,1'b1
+flopenr,rtl/peripherals/src/uncore/ram_ahb.sv_71,1,1
+ram1p1rwbe,rtl/peripherals/src/uncore/ram_ahb.sv_62,1,ce,1'b1
+ram1p1rwbe_64x128,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_40,1,1
+ram1p1rwbe_64x44,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_50,1,1
+ram1p1rwbe_64x22,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_60,1,1
+flopen,rtl/peripherals/src/generic/mem/ram1p1rwbe.sv_91,1,1

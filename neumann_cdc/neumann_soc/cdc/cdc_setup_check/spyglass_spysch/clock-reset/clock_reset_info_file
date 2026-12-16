@@ -1,0 +1,91 @@
+Enabled Sync-Enable
+Enabled Clock_Gate-Sync
+Enabled Recirculation
+BEGIN::INFO
+SGDC current_design = neumann_soc
+clock =
+clk_i
+v_ext
+END::INFO
+BEGIN::INFO
+SGDC current_design = neumann_soc
+reset =
+rst_ni
+END::INFO
+BEGIN INFO::CASE-ANALYSIS-SETTING
+node name=neumann_soc.test_en_i and value=0
+END INFO::CASE-ANALYSIS-SETTING
+BEGIN INFO :: CLOCKS INFORMATION
+Clk-Name=neumann_soc.clk_i::Pos-Flop=200793::Neg-Flop=6::UnKnown-Flop=0::Gating=Yes
+Clk-Name=v_ext::Pos-Flop=-::Neg-Flop=-::UnKnown-Flop=-::Gating=-
+END CLOCKS INFORMATION
+BEGIN INFO :: CLOCK SOURCES
+PRIMARY:
+
+neumann_soc.clk_i
+
+BLACK-BOX:
+
+
+UNDRIVEN:
+
+
+DERIVED:
+
+
+GATED:
+
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[1].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[2].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[3].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[4].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[5].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[6].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[7].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[8].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[9].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[10].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[11].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[12].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[13].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[14].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[15].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[16].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[17].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[18].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[19].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[20].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[21].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[22].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[23].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[24].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[25].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[26].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[27].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[28].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[29].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[30].g_cg.mem_clk  :
+neumann_soc.u_core.id_stage_i.registers_i.\g_reg[31].g_cg.mem_clk  :
+neumann_soc.u_core.clk :
+
+END::CLOCK-INFO
+BEGIN INFO :: RESET SOURCES
+PRIMARY:
+
+neumann_soc.rst_ni
+
+BLACK-BOX:
+
+
+UNDRIVEN:
+
+
+DERIVED:
+
+neumann_soc.u_rst.sync_q[1] :neumann_soc.rst_ni
+
+GATED:
+
+neumann_soc.rst_n :
+
+END::RESET-INFO

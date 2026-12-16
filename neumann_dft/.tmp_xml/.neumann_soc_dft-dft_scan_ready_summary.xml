@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<goal_summary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:noNamespaceSchemaLocation="file://Dashboard/goal_xml.xsd">
+<!-- This file schema is internal to Atrenta DashBoard and subject to change in future without notice --> 
+<goal name="dft/dft_scan_ready"/>
+<top name="neumann_soc"/>
+<dir name="/home/cdsllab/Neumann/neumann/neumann_dft/consolidated_reports/neumann_soc_dft_dft_scan_ready/"/>
+<log name="/home/cdsllab/Neumann/neumann/neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass.log" link="data_files/neumann_soc_dft-dft_scan_ready_spyglass.log"/>
+  <std_reports> 
+<report name="moresimple" link="data_files/neumann_soc_dft-dft_scan_ready_moresimple.rpt" tooltip="moresimple.rpt" />
+<report name="no_msg_reporting_rules" link="data_files/neumann_soc_dft-dft_scan_ready_no_msg_reporting_rules.rpt" tooltip="no_msg_reporting_rules.rpt" />
+  </std_reports> 
+<tech_reports> 
+   <technology name="DFT"> 
+<report name="stuck_at_coverage" link="data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage.rpt.html" tooltip="stuck_at_coverage.rpt" />
+<report name="stuck_at_coverage_audit" link="data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage_audit.rpt.html" tooltip="stuck_at_coverage_audit.rpt" />
+   </technology> 
+</tech_reports> 
+<statistics fatal="0" error="0" warning="5" info="32" waived_error="0" waived_warning="0" waived_info="0" /> 
+<tech_summary> 
+   <technology name="DFT( DFT Scan Summary )"> 
+<item name="Initial Fault Coverage= 99.9%" link="data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage_audit.rpt" /> 
+<item name="Initial Test Coverage= 100.0%" link="data_files/neumann_soc_dft-dft_scan_ready_stuck_at_coverage_audit.rpt" /> 
+   </technology> 
+</tech_summary> 
+</goal_summary> 

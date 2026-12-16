@@ -1,0 +1,6 @@
+
+clock@@name@@neumann_soc.clk_i@@domain@@d_core@@period@@20@@
+clock@@domain@@d_ext@@tag@@v_ext@@
+reset@@name@@rst_ni@@value@@0@@async@@
+quasi_static@@fetch_enable_i@@
+set_case_analysis@@test_en_i@@0@@

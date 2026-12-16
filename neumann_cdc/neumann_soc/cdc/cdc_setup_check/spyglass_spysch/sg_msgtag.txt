@@ -1,0 +1,192 @@
+9 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+1
+10 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@5"]
+"SETUP_PORT_SDC_TAG"
+2
+11 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+3
+12 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@14"]
+"SETUP_PORT_SDC_TAG"
+4
+13 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+5
+14 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@26"]
+"SETUP_PORT_SDC_TAG"
+6
+15 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+7
+16 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@19"]
+"SETUP_PORT_SDC_TAG"
+8
+17 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+9
+18 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@19"]
+"SETUP_PORT_SDC_TAG"
+10
+19 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+11
+20 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@19"]
+"SETUP_PORT_SDC_TAG"
+12
+21 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+13
+22 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@23"]
+"SETUP_PORT_SDC_TAG"
+14
+23 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+15
+24 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@23"]
+"SETUP_PORT_SDC_TAG"
+16
+26 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+17
+27 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["53@@11"]
+"SETUP_PORT_SDC_TAG"
+18
+28 "Setup_port01" 1
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/clock-reset/Setup_port01/neumann_soc.csv"]
+60 "Reset_info01" 1
+"RESET_INFO_01_SS_SCH"
+1
+61 "Reset_info01" 1
+"RESET_INFO_01_SS_SCH"
+3
+62 "Reset_info01" 1
+"RESET_INFO_01_SS_SCH"
+2
+-1 "Clock_info01" 3
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[22]
+"RULEGROUP"
+["clock-reset/FIND"]
+-1 "Clock_info03b" 3
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[11]
+"RULEGROUP"
+["clock-reset/INFORMATION/Clock_info03"]
+-1 "Clock_info15" 3
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[16]
+"RULEGROUP"
+["clock-reset/INFORMATION"]
+-1 "DetectTopDesignUnits" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "ElabSummary" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "FLAT_504" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "Info_Case_Analysis" 5
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[18]
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+"SPG_RULETAG_SCH_INFO_RULE"
+"Show Info Case Analysis Data"
+-1 "Propagate_Clocks" 3
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[-1]
+"RULEGROUP"
+["clock-reset/INFORMATION"]
+-1 "Propagate_Resets" 3
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[-1]
+"RULEGROUP"
+["clock-reset/INFORMATION"]
+-1 "Reset_info01" 3
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[23]
+"RULEGROUP"
+["clock-reset/FIND"]
+-1 "SYNTH_5143" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "SYNTH_5166" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "Setup_port01" 3
+"TEMPLATE"
+["cdc/cdc_setup_check"]
+"RULE_ORDER"
+[13]
+"RULEGROUP"
+["clock-reset/SETUP"]
+-1 "WRN_1024" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"

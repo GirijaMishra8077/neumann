@@ -1,0 +1,103 @@
+ALL FLOPS are constrained in the module: neumann_soc
+BEGIN INFO
+No Clock Domain attached to net: neumann_soc.u_core.clk
+The net clocks following flops/latches: 
+ neumann_soc.u_core.id_stage_i.int_controller_i.irq_id_q[4](flop) in module: rv32i_int_controller (Data Pin set to: 0)
+END INFO
+BEGIN::UNCONS-CLOCK-SOURCE-INFO
+neumann_soc.clk_i : Primary Clock
+END::UNCONS-CLOCK-SOURCE-INFO
+BEGIN INFO
+No Clock Domain attached to net: neumann_soc.clk_i
+The net clocks following flops/latches: 
+ neumann_soc.u_core.debug_unit.addr_q[0](flop) in module: rv32i_debug_unit (Data Pin set to: 0)
+ neumann_soc.u_core.debug_unit.addr_q[1](flop) in module: rv32i_debug_unit (Data Pin set to: 0)
+ neumann_soc.u_dbg.u_rx.st[2](flop) in module: uart_rx (Data Pin set to: 0)
+ neumann_soc.u_dbg.u_tx.st[2](flop) in module: uart_tx (Data Pin set to: 0)
+ neumann_soc.u_dbg.dbg_addr_o[0](flop) in module: uart_debug_unit (Data Pin set to: 0)
+ neumann_soc.u_dbg.dbg_addr_o[1](flop) in module: uart_debug_unit (Data Pin set to: 0)
+ neumann_soc.u_dbg.step[1](flop) in module: uart_debug_unit (Data Pin set to: 0)
+ neumann_soc.u_dbg.step[2](flop) in module: uart_debug_unit (Data Pin set to: 0)
+ neumann_soc.u_dbg.resp_len[1](flop) in module: uart_debug_unit (Data Pin set to: 0)
+END INFO
+BEGIN::UNCONS-CLOCK-SOURCE-INFO
+neumann_soc.clk_i : Primary Clock
+END::UNCONS-CLOCK-SOURCE-INFO
+BEGIN INFO
+No Clock Domain attached to net: neumann_soc.HCLK
+The net clocks following flops/latches: 
+ neumann_soc.u_uncore.\ram.ram .haddrreg.q[32](flop) in module: flopenr (Data Pin set to: 0)
+ neumann_soc.u_uncore.\ram.ram .haddrreg.q[33](flop) in module: flopenr (Data Pin set to: 0)
+ neumann_soc.u_uncore.ahbapbbridge.selreg.q[6](flop) in module: flopenr (Data Pin set to: 0)
+ neumann_soc.u_uncore.hseldelayreg.q[1](flop) in module: flopenl (Data Pin set to: 0)
+ neumann_soc.u_uncore.hseldelayreg.q[2](flop) in module: flopenl (Data Pin set to: 0)
+ neumann_soc.u_uncore.hseldelayreg.q[12](flop) in module: flopenl (Data Pin set to: 0)
+ neumann_soc.u_dram.haddrreg.q[32](flop) in module: flopenr (Data Pin set to: 0)
+ neumann_soc.u_dram.haddrreg.q[33](flop) in module: flopenr (Data Pin set to: 0)
+END INFO
+BEGIN::UNCONS-CLOCK-SOURCE-INFO
+neumann_soc.clk_i : Primary Clock
+END::UNCONS-CLOCK-SOURCE-INFO
+BEGIN INFO
+No Clock Domain attached to net: neumann_soc.u_uncore.PCLK
+The net clocks following flops/latches: 
+ neumann_soc.u_uncore.\plic.plic .Dout[15](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[16](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[17](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[18](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[19](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[20](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[21](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[22](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[23](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[24](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[25](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[26](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[27](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[28](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[29](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[30](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\plic.plic .Dout[31](flop) in module: plic_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.sync[0](flop) in module: synchronizer (Data Pin set to: 1)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.sync[1](flop) in module: synchronizer (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.sync[2](flop) in module: synchronizer (Data Pin set to: 1)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.sync[3](flop) in module: synchronizer (Data Pin set to: 1)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.mid[0](flop) in module: synchronizer (Data Pin set to: 1)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.mid[1](flop) in module: synchronizer (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.mid[2](flop) in module: synchronizer (Data Pin set to: 1)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.mid[3](flop) in module: synchronizer (Data Pin set to: 1)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.FCR[1](flop) in module: uartPC16550D (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.FCR[2](flop) in module: uartPC16550D (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.FCR[4](flop) in module: uartPC16550D (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.FCR[5](flop) in module: uartPC16550D (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.LSR[0](flop) in module: uartPC16550D (Data Pin set to: 0)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.txsr[0](flop) in module: uartPC16550D (Data Pin set to: 1)
+ neumann_soc.u_uncore.\uartgen.uart .uartPC.txsr[1](flop) in module: uartPC16550D (Data Pin set to: 1)
+ neumann_soc.u_uncore.\spi.spi .TransmitData[8](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[12](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[13](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[14](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[15](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[24](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[25](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[26](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[27](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[28](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[29](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\spi.spi .Dout[30](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .TransmitData[8](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[12](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[13](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[14](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[15](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[24](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[25](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[26](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[27](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[28](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[29](flop) in module: spi_apb (Data Pin set to: 0)
+ neumann_soc.u_uncore.\sdc.sdc .Dout[30](flop) in module: spi_apb (Data Pin set to: 0)
+END INFO
+BEGIN::UNCONS-CLOCK-SOURCE-INFO
+neumann_soc.clk_i : Primary Clock
+END::UNCONS-CLOCK-SOURCE-INFO

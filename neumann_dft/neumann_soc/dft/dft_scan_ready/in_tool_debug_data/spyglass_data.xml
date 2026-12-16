@@ -1,0 +1,2601 @@
+<CWD>/home/cdsllab/Neumann/neumann</CWD>
+<ENVVAR>
+	<env name="SHELL">
+		<value>/bin/bash</value>
+	</env>
+	<env name="SESSION_MANAGER">
+		<value>local/unix:@/tmp/.ICE-unix/6329,unix/unix:/tmp/.ICE-unix/6329</value>
+	</env>
+	<env name="LMOD_FAMILY_SYNOPSYS_SPYGLASS_VERSION">
+		<value>W-2024.09-SP2-8</value>
+	</env>
+	<env name="COLORTERM">
+		<value>truecolor</value>
+	</env>
+	<env name="HISTCONTROL">
+		<value>ignoredups</value>
+	</env>
+	<env name="XDG_MENU_PREFIX">
+		<value>gnome-</value>
+	</env>
+	<env name="LMOD_FAMILY_SYNOPSYS_SPYGLASS">
+		<value>synopsys/spyglass</value>
+	</env>
+	<env name="SPYGLASS_ENABLE_SYS_IPC_SERVER">
+		<value>yes</value>
+	</env>
+	<env name="HISTSIZE">
+		<value>1000</value>
+	</env>
+	<env name="HOSTNAME">
+		<value>cdsl18.cdsl.iitbbs.ac.in</value>
+	</env>
+	<env name="SPYGLASS_TCL_SHELL">
+		<value>ok</value>
+	</env>
+	<env name="SPYGLASS_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME</value>
+	</env>
+	<env name="FPATH">
+		<value>/usr/share/lmod/lmod/init/ksh_funcs</value>
+	</env>
+	<env name="SPYGLASS_USE_SNPSMEM">
+		<value>yes</value>
+	</env>
+	<env name="_ModuleTable002_">
+		<value>b3BzeXMvc3B5Z2xhc3MiXSA9IHsKZGVwVCA9IHsKZGVwQSA9IHsKewpzbiA9ICJzeW5vcHN5cy9jb21tb24iLAp2ZXJzaW9uID0gewpraW5kID0gImJvb2wiLAp2YWx1ZSA9IHRydWUsCn0sCn0sCn0sCn0sCmZuID0gIi9jYWQvbW9kdWxlZmlsZXMvc3lub3BzeXMvc3B5Z2xhc3MvVy0yMDI0LjA5LVNQMi04Lmx1YSIsCmZ1bGxOYW1lID0gInN5bm9wc3lzL3NweWdsYXNzL1ctMjAyNC4wOS1TUDItOCIsCmxvYWRPcmRlciA9IDIsCnByb3BUID0ge30sCnN0YWNrRGVwdGggPSAwLApzdGF0dXMgPSAiYWN0aXZlIiwKdXNlck5hbWUgPSAic3lub3BzeXMvc3B5Z2xhc3MvVy0yMDI0LjA5LVNQMi04IiwKd1YgPSAiKncuKnpmaW5hbC0uMDAwMDAyMDI0LjAwMDAwMDAwOS4qc3AuMDAw</value>
+	</env>
+	<env name="GUESTFISH_OUTPUT">
+		<value>\e[0m</value>
+	</env>
+	<env name="SSH_AUTH_SOCK">
+		<value>/run/user/5000/keyring/ssh</value>
+	</env>
+	<env name="__LMOD_REF_COUNT_MODULEPATH">
+		<value>/cad/modulefiles:2;/etc/scl/modulefiles:2;/etc/modulefiles:1;/usr/share/modulefiles:1;/usr/share/modulefiles/Linux:1;/usr/share/modulefiles/Core:1;/usr/share/lmod/lmod/modulefiles/Core:1</value>
+	</env>
+	<env name="SPYGLASS_IPC_SERVER_APP_INFO">
+		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@919</value>
+	</env>
+	<env name="XMODIFIERS">
+		<value>@im=ibus</value>
+	</env>
+	<env name="DESKTOP_SESSION">
+		<value>gnome</value>
+	</env>
+	<env name="LMOD_DIR">
+		<value>/usr/share/lmod/lmod/libexec</value>
+	</env>
+	<env name="SPYGLASS_SPYAUTH_FILE">
+		<value>/tmp/spyAuthFileList4958531797402919</value>
+	</env>
+	<env name="PWD">
+		<value>/home/cdsllab/Neumann/neumann</value>
+	</env>
+	<env name="SPYGLASS_IPC_SERVER_APP_PID">
+		<value>496062</value>
+	</env>
+	<env name="XDG_SESSION_DESKTOP">
+		<value>gnome</value>
+	</env>
+	<env name="LOGNAME">
+		<value>cdsllab</value>
+	</env>
+	<env name="CMD_FILE_PATH">
+		<value>/tmp/cmdfile_495853</value>
+	</env>
+	<env name="XDG_SESSION_TYPE">
+		<value>x11</value>
+	</env>
+	<env name="MODULESHOME">
+		<value>/usr/share/lmod/lmod</value>
+	</env>
+	<env name="SAVE_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+	</env>
+	<env name="MANPATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/power_est/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/morelint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lowpower/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/latch/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/erc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/constraints/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/clock/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/auto-verify/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/help_doc/man:/usr/share/lmod/lmod/share/man:/usr/share/man:</value>
+	</env>
+	<env name="SYSTEMD_EXEC_PID">
+		<value>6346</value>
+	</env>
+	<env name="SG_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME</value>
+	</env>
+	<env name="XAUTHORITY">
+		<value>/run/user/5000/gdm/Xauthority</value>
+	</env>
+	<env name="GUESTFISH_RESTORE">
+		<value>\e[0m</value>
+	</env>
+	<env name="SPYGLASS_LD_PRELOAD">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/libreplacemalloc.so</value>
+	</env>
+	<env name="WINDOWPATH">
+		<value>2</value>
+	</env>
+	<env name="LD_PRELOAD">
+		<value/>
+	</env>
+	<env name="GDM_LANG">
+		<value>en_IN.UTF-8</value>
+	</env>
+	<env name="SPYGLASS_CHECKER_PID_FILE_VAR">
+		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@495853919</value>
+	</env>
+	<env name="__LMOD_REF_COUNT_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:1;/home/cdsllab/.local/bin:1;/home/cdsllab/bin:1;/usr/share/Modules/bin:1;/usr/local/bin:1;/usr/local/sbin:1;/usr/bin:1;/usr/sbin:1</value>
+	</env>
+	<env name="__MODULES_SHARE_MANPATH">
+		<value>:1</value>
+	</env>
+	<env name="HOME">
+		<value>/home/cdsllab</value>
+	</env>
+	<env name="USERNAME">
+		<value>cdsllab</value>
+	</env>
+	<env name="SHLIB_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4:::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4::/usr/lib:/lib</value>
+	</env>
+	<env name="_ModuleTable_Sz_">
+		<value>4</value>
+	</env>
+	<env name="LANG">
+		<value/>
+	</env>
+	<env name="SAVE_CATALOG">
+		<value>PATH</value>
+	</env>
+	<env name="LS_COLORS">
+		<value>rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=01;37;41:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=01;36:*.au=01;36:*.flac=01;36:*.m4a=01;36:*.mid=01;36:*.midi=01;36:*.mka=01;36:*.mp3=01;36:*.mpc=01;36:*.ogg=01;36:*.ra=01;36:*.wav=01;36:*.oga=01;36:*.opus=01;36:*.spx=01;36:*.xspf=01;36:</value>
+	</env>
+	<env name="XDG_CURRENT_DESKTOP">
+		<value>GNOME</value>
+	</env>
+	<env name="SG_CONSOLE_SE">
+		<value>1</value>
+	</env>
+	<env name="VTE_VERSION">
+		<value>6402</value>
+	</env>
+	<env name="SPG_CMD_PARSE_TO_GET_SCREEN_OUT_SETTING">
+		<value>no</value>
+	</env>
+	<env name="LMOD_SETTARG_FULL_SUPPORT">
+		<value>no</value>
+	</env>
+	<env name="GUESTFISH_PS1">
+		<value>\[\e[1;32m\]&gt;&lt;fs&gt;\[\e[0;31m\] </value>
+	</env>
+	<env name="TMPDIR">
+		<value/>
+	</env>
+	<env name="GNOME_TERMINAL_SCREEN">
+		<value>/org/gnome/Terminal/screen/22160e67_b8e8_4382_a374_c8a77b415b35</value>
+	</env>
+	<env name="LMOD_VERSION">
+		<value>9.4.2</value>
+	</env>
+	<env name="SPYGLASS_DW_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/dw_support</value>
+	</env>
+	<env name="_ModuleTable003_">
+		<value>MDAwMDAyLip6ZmluYWwtLjAwMDAwMDAwOC4qemZpbmFsIiwKfSwKfSwKbXBhdGhBID0gewoiL2NhZC9tb2R1bGVmaWxlcyIsICIvZXRjL3NjbC9tb2R1bGVmaWxlcyIsICIvY2FkL21vZHVsZWZpbGVzIiwgIi9ldGMvc2NsL21vZHVsZWZpbGVzIiwgIi9ldGMvbW9kdWxlZmlsZXMiLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxlcyIsICIvdXNyL3NoYXJlL21vZHVsZWZpbGVzL0xpbnV4IiwgIi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvQ29yZSIsICIvdXNyL3NoYXJlL2xtb2QvbG1vZC9tb2R1bGVmaWxlcy9Db3JlIiwKfSwKc3lzdGVtQmFzZU1QQVRIID0gIi9jYWQvbW9kdWxlZmlsZXM6L2V0Yy9zY2wvbW9kdWxlZmlsZXM6L2NhZC9tb2R1bGVmaWxlczovZXRjL3NjbC9tb2R1bGVm</value>
+	</env>
+	<env name="MODULEPATH_ROOT">
+		<value>/usr/share/modulefiles</value>
+	</env>
+	<env name="XDG_SESSION_CLASS">
+		<value>user</value>
+	</env>
+	<env name="SPYGLASS_LICENSE_QUEUING_INTERVAL">
+		<value>24000 10</value>
+	</env>
+	<env name="LMOD_PKG">
+		<value>/usr/share/lmod/lmod</value>
+	</env>
+	<env name="SNPSLMD_LICENSE_FILE">
+		<value>27020@14.139.1.126</value>
+	</env>
+	<env name="TERM">
+		<value>xterm-256color</value>
+	</env>
+	<env name="LESSOPEN">
+		<value>||/usr/bin/lesspipe.sh %s</value>
+	</env>
+	<env name="USER">
+		<value>cdsllab</value>
+	</env>
+	<env name="SG_SPYGLASS_DW_PATH">
+		<value>1</value>
+	</env>
+	<env name="GNOME_TERMINAL_SERVICE">
+		<value>:1.308</value>
+	</env>
+	<env name="MODULES_RUN_QUARANTINE">
+		<value>LD_LIBRARY_PATH LD_PRELOAD</value>
+	</env>
+	<env name="LOADEDMODULES">
+		<value>synopsys/common:synopsys/spyglass/W-2024.09-SP2-8</value>
+	</env>
+	<env name="DISPLAY">
+		<value>:1</value>
+	</env>
+	<env name="LMOD_ROOT">
+		<value>/usr/share/lmod</value>
+	</env>
+	<env name="SHLVL">
+		<value>5</value>
+	</env>
+	<env name="BASH_ENV">
+		<value>/usr/share/lmod/lmod/init/bash</value>
+	</env>
+	<env name="LMOD_sys">
+		<value>Linux</value>
+	</env>
+	<env name="GUESTFISH_INIT">
+		<value>\e[1;34m</value>
+	</env>
+	<env name="QT_IM_MODULE">
+		<value>ibus</value>
+	</env>
+	<env name="SPG_RANDOM">
+		<value>495717</value>
+	</env>
+	<env name="_ModuleTable001_">
+		<value>X01vZHVsZVRhYmxlXyA9IHsKTVR2ZXJzaW9uID0gMywKY19yZWJ1aWxkVGltZSA9IGZhbHNlLApjX3Nob3J0VGltZSA9IGZhbHNlLApkZXB0aFQgPSB7fSwKZmFtaWx5ID0gewpzeW5vcHN5c19zcHlnbGFzcyA9ICJzeW5vcHN5cy9zcHlnbGFzcyIsCn0sCm1UID0gewpbInN5bm9wc3lzL2NvbW1vbiJdID0gewpmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3N5bm9wc3lzL2NvbW1vbi5sdWEiLApmdWxsTmFtZSA9ICJzeW5vcHN5cy9jb21tb24iLApsb2FkT3JkZXIgPSAxLApwcm9wVCA9IHt9LApyZWZfY291bnQgPSAxLApzdGFja0RlcHRoID0gMSwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInN5bm9wc3lzL2NvbW1vbiIsCndWID0gIk0uKnpmaW5hbCIsCn0sClsic3lu</value>
+	</env>
+	<env name="LM_LICENSE_FILE">
+		<value>27020@14.139.1.126</value>
+	</env>
+	<env name="SKIP_PLATFORM_CHECK">
+		<value>1</value>
+	</env>
+	<env name="LD_LIBRARY_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/policy_data/spyglass/design_read:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/Audits:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/adv_lowpower:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/area:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/auto-verify:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/clock:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/constraints:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/cubic_netlist:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft_dsm:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/erc:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/latch:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lint:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lowpower:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/mbist-dft:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/miscellaneous:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/morelint:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/openmore:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/power_est:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/prof:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/rtl2netlist:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/sec:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/simulation:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/spyglass:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc2002:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc2005:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starcad-21:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/timing:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/txv:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme/Parser:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme/Parser/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-perl/lib/5.8.3:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-perl/lib/site_perl/5.8.3:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/lib64/tls:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/python/Linux4/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/Linux4::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-qt/lib/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-nlview/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-boost/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-thirdparty/Linux4:/depot/gcc-4.8.3-patch/lib64:/usr/lib64:/usr/X11R6/lib64:/usr/local/lib64:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-vcst/vcs-mx/linux64/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4:::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4::/usr/lib:/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/zebulib</value>
+	</env>
+	<env name="LC_CTYPE">
+		<value/>
+	</env>
+	<env name="XDG_RUNTIME_DIR">
+		<value>/run/user/5000</value>
+	</env>
+	<env name="SPG_INTRNL_INVCN">
+		<value>1</value>
+	</env>
+	<env name="_ModuleTable004_">
+		<value>aWxlczovZXRjL21vZHVsZWZpbGVzOi91c3Ivc2hhcmUvbW9kdWxlZmlsZXM6L3Vzci9zaGFyZS9tb2R1bGVmaWxlcy9MaW51eDovdXNyL3NoYXJlL21vZHVsZWZpbGVzL0NvcmU6L3Vzci9zaGFyZS9sbW9kL2xtb2QvbW9kdWxlZmlsZXMvQ29yZSIsCn0K</value>
+	</env>
+	<env name="S_COLORS">
+		<value>auto</value>
+	</env>
+	<env name="TCL_LIBRARY">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/tcl</value>
+	</env>
+	<env name="which_declare">
+		<value>declare -f</value>
+	</env>
+	<env name="LC_ALL">
+		<value/>
+	</env>
+	<env name="SPYGLASS_PLATFORM">
+		<value>Linux4</value>
+	</env>
+	<env name="XDG_DATA_DIRS">
+		<value>/home/cdsllab/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/</value>
+	</env>
+	<env name="GDK_BACKEND">
+		<value>x11</value>
+	</env>
+	<env name="PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/scripts:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/bin/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+	</env>
+	<env name="MODULEPATH">
+		<value>/cad/modulefiles:/etc/scl/modulefiles:/etc/modulefiles:/usr/share/modulefiles:/usr/share/modulefiles/Linux:/usr/share/modulefiles/Core:/usr/share/lmod/lmod/modulefiles/Core</value>
+	</env>
+	<env name="GDMSESSION">
+		<value>gnome</value>
+	</env>
+	<env name="_LMFILES_">
+		<value>/cad/modulefiles/synopsys/common.lua:/cad/modulefiles/synopsys/spyglass/W-2024.09-SP2-8.lua</value>
+	</env>
+	<env name="DBUS_SESSION_BUS_ADDRESS">
+		<value>unix:path=/run/user/5000/bus</value>
+	</env>
+	<env name="LMOD_CMD">
+		<value>/usr/share/lmod/lmod/libexec/lmod</value>
+	</env>
+	<env name="MAIL">
+		<value>/var/spool/mail/cdsllab</value>
+	</env>
+	<env name="SPYGLASS_TMPDIR">
+		<value>/tmp</value>
+	</env>
+	<env name="OLDPWD">
+		<value>/home/cdsllab/Neumann</value>
+	</env>
+	<env name="MODULES_CMD">
+		<value>/usr/share/Modules/libexec/modulecmd.tcl</value>
+	</env>
+	<env name="BASH_FUNC_ml%%">
+		<value>() {  eval &quot;$($LMOD_DIR/ml_cmd &quot;$@&quot;)&quot;
+}</value>
+	</env>
+	<env name="BASH_FUNC_which%%">
+		<value>() {  ( alias;
+ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@
+}</value>
+	</env>
+	<env name="BASH_FUNC_clearLmod%%">
+		<value>() {  module --force purge;
+ eval $($LMOD_DIR/clearLMOD_cmd --shell bash --full &quot;$@&quot;)
+}</value>
+	</env>
+	<env name="BASH_FUNC_module%%">
+		<value>() {  if [ -z &quot;${LMOD_SH_DBG_ON+x}&quot; ]; then
+ case &quot;$-&quot; in 
+ *v*x*)
+ __lmod_sh_dbg=&apos;vx&apos;
+ ;;
+ *v*)
+ __lmod_sh_dbg=&apos;v&apos;
+ ;;
+ *x*)
+ __lmod_sh_dbg=&apos;x&apos;
+ ;;
+ esac;
+ fi;
+ if [ -n &quot;${__lmod_sh_dbg:-}&quot; ]; then
+ set +$__lmod_sh_dbg;
+ echo &quot;Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod&apos;s output&quot; 1&gt;&amp;2;
+ fi;
+ __lmod_internal_module_cmd &quot;$@&quot;;
+ __lmod_my_status=$?;
+ if [ -n &quot;${__lmod_sh_dbg:-}&quot; ]; then
+ echo &quot;Shell debugging restarted&quot; 1&gt;&amp;2;
+ set -$__lmod_sh_dbg;
+ fi;
+ unset __lmod_sh_dbg;
+ return $__lmod_my_status
+}</value>
+	</env>
+	<env name="BASH_FUNC___lmod_internal_module_cmd%%">
+		<value>() {  eval &quot;$( __LMOD_PROTECTED_LD_LIBRARY_PATH=${LD_LIBRARY_PATH:-}            __LMOD_PROTECTED_LD_PRELOAD=${LD_PRELOAD:-}                      LD_LIBRARY_PATH=                                LD_PRELOAD=                                      $LMOD_CMD bash --protected_vars &quot;$@&quot;)&quot; &amp;&amp; eval $( LD_LIBRARY_PATH=                                LD_PRELOAD=                             ${LMOD_SETTARG_CMD:-:} -s sh)
+}</value>
+	</env>
+	<env name="BASH_FUNC_clearMT%%">
+		<value>() {  eval $($LMOD_DIR/clearLMOD_cmd --shell bash --simple)
+}</value>
+	</env>
+	<env name="BASH_FUNC_scl%%">
+		<value>() {  if [ &quot;$1&quot; = &quot;load&quot; -o &quot;$1&quot; = &quot;unload&quot; ]; then
+ eval &quot;module $@&quot;;
+ else
+ /usr/bin/scl &quot;$@&quot;;
+ fi
+}</value>
+	</env>
+	<env name="BASH_FUNC__module_raw%%">
+		<value>() {  eval &quot;$(/usr/bin/tclsh &apos;/usr/share/Modules/libexec/modulecmd.tcl&apos; bash &quot;$@&quot;)&quot;;
+ _mlstatus=$?;
+ return $_mlstatus
+}</value>
+	</env>
+	<env name="_">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj/check.Linux4</value>
+	</env>
+	<env name="CONCORDE_HOME">
+		<value>DUMMY_CONCORDE_HOME</value>
+	</env>
+	<env name="FLEXLM_BORROWFILE">
+		<value>/home/cdsllab/.cdsl18.cdsl.iitbbs.ac.in-borrow.txt</value>
+	</env>
+	<env name="METHODOLOGY_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff</value>
+	</env>
+</ENVVAR>
+<ENVFILE>./neumann_dft/neumann_soc/dft/dft_scan_ready//.sg.env</ENVFILE>
+<SPG_VERSION>SpyGlass_vW-2024.09-SP2-8</SPG_VERSION>
+<MACHINE name="cdsl18.cdsl.iitbbs.ac.in" version="#1 SMP PREEMPT_DYNAMIC Mon Sep 30 11:54:45 EDT 2024"/>
+<Options>
+	<Opt name="--template_info">
+		<value>dft/dft_scan_ready</value>
+	</Opt>
+	<Opt name="+incdir">
+		<value>config</value>
+		<value>rtl/peripherals/config/shared</value>
+		<value>rtl/core</value>
+	</Opt>
+	<Opt name="-lib">
+		<value>WORK=&gt;./neumann_dft/neumann_soc/WORK</value>
+		<value>SYNOPSYS=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/vhdl_libs/Linux4/SYNOPSYS</value>
+	</Opt>
+	<Opt name="-m">
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+	</Opt>
+	<Opt name="-overloadrules">
+		<value>Async_07+msgLabel=Async_07_M1+severity=Error</value>
+		<value>Clock_11+msgLabel=Clock_11_M1+severity=Error</value>
+	</Opt>
+	<Opt name="-policy">
+		<value>dft</value>
+	</Opt>
+	<Opt name="-report">
+		<value>moresimple</value>
+		<value>runsummary</value>
+	</Opt>
+	<Opt name="-rules">
+		<value>Coverage_audit</value>
+		<value>Info_coverage</value>
+		<value>Async_07</value>
+		<value>Async_08</value>
+		<value>Clock_11</value>
+		<value>Clock_11_capture</value>
+		<value>Clock_26</value>
+		<value>Diagnose_testclock</value>
+		<value>Diagnose_testmode</value>
+		<value>Info_forcedScan</value>
+		<value>Info_inferredNoScan</value>
+		<value>Info_noScan</value>
+		<value>Info_scanwrap</value>
+		<value>Info_testclock</value>
+		<value>Info_testmode</value>
+		<value>Info_testmode_conflict_01</value>
+		<value>Info_untestable</value>
+	</Opt>
+	<Opt name="-sgdc">
+		<value>neumann_dft.sgdc</value>
+	</Opt>
+	<Opt name="-template">
+		<value>dft/dft_scan_ready</value>
+	</Opt>
+	<Opt name="-top">
+		<value>neumann_soc</value>
+	</Opt>
+	<Opt name="-verilog_files">
+		<value>rtl/peripherals/src/cvw.sv</value>
+		<value>rtl/peripherals/src/generic/mux.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flop.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopen.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopenl.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopenr.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopr.sv</value>
+		<value>rtl/peripherals/src/generic/flop/synchronizer.sv</value>
+		<value>rtl/peripherals/src/generic/mem/ram1p1rwbe.sv</value>
+		<value>synth/rtl_synth/rom1p1r_bootrom.sv</value>
+		<value>rtl/peripherals/src/mmu/adrdec.sv</value>
+		<value>rtl/peripherals/src/mmu/adrdecs.sv</value>
+		<value>rtl/peripherals/src/uncore/ahbapbbridge.sv</value>
+		<value>rtl/peripherals/src/uncore/clint_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/plic_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/uartPC16550D.sv</value>
+		<value>rtl/peripherals/src/uncore/uart_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/gpio_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_fifo.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_controller.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/pwm_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/rom_ahb.sv</value>
+		<value>rtl/peripherals/src/uncore/ram_ahb.sv</value>
+		<value>rtl/peripherals/src/uncore/uncore.sv</value>
+		<value>rtl/core/cluster_clock_gating.sv</value>
+		<value>rtl/core/rv32i_alu.v</value>
+		<value>rtl/core/rv32i_compressed_decoder.v</value>
+		<value>rtl/core/rv32i_controller.v</value>
+		<value>rtl/core/rv32i_cs_registers.v</value>
+		<value>rtl/core/rv32i_debug_unit.v</value>
+		<value>rtl/core/rv32i_decoder.v</value>
+		<value>rtl/core/rv32i_ex_block.v</value>
+		<value>rtl/core/rv32i_fetch_fifo.v</value>
+		<value>rtl/core/rv32i_id_stage.v</value>
+		<value>rtl/core/rv32i_if_stage.v</value>
+		<value>rtl/core/rv32i_int_controller.v</value>
+		<value>rtl/core/rv32i_load_store_unit.v</value>
+		<value>rtl/core/rv32i_prefetch_buffer.v</value>
+		<value>rtl/core/rv32i_register_file.v</value>
+		<value>rtl/core/rv32i_core.v</value>
+		<value>rtl/debug/uart_rx.v</value>
+		<value>rtl/debug/uart_tx.v</value>
+		<value>rtl/debug/uart_debug_unit.v</value>
+		<value>rtl/sys/rst_sync.v</value>
+		<value>rtl/sys/irq_enc.v</value>
+		<value>rtl/bus/ebu3.sv</value>
+		<value>rtl/bus/obi2ahb_i.v</value>
+		<value>rtl/bus/obi2ahb_d.v</value>
+		<value>rtl/top/neumann_soc.sv</value>
+	</Opt>
+	<Opt name="+vlogarg">
+		<value>+suppress+36</value>
+	</Opt>
+	<Opt name="--stime">
+		<value>12:05:19 PM on Dec 16 2026</value>
+	</Opt>
+	<Opt name="-blackboxdir">
+		<value>inout</value>
+	</Opt>
+	<Opt name="-dbdir">
+		<value>./neumann_dft/neumann_soc/.SG_SaveRestoreDB</value>
+	</Opt>
+	<Opt name="-debuglevel">
+		<value>0</value>
+	</Opt>
+	<Opt name="-enable_save_restore_builtin">
+		<value>true</value>
+	</Opt>
+	<Opt name="-gateslibtype">
+		<value>0</value>
+	</Opt>
+	<Opt name="-logfile">
+		<value>./neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass.log</value>
+	</Opt>
+	<Opt name="-mthresh">
+		<value>200000</value>
+	</Opt>
+	<Opt name="-projectwdir">
+		<value>./neumann_dft</value>
+	</Opt>
+	<Opt name="-savedb">
+		<value>./neumann_dft/neumann_soc/.SG_SaveRestoreDB</value>
+	</Opt>
+	<Opt name="-sortmethod">
+		<value>du</value>
+	</Opt>
+	<Opt name="-templatedir">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff</value>
+	</Opt>
+	<Opt name="-vdbfile">
+		<value>./neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass.vdb</value>
+	</Opt>
+	<Opt name="-wdir">
+		<value>./neumann_dft/neumann_soc/dft/dft_scan_ready</value>
+	</Opt>
+	<Opt name="-work">
+		<value>WORK</value>
+	</Opt>
+	<Opt name="-64bit">
+		<value>yes</value>
+	</Opt>
+	<Opt name="--end_of_user_arg">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-batch">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-enable_save_restore">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-enableSV09">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-inferblackbox">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-nl">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-sdc2sgdc">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-mixed">
+		<value>yes</value>
+	</Opt>
+</Options>
+<TOP_MODULE>neumann_soc</TOP_MODULE>
+<GOAL_NAME>dft/dft_scan_ready</GOAL_NAME>
+<FILES>
+	<FILE name="neumann_dft.sgdc" type="SGDC"/>
+</FILES>
+<SPG_LOG>./neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass.log</SPG_LOG>
+<CMD_STRING> -batch -project neumann_dft.prj -goal dft/dft_scan_ready -64bit</CMD_STRING>
+<Module_Perf>
+	<Module name="WORK_flopen_11">
+		<Memory>-131104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopen_12">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopen_32">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopenr_1">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopenr_34">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopenr_7">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopr_1">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_flopr_14">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_ram1p1rwbe_0_2048_32_0">
+		<Memory>97968</Memory>
+		<Time>4</Time>
+	</Module>
+	<Module name="WORK_ram1p1rwbe_0_4096_32_0">
+		<Memory>136200</Memory>
+		<Time>15</Time>
+	</Module>
+	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_11">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_4">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_synchronizer_32">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="WORK_synchronizer_5">
+		<Memory>88</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="adrdec">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="adrdecs">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="ahbapbbridge">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="clint_apb">
+		<Memory>-56</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="cluster_clock_gating">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="ebu3">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="flop">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="flopenl">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="gpio_apb">
+		<Memory>-112</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="irq_enc">
+		<Memory>-134528</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="mux2">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="neumann_soc">
+		<Memory>48</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="obi2ahb_d">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="obi2ahb_i">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="plic_apb">
+		<Memory>288</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rom1p1r">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rom_ahb">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rst_sync">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_alu">
+		<Memory>32</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_compressed_decoder">
+		<Memory>104</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_controller">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_core">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_cs_registers">
+		<Memory>168</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_debug_unit">
+		<Memory>184</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_decoder">
+		<Memory>88</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_ex_block">
+		<Memory>-56</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_fetch_fifo">
+		<Memory>-56</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_id_stage">
+		<Memory>-40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_if_stage">
+		<Memory>96</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_int_controller">
+		<Memory>88</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_load_store_unit">
+		<Memory>-56</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_prefetch_buffer">
+		<Memory>-24</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="rv32i_register_file">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="spi_apb">
+		<Memory>248</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="spi_controller">
+		<Memory>40</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="spi_fifo">
+		<Memory>8</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uartPC16550D">
+		<Memory>160</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_apb">
+		<Memory>-16</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_debug_unit">
+		<Memory>168</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_rx">
+		<Memory>80</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uart_tx">
+		<Memory>-72</Memory>
+		<Time>0</Time>
+	</Module>
+	<Module name="uncore">
+		<Memory>128</Memory>
+		<Time>0</Time>
+	</Module>
+</Module_Perf>
+<NOM_DESIGN>
+	<Modules>56</Modules>
+	<Instances>295991</Instances>
+	<Nets>316916</Nets>
+	<Terminals>1338063</Terminals>
+	<MAX>184355</MAX>
+	<Avg>5285</Avg>
+</NOM_DESIGN>
+<FLAT_DESIGN>
+	<Instances>298473</Instances>
+	<Nets>311786</Nets>
+	<Terminals>1334889</Terminals>
+	<Paths>125</Paths>
+	<Ports>124</Ports>
+	<BBOX_Inst>0</BBOX_Inst>
+	<LIB_Inst>0</LIB_Inst>
+	<ILM_Inst>0</ILM_Inst>
+</FLAT_DESIGN>
+<BlackBox/>
+<WAIVER_COUNT>
+	<Applied>0</Applied>
+	<Reduntant>0</Reduntant>
+	<Viol_Waived>0</Viol_Waived>
+</WAIVER_COUNT>
+<PEAK_MEMORY>4564580</PEAK_MEMORY>
+<Parameters>
+	<Param name="-ATPG_credit">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-allow_cascaded_cgc">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-allow_clock_on_output_port">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_clock_group_violations">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-debug_proc">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-dft3BitClock">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftAllowClockPropagationThroughCGC">
+		<DefaultValue>in_functional</DefaultValue>
+		<Value>in_functional</Value>
+	</Param>
+	<Param name="-dftAutoFix">
+		<DefaultValue>+RULES[nothing]+TMPORT[atrenta_generated_port_tm]+TCLKPORT[atrenta_generated_port_tclk]</DefaultValue>
+		<Value>+RULES[nothing]+TMPORT[atrenta_generated_port_tm]+TCLKPORT[atrenta_generated_port_tclk]</Value>
+	</Param>
+	<Param name="-dftCPMechanism">
+		<DefaultValue>sequential</DefaultValue>
+		<Value>sequential</Value>
+	</Param>
+	<Param name="-dftCaptureCriteria">
+		<DefaultValue>simulation</DefaultValue>
+		<Value>simulation</Value>
+	</Param>
+	<Param name="-dftDebugData">
+		<DefaultValue>bp_off</DefaultValue>
+		<Value>bp_off</Value>
+	</Param>
+	<Param name="-dftDesignState">
+		<DefaultValue>pre_scan_stitched</DefaultValue>
+		<Value>pre_scan_stitched</Value>
+	</Param>
+	<Param name="-dftDoInferredNoScanAnalysis">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-dftDoLogicalRedundancyCheck">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftFlowMonitor">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftFunctionalClockPropagation">
+		<DefaultValue>simulation</DefaultValue>
+		<Value>simulation</Value>
+	</Param>
+	<Param name="-dftGenerateConstraintDS">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dftGenerateStuckAtFaultReport">
+		<DefaultValue>none</DefaultValue>
+		<Value>none</Value>
+	</Param>
+	<Param name="-dftGenerateTextReport">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-dftIgnoreConstantOrUnusedFlipFlops">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftIgnoreUnblockedToPI">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-dftInferredDriverControl">
+		<DefaultValue>optimistic</DefaultValue>
+		<Value>optimistic</Value>
+	</Param>
+	<Param name="-dftMethodologyFlow">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftMethodologyFlowSeverity">
+		<DefaultValue>fatal</DefaultValue>
+		<Value>fatal</Value>
+	</Param>
+	<Param name="-dftPOSDETECT_credit">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dftSetAllBBScanwrapped">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftSetAllLatchT">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftSetAllTriEnableObs">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftSetLatchFedByTClkAsT">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftShowClocksInUniqueColor">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftShowForcedValues">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dftShowReducedSchematic">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-dftShowWaveForm">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftTMPropThruFF">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftTagAsync07Clock11Scan08">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftTestclockCycles">
+		<DefaultValue>30</DefaultValue>
+		<Value>30</Value>
+	</Param>
+	<Param name="-dftTreatBBoxAsScanwrapped">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftTreatControllableLatchTransparentForLoop">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftTreatFlipFlopsAsScan">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftTreatLatchesAsTransparent">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftTreatResetAsTestMode">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dftUUMarking">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dftUseOffStateOfClockInClockPropagation">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_ATPG_stuckAt_fault_report_path">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-dft_ATPG_stuckAt_fault_report_type">
+		<DefaultValue>None</DefaultValue>
+		<Value>None</Value>
+	</Param>
+	<Param name="-dft_ac_tp_keep_celldefine_boundaries">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_all_except_no_scan_for_scan_coverage">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_all_scan_chains_defined">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-dft_allow_inactive_resets_from_ff">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_allow_inactive_resets_from_scan_ff">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_allow_path_from_enable_to_cgc_clkout">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_allow_reconvergence_in_flat_cgc">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_allow_sequential_propagation_during_clock_simulation">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_autofix_testclock_signal">
+		<DefaultValue>atrenta_generated_port_tclk</DefaultValue>
+		<Value>atrenta_generated_port_tclk</Value>
+	</Param>
+	<Param name="-dft_autofix_testmode_signal">
+		<DefaultValue>atrenta_generated_port_tm</DefaultValue>
+		<Value>atrenta_generated_port_tm</Value>
+	</Param>
+	<Param name="-dft_capture_clock_control_for_no_fault">
+		<DefaultValue>FF</DefaultValue>
+		<Value>FF</Value>
+	</Param>
+	<Param name="-dft_cgc_enabling_condition_for_pre_scan_stitched_treatment">
+		<DefaultValue>enable_tied_te_cgc enable_missing_te_cgc</DefaultValue>
+		<Value>enable_tied_te_cgc enable_missing_te_cgc</Value>
+	</Param>
+	<Param name="-dft_cgc_pre_scan_stitched_treatment_only_to_tied_test_enable">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_cgc_treat_missing_te_as_simple_gate">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_check_clock_scanenable_async_source_on_all_scan_cells">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_check_domain_crossing_for_synchronizer_inference">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_check_path_name_for_instance_suffix">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_check_path_name_for_register_suffix">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_check_pse_on_driven_scan_cells">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_check_test_mode_conflicts">
+		<DefaultValue>allow_match_with_X</DefaultValue>
+		<Value>allow_match_with_X</Value>
+	</Param>
+	<Param name="-dft_clock_32_operating_mode">
+		<DefaultValue>cap</DefaultValue>
+		<Value>cap</Value>
+	</Param>
+	<Param name="-dft_clock_shaper_preserve_root">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_clock_tree_calculate_cumulative_count">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_clock_tree_calculate_gate_count">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_clock_tree_endpoints">
+		<DefaultValue>FF LD MEM BB</DefaultValue>
+		<Value>FF LD MEM BB</Value>
+	</Param>
+	<Param name="-dft_clock_tree_propagation_mode_in_summary">
+		<DefaultValue>shift</DefaultValue>
+		<Value>shift</Value>
+	</Param>
+	<Param name="-dft_clock_tree_show_inferred_clock_sources">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_clock_tree_trace_blocked_path">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_collapse_equivalent_faults">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_comb_loop_analysis_mode">
+		<DefaultValue>capture</DefaultValue>
+		<Value>capture</Value>
+	</Param>
+	<Param name="-dft_combinational_loop_analysis_effort_level">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-dft_conn_allow_same_clock_domain">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_conn_check_ignore_info_msg">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_conn_check_pulse_based_sensitized_path">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_conn_enable_dt_watch_storage">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_conn_enable_multiprocess_run">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_conn_group_show_status">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_conn_treat_fail_as_strict_fail">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_conn_treat_pass_as_strict_pass">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_coverage_report_depth">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_dc_enable_utp_rpt">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_dc_tp_clock_info">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_dc_tp_count">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-dft_dc_tp_honor_no_test_point_for_target">
+		<DefaultValue>all</DefaultValue>
+		<Value>all</Value>
+	</Param>
+	<Param name="-dft_dc_tp_ignore_tp_without_clock">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_dc_tp_register_sharing_ratio">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_dc_tp_rrf_percent">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-dft_dc_tp_ta_percent">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-dft_debug_scan_coverage">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_debug_simulation_condition">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_dedicated_wrapper_module_name_pattern">
+		<DefaultValue>wc_d1</DefaultValue>
+		<Value>wc_d1</Value>
+	</Param>
+	<Param name="-dft_define_tag_base_condition">
+		<DefaultValue>none</DefaultValue>
+		<Value>none</Value>
+	</Param>
+	<Param name="-dft_detect_shadow_latches">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_disable_Info_generated_reports">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_disable_comb_loop_report_generation">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_disable_hanging_net_drivers">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_disable_implicit_msg_group_report">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_disable_lockup_flop_detection">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_disable_reconvergence_check_through_latch">
+		<DefaultValue>nonT</DefaultValue>
+		<Value>nonT</Value>
+	</Param>
+	<Param name="-dft_disable_stop_at_flat_automation">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_disable_synchronizer_inference">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_disable_truthtable_approach">
+		<DefaultValue>both</DefaultValue>
+		<Value>both</Value>
+	</Param>
+	<Param name="-dft_display_clock_tree">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_CRG_01">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_auto_wrapper_inference">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_bp_optimization">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_enable_checks_for_all_cgc">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_clock_pin_for_clock_11">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_ctp_phase_info">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_expanded_Conn_09_messages">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_large_event_flow">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_multiple_threads">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_enable_netlist_for_analyzer">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_old_naming_search">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_shadow_wrapper_test_points">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_enable_single_clock_sim_in_scannability">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_tcl_based_user_macro">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_test_point_flow">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_enable_upf_configurability">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_exclude_latch_from_scan_coverage">
+		<DefaultValue>tpr</DefaultValue>
+		<Value>tpr</Value>
+	</Param>
+	<Param name="-dft_fanout_count_limit">
+		<DefaultValue>8</DefaultValue>
+		<Value>8</Value>
+	</Param>
+	<Param name="-dft_fbnr_output_port_as_blocking">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_fbnr_treat_nonx_as_unblocked">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_force_no_scan_impacted_registers_threshold">
+		<DefaultValue>50</DefaultValue>
+		<Value>50</Value>
+	</Param>
+	<Param name="-dft_generate_design_characteristics_report">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_generate_design_data_report">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_generate_empty_msg_group_report">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_generate_net_data_report">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_generate_no_fault_and_add_fault_report">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_generate_robustness_audit_report">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_generate_rule_impacted_instances_report">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_generate_sgdc_internal_net_violation">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_generate_sgdc_output_port_violation">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_generate_wrp_01_expected_unwrapped_ports_info">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_hold_mux_for_shared_wrapper_cells">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_identify_dest_lockup_latch">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_identify_equivalent_faults">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_identify_lockup_latch_only_through_buffers">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_identify_reconvergence_blocked_faults">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_ignore_constant_supply_flip_flops">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_ignore_inout_ports_as_driver">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_ignore_test_mode_driver_for_async_as_data">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_ignore_unate_reconvergence">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_ignore_unused_x_sources">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_ignore_x_sources">
+		<DefaultValue>none</DefaultValue>
+		<Value>none</Value>
+	</Param>
+	<Param name="-dft_infer_clock_gating_cell">
+		<DefaultValue>hierarchical</DefaultValue>
+		<Value>hierarchical</Value>
+	</Param>
+	<Param name="-dft_infer_clock_gating_cell_test_enable">
+		<DefaultValue>TEST_ENABLE SCAN_ENABLE TEN TE T SE TEST_EN SMC</DefaultValue>
+		<Value>TEST_ENABLE SCAN_ENABLE TEN TE T SE TEST_EN SMC</Value>
+	</Param>
+	<Param name="-dft_infer_constant_supply_flops_as_no_scan">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_infer_copy_flop">
+		<DefaultValue>DFF DSI Q2D</DefaultValue>
+		<Value>DFF DSI Q2D</Value>
+	</Param>
+	<Param name="-dft_infer_flop_clear">
+		<DefaultValue>CLR RST RSTN</DefaultValue>
+		<Value>CLR RST RSTN</Value>
+	</Param>
+	<Param name="-dft_infer_flop_clock">
+		<DefaultValue>CP CLK CLOCK</DefaultValue>
+		<Value>CP CLK CLOCK</Value>
+	</Param>
+	<Param name="-dft_infer_flop_data">
+		<DefaultValue>D D1 D2 D3 D4 DATA</DefaultValue>
+		<Value>D D1 D2 D3 D4 DATA</Value>
+	</Param>
+	<Param name="-dft_infer_flop_enable">
+		<DefaultValue>E E1 E2 E3 E4 EN LH ENABLE DEN</DefaultValue>
+		<Value>E E1 E2 E3 E4 EN LH ENABLE DEN</Value>
+	</Param>
+	<Param name="-dft_infer_flop_preset">
+		<DefaultValue>PRE</DefaultValue>
+		<Value>PRE</Value>
+	</Param>
+	<Param name="-dft_infer_flop_scanenable">
+		<DefaultValue>SE SSB TE SS</DefaultValue>
+		<Value>SE SSB TE SS</Value>
+	</Param>
+	<Param name="-dft_infer_flop_scanin">
+		<DefaultValue>SI TI</DefaultValue>
+		<Value>SI TI</Value>
+	</Param>
+	<Param name="-dft_infer_mux">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_infer_sequential_propagation_as_no_scan">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_infer_ser_redundancy_cell_enable">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_infer_shift_registers">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_infer_special_latch">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_info_x_source_show_rrf_probabilities">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_latch_cnt_capture_clock_path_type">
+		<DefaultValue>sensitizable</DefaultValue>
+		<Value>sensitizable</Value>
+	</Param>
+	<Param name="-dft_latch_cnt_source_report_type">
+		<DefaultValue>both</DefaultValue>
+		<Value>both</Value>
+	</Param>
+	<Param name="-dft_lib_cgc_ignore_enable_polarity">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_list_latches_of_type">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_loadable_non_scan_cells">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_macro_add_wildcard_at_both_ends_of_filter_pattern">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_mark_scan_flip_flop_observability_based_on_capture_clock">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_max_files_in_a_directory">
+		<DefaultValue>2000</DefaultValue>
+		<Value>2000</Value>
+	</Param>
+	<Param name="-dft_max_flops_in_diagnose_scan_chain_violation_schematic">
+		<DefaultValue>3</DefaultValue>
+		<Value>3</Value>
+	</Param>
+	<Param name="-dft_maximum_number_of_messages_with_spreadsheet">
+		<DefaultValue>1000</DefaultValue>
+		<Value>1000</Value>
+	</Param>
+	<Param name="-dft_maximum_number_of_rows_with_schematic">
+		<DefaultValue>10</DefaultValue>
+		<Value>10</Value>
+	</Param>
+	<Param name="-dft_no_wrap_prop_type">
+		<DefaultValue>sensitized</DefaultValue>
+		<Value>sensitized</Value>
+	</Param>
+	<Param name="-dft_one_hot_clock_pulse_limit">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-dft_override_reconvergence_mode">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_pos_detect_fault_analysis">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_potential_clock_name_patterns">
+		<DefaultValue>clk clock</DefaultValue>
+		<Value>clk clock</Value>
+	</Param>
+	<Param name="-dft_potential_enable_name_patterns">
+		<DefaultValue>en rst set clr clear tmode testmode test_mode test_se</DefaultValue>
+		<Value>en rst set clr clear tmode testmode test_mode test_se</Value>
+	</Param>
+	<Param name="-dft_power_ground_signal_list">
+		<DefaultValue>GND GROUND POWER VCC VDD VSS</DefaultValue>
+		<Value>GND GROUND POWER VCC VDD VSS</Value>
+	</Param>
+	<Param name="-dft_reconvergence_path_limit_per_async_source">
+		<DefaultValue>10</DefaultValue>
+		<Value>10</Value>
+	</Param>
+	<Param name="-dft_reconvergence_path_limit_per_clock_source">
+		<DefaultValue>10</DefaultValue>
+		<Value>10</Value>
+	</Param>
+	<Param name="-dft_report_all_paths_to_reconvergence_end">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_report_cnt_obs_values">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_report_extra_sources">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_report_flat_one_dimensional_name_in_pinwise_fault_report">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_report_only_buffered_path_to_port_for_clock">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_report_path_to_port_for_clock_shaper">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_report_testmode_blocked_faults">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_require_value_disallow_leading_x">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_require_value_offset_bits">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_reset_pin_blockage_computation_only_based_on_other_async_pins">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_retain_all_hier_boundary">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_retain_tick_cell_define_boundary">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_rule_list_allow_max_number_of_rows_with_schematic">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-dft_rule_list_for_msg_group_report">
+		<DefaultValue>all</DefaultValue>
+		<Value>all</Value>
+	</Param>
+	<Param name="-dft_scan_chain_buf_inv_max_count">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-dft_scan_chain_segment_treat_cell_as_bbox">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_scannable_latches">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_set_probability_analysis_precision">
+		<DefaultValue>double</DefaultValue>
+		<Value>double</Value>
+	</Param>
+	<Param name="-dft_set_scan_wrap_on_memory">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_set_thread_count">
+		<DefaultValue>8</DefaultValue>
+		<Value>8</Value>
+	</Param>
+	<Param name="-dft_set_thread_life">
+		<DefaultValue>analysis</DefaultValue>
+		<Value>analysis</Value>
+	</Param>
+	<Param name="-dft_severity_list_for_msg_group_report">
+		<DefaultValue>all</DefaultValue>
+		<Value>all</Value>
+	</Param>
+	<Param name="-dft_show_rule_name_in_audit">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_show_scan_clock_tree">
+		<DefaultValue>2</DefaultValue>
+		<Value>2</Value>
+	</Param>
+	<Param name="-dft_show_schematic_info_in_coverage_audit">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_show_spreadsheet_path_in_message">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_signal_list_for_msg_group_report">
+		<DefaultValue>all</DefaultValue>
+		<Value>all</Value>
+	</Param>
+	<Param name="-dft_skip_shared_wrappers_for_wrp_01">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_skip_test_adv_license_check">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_stil2sgdc_capture_clock_group_name">
+		<DefaultValue>Capture_Clock_Alias</DefaultValue>
+		<Value>Capture_Clock_Alias</Value>
+	</Param>
+	<Param name="-dft_stil2sgdc_large_event_flow">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_stil2sgdc_report_fatal_as_error">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_stil2sgdc_shift_clock_group_name">
+		<DefaultValue>Shift_Clock_Alias</DefaultValue>
+		<Value>Shift_Clock_Alias</Value>
+	</Param>
+	<Param name="-dft_stop_simulation_at_mux_with_unknown_select">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_store_tcl_query_data">
+		<DefaultValue>sg_shell</DefaultValue>
+		<Value>sg_shell</Value>
+	</Param>
+	<Param name="-dft_strict_latch_cnt_source_check">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_suggest_potential_constraints">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_support_flip_flop_bank">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_support_special_flops">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_sw_tp_only_exclude_user_no_tp">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_synthesis_view_expand_macros">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_target_stuck_at_fault_coverage">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_target_stuck_at_test_coverage">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_testmode_macros_obj_type">
+		<DefaultValue>net</DefaultValue>
+		<Value>net</Value>
+	</Param>
+	<Param name="-dft_tmax_compatibility">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tmm_flow_encryption_enable">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_allowed_cnt_path_depth">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_tp_allowed_obs_path_depth">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_tp_allowed_path_depth">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-dft_tp_auto_exclusion">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_cg_enable_credit">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_enable_target_tag">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_exclude_type">
+		<DefaultValue>none</DefaultValue>
+		<Value>none</Value>
+	</Param>
+	<Param name="-dft_tp_for_core_wrapped_designs">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_for_core_wrapped_partitions">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_for_port">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_honor_udtp">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_tp_ignore_hier_nets">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_tp_report_dc_name">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_tp_restrict_to_fault_space">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_treat_controlling_value_as_unblocked">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_treat_memory_as_leaf_cell">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_treat_primary_inputs_as_x_source">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_treat_primary_outputs_as_unobservable">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_treat_primary_port_as_valid_clock_point_for_cgc_check">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_treat_scanin_as_stop_point">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_treat_suffix_as_pattern">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_treat_synth_opt_nodes_as_no_fault">
+		<DefaultValue>tmax_compatibility</DefaultValue>
+		<Value>tmax_compatibility</Value>
+	</Param>
+	<Param name="-dft_use_cumulative_fault_status">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_driver_name_in_msg">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_fsdb_for_test_setup">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_n_cycle_capture">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-dft_use_n_cycle_scanshift">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-dft_use_net_name_for_scan_chain_signature">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_one_hot_clock_pulse">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_simulation_based_unblocked_path_check_for_scan_chain_tracing">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_specified_and_inferred_clocks">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_stable_simulation_conditions">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_use_string_based_bus_merge_in_latch_01">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_wait_for_parent">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_waive_upf_rule_list">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-dft_wrapper_analysis_mode">
+		<DefaultValue>topo</DefaultValue>
+		<Value>topo</Value>
+	</Param>
+	<Param name="-dft_wrapper_enable_regr_run">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_wrapper_force_user_type">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_wrapper_treat_control_pin_as_stop_point">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-dft_wrapper_treat_latch_as_stop_point">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-dft_xs_tp_min_capture_points">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-faultAnnotation">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-force_genclk_for_txv">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-fusa_sff_file_path">
+		<DefaultValue>fusa_no_path</DefaultValue>
+		<Value>fusa_no_path</Value>
+	</Param>
+	<Param name="-ignoreBlackBoxDuringSimulation">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-ignoreBlackBoxDuringTestability">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-library_gen_clock_naming">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-lp_ignore_SGDC_rules">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-lp_instr_disable_isolation">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-lp_instr_disable_level_shift">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-lp_instr_disable_retention">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-netlist_clock_polarity">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-pe_calibration_data_dir">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-pe_ignore_SGDC_rules">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-pe_use_calibration_data">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-populate_comboelements_for_minmax_in_fromto">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-post_clock_group_population">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-preserve_path">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-pt">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-qual_prop_beyond_quasi_dest">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-showPowerGroundValue">
+		<DefaultValue>on</DefaultValue>
+		<Value>on</Value>
+	</Param>
+	<Param name="-show_all_sdc_violations">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-show_sdc_progress">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-suppress_sdc_violation_in_abstract">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_cache_empty_collections">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_disable_caching">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_disable_ignored_command_dump">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-tc_enable_sdc_393">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_ignored_commands">
+		<DefaultValue>unspecified</DefaultValue>
+		<Value>unspecified</Value>
+	</Param>
+	<Param name="-tc_stop_parsing_ignored_commands">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-truncate_through">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-useFirstSource">
+		<DefaultValue>off</DefaultValue>
+		<Value>off</Value>
+	</Param>
+	<Param name="-write_sdc">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+</Parameters>
+<RULES>
+	<Rule name="Ac_svasetup01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="AcOvlRtl">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="AcOvlRtl">
+		<Time>0</Time>
+		<Memory>-160</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_meta_delay01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_vhMeta01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="SGDC_meta_design_hier01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Ac_multitop01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_deltaDelay">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_deltaDelay">
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_syncResetStyleRTL">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Ac_classify_param01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Pragma_setupa">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_cdc_save_license01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="CondOpInReset-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_ConstantInput-ML">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Prereqs_ConstantInput-ML">
+		<Time>0</Time>
+		<Memory>320</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="ResetFlop-ML">
+		<Time>1</Time>
+		<Memory>65544</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PEMVDD01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK56">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK43">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK18">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK09">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PESVASETUP01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="PECHECK04">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="SGDC_power_est29">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftFLATDU_RFExit">
+		<Time>0</Time>
+		<Memory>-57480</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Info_generated_reports">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="Coverage_audit">
+		<Time>2</Time>
+		<Memory>2648</Memory>
+		<Count>11</Count>
+	</Rule>
+	<Rule name="Info_dft_deprecated">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Info_DftDebugData">
+		<Time>4</Time>
+		<Memory>4720</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_083">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_082">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_080">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_079">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_078">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_077">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_076">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_074">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_072">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_068">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_067">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_066">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_065">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_064">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftUserMacroSanityCheck_01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_063">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_062">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_057">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_055">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_054">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_053">
+		<Time>0</Time>
+		<Memory>128</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_051">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Clock_26">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Clock_11_capture">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Clock_11">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Async_08">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Async_07">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Info_scanwrap">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="Info_stil_to_sgdc">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Info_inferredNoScan">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="Info_forcedScan">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="Info_noScan">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="Info_testclock">
+		<Time>2</Time>
+		<Memory>384</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="Info_testmode_conflict_01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Info_testmode">
+		<Time>0</Time>
+		<Memory>80</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="Info_coverage">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="Info_untestable">
+		<Time>1</Time>
+		<Memory>18888</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="Diagnose_testclock">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="Diagnose_testmode">
+		<Time>0</Time>
+		<Memory>168</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="Diagnose_ScanChain">
+		<Time>0</Time>
+		<Memory>336</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftParamCheck_02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftParamCheck_01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftParamCheck_00">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_075">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_071">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_070">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCDefineMacroCheck_02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftFLATDU_RFSetUp">
+		<Time>7</Time>
+		<Memory>120296</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_069">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_061">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_060">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCCheck_01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftVSTOPDUExit">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftVSTOPDUSetUp">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftRTLTOPDUExit">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftOptional_Constraint_Check">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="dftMandatory_Constraint_Check">
+		<Time>0</Time>
+		<Memory>256</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftRTLTOPDUSetUp">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftCumulativeFaultStatusFileCheck">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_073">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCSTX_000">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSFFCheck_00">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCCheck_00">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSGDCDefineMacroCheck_01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="DFT_LP_LIB_DATA">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="DFT_LP_POWERDATA_CHECK">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="dftSetup">
+		<Time>0</Time>
+		<Memory>288</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="WRN_1024">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="SYNTH_5166">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="SYNTH_5143">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="ElabSummary">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="DetectTopDesignUnits">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+</RULES>
+<RUN_MODE>
+	<Save>1</Save>
+</RUN_MODE>
+<REPORTS>
+	<Report name="moresimple">
+		<value>./neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/moresimple.rpt</value>
+	</Report>
+	<Report/>
+	<Report name="no_msg_reporting_rules">
+		<value>./neumann_dft/neumann_soc/dft/dft_scan_ready/spyglass_reports/no_msg_reporting_rules.rpt</value>
+	</Report>
+</REPORTS>
+<VIOL_SUMMARY>
+	<FATAL>0</FATAL>
+	<ERROR>0</ERROR>
+	<WARNING>5</WARNING>
+	<INFO>32</INFO>
+</VIOL_SUMMARY>
+<Exit_code>0</Exit_code>
+<Total_time>221</Total_time>

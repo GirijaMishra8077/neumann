@@ -1,0 +1,67 @@
+0 rtl/peripherals/src/cvw.sv
+1 rtl/peripherals/src/generic/mux.sv
+2 rtl/peripherals/src/generic/flop/flop.sv
+3 rtl/peripherals/src/generic/flop/flopen.sv
+4 rtl/peripherals/src/generic/flop/flopenl.sv
+5 rtl/peripherals/src/generic/flop/flopenr.sv
+6 rtl/peripherals/src/generic/flop/flopr.sv
+7 rtl/peripherals/src/generic/flop/synchronizer.sv
+8 rtl/peripherals/src/generic/mem/ram1p1rwbe.sv
+9 synth/rtl_synth/rom1p1r_bootrom.sv
+10 rtl/peripherals/src/mmu/adrdec.sv
+11 rtl/peripherals/src/mmu/adrdecs.sv
+12 rtl/peripherals/src/uncore/ahbapbbridge.sv
+13 rtl/peripherals/src/uncore/clint_apb.sv
+14 rtl/peripherals/src/uncore/plic_apb.sv
+15 rtl/peripherals/src/uncore/uartPC16550D.sv
+16 rtl/peripherals/src/uncore/uart_apb.sv
+17 rtl/peripherals/src/uncore/gpio_apb.sv
+18 rtl/peripherals/src/uncore/spi_fifo.sv
+19 rtl/peripherals/src/uncore/spi_controller.sv
+20 rtl/peripherals/src/uncore/spi_apb.sv
+21 rtl/peripherals/src/uncore/pwm_apb.sv
+22 rtl/peripherals/src/uncore/rom_ahb.sv
+23 rtl/peripherals/src/uncore/ram_ahb.sv
+24 rtl/peripherals/src/uncore/uncore.sv
+25 rtl/core/cluster_clock_gating.sv
+26 rtl/core/rv32i_alu.v
+    27 rtl/core/rv32i_defines.vh
+28 rtl/core/rv32i_compressed_decoder.v
+    29 rtl/core/rv32i_defines.vh
+30 rtl/core/rv32i_controller.v
+    31 rtl/core/rv32i_defines.vh
+32 rtl/core/rv32i_cs_registers.v
+    33 rtl/core/rv32i_defines.vh
+34 rtl/core/rv32i_debug_unit.v
+    35 rtl/core/rv32i_defines.vh
+36 rtl/core/rv32i_decoder.v
+    37 rtl/core/rv32i_defines.vh
+38 rtl/core/rv32i_ex_block.v
+    39 rtl/core/rv32i_defines.vh
+40 rtl/core/rv32i_fetch_fifo.v
+    41 rtl/core/rv32i_defines.vh
+42 rtl/core/rv32i_id_stage.v
+    43 rtl/core/rv32i_defines.vh
+44 rtl/core/rv32i_if_stage.v
+    45 rtl/core/rv32i_defines.vh
+46 rtl/core/rv32i_int_controller.v
+    47 rtl/core/rv32i_defines.vh
+48 rtl/core/rv32i_load_store_unit.v
+    49 rtl/core/rv32i_defines.vh
+50 rtl/core/rv32i_prefetch_buffer.v
+    51 rtl/core/rv32i_defines.vh
+52 rtl/core/rv32i_register_file.v
+53 rtl/core/rv32i_core.v
+    54 rtl/core/rv32i_defines.vh
+55 rtl/debug/uart_rx.v
+56 rtl/debug/uart_tx.v
+57 rtl/debug/uart_debug_unit.v
+58 rtl/sys/rst_sync.v
+59 rtl/sys/irq_enc.v
+60 rtl/bus/ebu3.sv
+61 rtl/bus/obi2ahb_i.v
+62 rtl/bus/obi2ahb_d.v
+63 rtl/top/neumann_soc.sv
+    64 config/config.vh
+        65 rtl/peripherals/config/shared/config-shared.vh
+    66 rtl/peripherals/config/shared/parameter-defs.vh

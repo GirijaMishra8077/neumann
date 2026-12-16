@@ -1,0 +1,21 @@
+Module Name,Module Type,Port Name,Direction,Width,Index,Comment Source,Comment 
+neumann_soc,Top_Level,clk_i,INPUT,1,-,module port,core clock gates (0 = none, FPGA)
+neumann_soc,Top_Level,rst_ni,INPUT,1,-,-,-
+neumann_soc,Top_Level,test_en_i,INPUT,1,-,module port,DFT: clock-gate enable / reset b...
+neumann_soc,Top_Level,fetch_enable_i,INPUT,1,-,module port,1: core starts fetching after re...
+neumann_soc,Top_Level,dbg_rx_i,INPUT,1,-,module port,UART debug link (our debug unit)
+neumann_soc,Top_Level,dbg_tx_o,OUTPUT,1,-,-,-
+neumann_soc,Top_Level,dbg_halted_o,OUTPUT,1,-,module port,core halted by debug (LED)
+neumann_soc,Top_Level,uart_rx_i,INPUT,1,-,module port,application UART (Wally 16550)
+neumann_soc,Top_Level,uart_tx_o,OUTPUT,1,-,-,-
+neumann_soc,Top_Level,gpio_i,INPUT,32,[31:0],module port,GPIO
+neumann_soc,Top_Level,gpio_o,OUTPUT,32,[31:0],-,-
+neumann_soc,Top_Level,gpio_oe_o,OUTPUT,32,[31:0],-,-
+neumann_soc,Top_Level,spi_miso_i,INPUT,1,-,module port,SPI master (boot flash)
+neumann_soc,Top_Level,spi_mosi_o,OUTPUT,1,-,-,-
+neumann_soc,Top_Level,spi_cs_o,OUTPUT,4,[3:0],-,-
+neumann_soc,Top_Level,spi_sck_o,OUTPUT,1,-,-,-
+neumann_soc,Top_Level,sdc_miso_i,INPUT,1,-,module port,SDC = Wally's 2nd SPI master (SD...
+neumann_soc,Top_Level,sdc_mosi_o,OUTPUT,1,-,-,-
+neumann_soc,Top_Level,sdc_cs_o,OUTPUT,4,[3:0],-,-
+neumann_soc,Top_Level,sdc_sck_o,OUTPUT,1,-,-,-

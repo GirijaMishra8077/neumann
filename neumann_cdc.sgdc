@@ -5,7 +5,7 @@ current_design neumann_soc
 clock -name clk_i -domain d_core -period 20
 
 # Virtual clock for the outside world (async serial / GPIO inputs).
-clock -name v_ext -domain d_ext -tag v_ext
+clock -tag v_ext -domain d_ext 
 
 # Active-low async reset; rst_sync makes it synchronous de-assert inside.
 reset -name rst_ni -value 0

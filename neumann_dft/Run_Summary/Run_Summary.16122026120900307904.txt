@@ -1,0 +1,18 @@
+Date Created     : 16-12-2026 12:09:00
+SpyGlass Version : SpyGlass_vW-2024.09-SP2-8
+Project Name     : neumann_dft
+Goal Name        : dft/dft_scan_ready
+Scenario Name    : default_scenario
+Top              : neumann_soc
+
+Message Summary
+Severity   Non-Waived  Waived
+FATAL           0         0
+ERROR           0         0
+WARNING         5         0
+INFO           32         0
+
+-dashboard_data sync_crossings 
+-dashboard_data stuck_at_fault 99.9%
+-dashboard_data stuck_at_test 100.0%
+-dashboard_data scannable_flops 100.0%

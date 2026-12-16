@@ -1,0 +1,100 @@
+#x HLBEGIN S.1
+#x {{COLOR=>1;}}
+#x 266 { @@n 2 a 0 @@p 2 a 0 }
+#x HLEND
+#x HLBEGIN S.2
+#x {{COLOR=>1;}}
+#x 266 { @@n 3 a 0 @@p 3 a 0 }
+#x HLEND
+#x HLBEGIN S.3
+#x {{COLOR=>1;}}
+#x 266 { @@n 6 a 0 @@p 6 a 0 }
+#x HLEND
+#x HLBEGIN S.4
+#x {{COLOR=>1;}}
+#x 266 { @@n 8 a 0 @@p 8 a 0 }
+#x HLEND
+#x HLBEGIN S.5
+#x {{COLOR=>1;}}
+#x 266 { @@n 10 a 0 @@p 10 a 0 }
+#x HLEND
+#x HLBEGIN S.6
+#x {{COLOR=>1;}}
+#x 266 { @@n 43 a 0 @@p 43 a 0 }
+#x HLEND
+#x HLBEGIN S.7
+#x {{COLOR=>1;}}
+#x 266 { @@n 108 a 0 @@p 108 a 0 }
+#x HLEND
+#x HLBEGIN S.8
+#x {{COLOR=>1;}}
+#x 266 { @@n 111 a 0 @@p 111 a 0 }
+#x HLEND
+#x HLBEGIN S.9
+#x {{COLOR=>1;}}
+#x 266 { @@n 116 a 0 @@p 116 a 0 }
+#x HLEND
+#x HLBEGIN S.10
+#x {{COLOR=>1;}}
+#x 266 { @@n 119 a 0 @@p 119 a 0 }
+#x HLEND
+#x HLBEGIN S.11
+#x {{COLOR=>1;}{COLOR=>2;}{COLOR=>3;}{COLOR=>4;}}
+#x !{-8 0 0 -4 1 0}
+#x 266 { @@d 0 { @@t0 7 1 0 @@t1 3 1 0 } @@d 1 { @@d 1 { @@d 0 { @@d 0 {
+#x @@i 1074 a 1 @@i 1186 a 2 @@t1 0 1186 3 @@t1 1 1074 0 @@t1 2 1074 1 } } } }
+#x @@d 2 { @@i 301 a 0 @@i 300 a 0 @@i 284 a 0 @@i 644 a 3 @@t0 0 644 3
+#x @@t0 1 301 0 @@t0 2 301 1 @@t0 3 300 0 @@t0 4 300 1 @@t0 5 284 0 @@t0 6 284 1
+#x } }
+#x HLEND
+#x HLBEGIN S.12
+#x {{COLOR=>1;}{COLOR=>2;}{COLOR=>3;}{COLOR=>4;}}
+#x !{-10 0 0 -4 1 0}
+#x 266 { @@p0 9 1 @@p1 3 1 @@d 0 { @@i 1 a 0 @@i 0 a 1 @@i 2 a 2 @@t0 7 1 0
+#x @@t0 8 1 2 @@t1 0 2 3 @@t1 1 0 0 @@t1 2 0 1 } @@d 2 { @@i 301 a 0 @@i 300 a 0
+#x @@i 284 a 0 @@i 644 a 3 @@t0 0 644 3 @@t0 1 301 0 @@t0 2 301 1 @@t0 3 300 0
+#x @@t0 4 300 1 @@t0 5 284 0 @@t0 6 284 1 } }
+#x HLEND
+#x HLBEGIN S.13
+#x {{COLOR=>3;}{COLOR=>1;}{COLOR=>1;TEXT=>1;}}
+#x !{2 1 0}
+#x 266.7.1 { @@d 0 { @@i 171 a 0 @@t 171 3 a 2 @@t0 0 171 3 @@t0 1 171 3 } }
+#x HLEND
+#x HLBEGIN S.14
+#x {{COLOR=>3;}{COLOR=>1;}{COLOR=>1;TEXT=>1;}}
+#x !{2 1 0}
+#x 266.8 { @@d 4 { @@d 0 { @@i 0 a 0 @@t 0 3 a 2 @@t0 0 0 3 @@t0 1 0 3 } } }
+#x HLEND
+#x HLBEGIN S.15
+#x {{COLOR=>3;}{COLOR=>1;}{COLOR=>1;TEXT=>1;}}
+#x !{2 1 0}
+#x 266.7.0 { @@d 4 { @@d 0 { @@i 0 a 0 @@t 0 3 a 2 @@t0 0 0 3 @@t0 1 0 3 } } }
+#x HLEND
+#x HLBEGIN S.16
+#x {{COLOR=>3;}{COLOR=>1;}{COLOR=>1;TEXT=>1;}}
+#x !{8 1 0}
+#x 266.7.7 { @@d 6 { @@i 133 a 0 @@i 20 a 1 @@i 21 a 1 @@i 23 a 1 @@t 133 3 a 2
+#x @@t0 0 20 1 @@t0 1 20 1 @@t0 2 20 0 @@t0 3 21 1 @@t0 4 21 0 @@t0 5 23 1
+#x @@t0 6 23 0 @@t0 7 133 3 } }
+#x HLEND
+#x HLBEGIN S.17
+#x {{COLOR=>3;}{COLOR=>1;}{COLOR=>1;TEXT=>1;}}
+#x !{8 1 0}
+#x 266.7.6 { @@d 6 { @@i 133 a 0 @@i 20 a 1 @@i 21 a 1 @@i 23 a 1 @@t 133 3 a 2
+#x @@t0 0 20 1 @@t0 1 20 1 @@t0 2 20 0 @@t0 3 21 1 @@t0 4 21 0 @@t0 5 23 1
+#x @@t0 6 23 0 @@t0 7 133 3 } }
+#x HLEND
+#x HLBEGIN S.18
+#x {{COLOR=>3;}{COLOR=>1;}{COLOR=>1;TEXT=>1;}}
+#x !{8 1 0}
+#x 266.7.7 { @@d 3 { @@i 137 a 0 @@i 19 a 1 @@i 22 a 1 @@i 24 a 1 @@t 137 3 a 2
+#x @@t0 0 19 1 @@t0 1 19 1 @@t0 2 19 0 @@t0 3 22 1 @@t0 4 22 0 @@t0 5 24 1
+#x @@t0 6 24 0 @@t0 7 137 3 } }
+#x HLEND
+#x HLBEGIN S.19
+#x {{COLOR=>3;}{COLOR=>1;}{COLOR=>1;TEXT=>1;}}
+#x !{8 1 0}
+#x 266.7.6 { @@d 3 { @@i 137 a 0 @@i 19 a 1 @@i 22 a 1 @@i 24 a 1 @@t 137 3 a 2
+#x @@t0 0 19 1 @@t0 1 19 1 @@t0 2 19 0 @@t0 3 22 1 @@t0 4 22 0 @@t0 5 24 1
+#x @@t0 6 24 0 @@t0 7 137 3 } }
+#x HLEND
