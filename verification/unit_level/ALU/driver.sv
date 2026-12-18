@@ -1,24 +1,31 @@
+
 class driver;
 
     virtual alu_if vif;
     mailbox #(transaction) gen2drv;
     int drv_count = 0;
+    event drv_done;
 
     function new(virtual alu_if vif, mailbox #(transaction) gen2drv);
         this.vif     = vif;
         this.gen2drv = gen2drv;
     endfunction
 
-    task run();
+    task run(int expected_count);
         transaction tr;
-        forever begin
+
+        repeat (expected_count) begin
             gen2drv.get(tr);
             @(vif.drv_cb);
+
             vif.drv_cb.operator_i  <= tr.operator;
             vif.drv_cb.operand_a_i <= tr.operand_a;
             vif.drv_cb.operand_b_i <= tr.operand_b;
+
             drv_count++;
         end
+
+        -> drv_done;
     endtask
 
 endclass

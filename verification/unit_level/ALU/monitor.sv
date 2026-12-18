@@ -1,9 +1,11 @@
+
 class monitor;
 
     virtual alu_if vif;
     mailbox #(transaction) mon2scb;
     mailbox #(transaction) mon2cov;
     int mon_count = 0;
+    event mon_done;
 
     function new(virtual alu_if vif,
                  mailbox #(transaction) mon2scb,
@@ -13,10 +15,15 @@ class monitor;
         this.mon2cov = mon2cov;
     endfunction
 
-    task run();
+    task run(int expected_count);
         transaction tr;
-        forever begin
+
+        // Skip the initial sample before the first driver transaction.
+        @(vif.mon_cb);
+
+        repeat (expected_count) begin
             @(vif.mon_cb);
+
             tr = new();
             tr.operator          = vif.mon_cb.operator_i;
             tr.operand_a         = vif.mon_cb.operand_a_i;
@@ -28,8 +35,11 @@ class monitor;
 
             mon2scb.put(tr.copy());
             mon2cov.put(tr.copy());
+
             mon_count++;
         end
+
+        -> mon_done;
     endtask
 
 endclass

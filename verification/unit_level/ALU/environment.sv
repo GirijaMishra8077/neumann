@@ -1,3 +1,4 @@
+
 class environment;
 
     generator     gen;
@@ -12,6 +13,8 @@ class environment;
 
     event gen_done;
     virtual alu_if vif;
+
+    int expected_count;
 
     function new(virtual alu_if vif);
         this.vif = vif;
@@ -28,24 +31,30 @@ class environment;
     endfunction
 
     task run();
+
+        expected_count = gen.op_list.size() * (49 + gen.num_per_op);
+
+        $display("Expected transactions = %0d", expected_count);
+
         fork
             gen.run();
-            drv.run();
-            mon.run();
-            scb.run();
-            cov.run();
-        join_none
+            drv.run(expected_count);
+            mon.run(expected_count);
+            scb.run(expected_count);
+            cov.run(expected_count);
+        join
 
-        @(gen_done);
-        
-        wait(gen2drv.num() == 0);
-        
-        wait(mon2scb.num() == 0);
-
-        repeat (10) @(posedge vif.clk);
+        $display("========== COMPONENT COUNTS ==========");
+        $display("Generated  = %0d", expected_count);
+        $display("Driven     = %0d", drv.drv_count);
+        $display("Monitored  = %0d", mon.mon_count);
+        $display("Scoreboard = %0d", scb.checked_count);
+        $display("Coverage   = %0d", cov.sample_count);
+        $display("======================================");
 
         scb.report();
         cov.report();
+
     endtask
 
 endclass

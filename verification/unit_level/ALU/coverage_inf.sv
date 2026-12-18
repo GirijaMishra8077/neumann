@@ -1,3 +1,4 @@
+
 class coverage_inf;
 
     mailbox #(transaction) mon2cov;
@@ -5,6 +6,8 @@ class coverage_inf;
     bit [5:0]  s_op;
     bit [31:0] s_a, s_b;
     bit        s_cmp, s_eq;
+
+    int sample_count = 0;
 
     covergroup cg;
         option.per_instance = 1;
@@ -21,23 +24,48 @@ class coverage_inf;
             bins slts={`ALU_SLTS}; bins sltu={`ALU_SLTU};
             bins slets={`ALU_SLETS}; bins sletu={`ALU_SLETU};
         }
+
         cp_a : coverpoint s_a {
-            bins zero={32'h0}; bins one={32'h1}; bins ones={32'hFFFF_FFFF};
-            bins maxp={32'h7FFF_FFFF}; bins minn={32'h8000_0000};
+            bins zero={32'h0};
+            bins one={32'h1};
+            bins ones={32'hFFFF_FFFF};
+            bins maxp={32'h7FFF_FFFF};
+            bins minn={32'h8000_0000};
             bins mid=default;
         }
+
         cp_b : coverpoint s_b {
-            bins zero={32'h0}; bins one={32'h1}; bins ones={32'hFFFF_FFFF};
-            bins maxp={32'h7FFF_FFFF}; bins minn={32'h8000_0000};
+            bins zero={32'h0};
+            bins one={32'h1};
+            bins ones={32'hFFFF_FFFF};
+            bins maxp={32'h7FFF_FFFF};
+            bins minn={32'h8000_0000};
             bins mid=default;
         }
-        cp_sa : coverpoint s_a[31] { bins pos={0}; bins neg={1}; }
-        cp_sb : coverpoint s_b[31] { bins pos={0}; bins neg={1}; }
-        cp_cmp : coverpoint s_cmp { bins lo={0}; bins hi={1}; }
-        cp_eq  : coverpoint s_eq  { bins ne={0};  bins eq={1}; }
+
+        cp_sa : coverpoint s_a[31] {
+            bins pos={0};
+            bins neg={1};
+        }
+
+        cp_sb : coverpoint s_b[31] {
+            bins pos={0};
+            bins neg={1};
+        }
+
+        cp_cmp : coverpoint s_cmp {
+            bins lo={0};
+            bins hi={1};
+        }
+
+        cp_eq : coverpoint s_eq {
+            bins ne={0};
+            bins eq={1};
+        }
 
         x_op_cmp : cross cp_op, cp_cmp;
         x_sign   : cross cp_sa, cp_sb;
+
     endgroup
 
     function new(mailbox #(transaction) mon2cov);
@@ -45,21 +73,26 @@ class coverage_inf;
         cg = new();
     endfunction
 
-    task run();
+    task run(int expected_count);
         transaction tr;
-        forever begin
+
+        repeat (expected_count) begin
             mon2cov.get(tr);
+
             s_op  = tr.operator;
             s_a   = tr.operand_a;
             s_b   = tr.operand_b;
             s_cmp = tr.comparison_result;
             s_eq  = tr.is_equal_result;
+
             cg.sample();
+            sample_count++;
         end
     endtask
 
     function void report();
         $display("========== COVERAGE ==========");
+        $display(" Samples = %0d", sample_count);
         $display(" Functional coverage = %0.2f %%", cg.get_coverage());
         $display("==============================");
     endfunction
