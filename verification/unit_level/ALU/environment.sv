@@ -32,7 +32,8 @@ class environment;
 
     task run();
 
-        expected_count = gen.op_list.size() * (49 + gen.num_per_op);
+        expected_count = gen.op_list.size() *
+                         (gen.directed_count() + gen.num_per_op);
 
         $display("Expected transactions = %0d", expected_count);
 

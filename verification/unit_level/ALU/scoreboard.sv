@@ -10,7 +10,10 @@ class scoreboard;
         this.mon2scb = mon2scb;
     endfunction
 
-    function bit [31:0] ref_result(bit [5:0] op, bit [31:0] a, bit [31:0] b);
+    // Reference model for the main ALU result
+    function bit [31:0] ref_result(
+        bit [5:0] op, bit [31:0] a, bit [31:0] b
+    );
         logic signed [31:0] sa = a;
         logic signed [31:0] sb = b;
         logic [4:0] sh = b[4:0];
@@ -48,6 +51,25 @@ class scoreboard;
         endcase
     endfunction
 
+    // Reference model for the shared adder output
+    function bit [31:0] ref_adder_result(
+        bit [5:0] op, bit [31:0] a, bit [31:0] b
+    );
+        case (op)
+            `ALU_SUB,
+            `ALU_EQ, `ALU_NE,
+            `ALU_GTU, `ALU_GEU, `ALU_LTU, `ALU_LEU,
+            `ALU_GTS, `ALU_GES, `ALU_LTS, `ALU_LES,
+            `ALU_SLTS, `ALU_SLTU,
+            `ALU_SLETS, `ALU_SLETU:
+                ref_adder_result = a - b;
+
+            default:
+                ref_adder_result = a + b;
+        endcase
+    endfunction
+
+    // Reference model for comparison output
     function bit ref_cmp(bit [5:0] op, bit [31:0] a, bit [31:0] b);
         logic signed [31:0] sa = a;
         logic signed [31:0] sb = b;
@@ -71,6 +93,7 @@ class scoreboard;
         endcase
     endfunction
 
+    // Identify comparison operations
     function bit is_cmp_op(bit [5:0] op);
         case (op)
             `ALU_EQ, `ALU_NE, `ALU_GTU, `ALU_GEU,
@@ -83,18 +106,33 @@ class scoreboard;
         endcase
     endfunction
 
+    // Scoreboard execution
     task run(int expected_count);
         transaction tr;
+        bit [31:0] exp_adder;
+        bit exp_equal;
 
         repeat (expected_count) begin
             mon2scb.get(tr);
 
-            tr.exp_result = ref_result(tr.operator, tr.operand_a, tr.operand_b);
-            tr.exp_cmp = ref_cmp(tr.operator, tr.operand_a, tr.operand_b);
+            tr.exp_result = ref_result(
+                tr.operator, tr.operand_a, tr.operand_b
+            );
 
+            tr.exp_cmp = ref_cmp(
+                tr.operator, tr.operand_a, tr.operand_b
+            );
+
+            exp_adder = ref_adder_result(
+                tr.operator, tr.operand_a, tr.operand_b
+            );
+
+            exp_equal = (exp_adder == 32'b0);
+
+            // Main result check
             if (tr.result !== tr.exp_result) begin
                 fail_count++;
-                $display("[SCB][FAIL] op=%0h a=%08h b=%08h got=%08h exp=%08h",
+                $display("[SCB][FAIL-RESULT] op=%0h a=%08h b=%08h got=%08h exp=%08h",
                          tr.operator, tr.operand_a, tr.operand_b,
                          tr.result, tr.exp_result);
             end
@@ -102,6 +140,23 @@ class scoreboard;
                 pass_count++;
             end
 
+            // Adder output check
+            if (tr.adder_result !== exp_adder) begin
+                fail_count++;
+                $display("[SCB][FAIL-ADDER] op=%0h a=%08h b=%08h got=%08h exp=%08h",
+                         tr.operator, tr.operand_a, tr.operand_b,
+                         tr.adder_result, exp_adder);
+            end
+
+            // Equality output check
+            if (tr.is_equal_result !== exp_equal) begin
+                fail_count++;
+                $display("[SCB][FAIL-EQUAL] op=%0h a=%08h b=%08h got=%b exp=%b",
+                         tr.operator, tr.operand_a, tr.operand_b,
+                         tr.is_equal_result, exp_equal);
+            end
+
+            // Comparison output check
             if (is_cmp_op(tr.operator) &&
                 (tr.comparison_result !== tr.exp_cmp)) begin
                 fail_count++;
@@ -114,6 +169,7 @@ class scoreboard;
         end
     endtask
 
+    // Final report
     function void report();
         $display("========== SCOREBOARD ==========");
         $display(" CHECKED=%0d PASS=%0d FAIL=%0d",
