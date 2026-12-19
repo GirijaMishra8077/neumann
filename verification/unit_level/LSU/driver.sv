@@ -21,6 +21,8 @@ class driver;
 
     task run();
         transaction tr;
+        bit is_misaligned;
+
         wait (vif.rst_n === 1'b1);
         @(vif.drv_cb);
         idle();
@@ -28,7 +30,12 @@ class driver;
         forever begin
             gen2drv.get(tr);
 
+            is_misaligned =
+                ((tr.dtype == 2'b00) && (tr.addr[1:0] != 2'b00)) ||
+                ((tr.dtype == 2'b01) && (tr.addr[1:0] == 2'b11));
+
             @(vif.drv_cb);
+
             vif.drv_cb.data_req_ex_i        <= 1'b1;
             vif.drv_cb.data_we_ex_i         <= tr.we;
             vif.drv_cb.data_type_ex_i       <= tr.dtype;
@@ -37,15 +44,23 @@ class driver;
             vif.drv_cb.data_sign_ext_ex_i   <= tr.sext;
             vif.drv_cb.adder_result_ex_i    <= tr.addr;
 
-            @(vif.drv_cb);
-            while (vif.drv_cb.data_gnt_i !== 1'b1) @(vif.drv_cb);
+            // Wait for first grant.
+            while (vif.drv_cb.data_gnt_i !== 1'b1)
+                @(vif.drv_cb);
 
             vif.drv_cb.data_req_ex_i <= 1'b0;
 
-            while (vif.drv_cb.data_valid_o !== 1'b1) @(vif.drv_cb);
+            // Prepare the second address before the second request.
+            if (is_misaligned)
+                vif.drv_cb.adder_result_ex_i <= tr.addr + 32'd4;
+
+            // Wait for final transaction completion.
+            while (vif.drv_cb.data_valid_o !== 1'b1)
+                @(vif.drv_cb);
 
             idle();
             drv_count++;
+
             @(vif.drv_cb);
         end
     endtask

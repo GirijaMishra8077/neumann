@@ -5,12 +5,13 @@ module lsu_top;
     import lsu_pkg::*;
 
     parameter int NUM_RAND_TXN = 500;
-    parameter int GNT_DELAY    = 1;
+    parameter int GNT_DELAY = 1;
     parameter int RVALID_DELAY = 1;
-    parameter time CLK_PERIOD  = 10ns;
+    parameter bit IMMEDIATE_GNT = 0;
+    parameter time CLK_PERIOD = 10ns;
 
     logic clk_src = 1'b0;
-    logic clk_en  = 1'b1;
+    logic clk_en = 1'b1;
     logic clk;
 
     always #(CLK_PERIOD/2) clk_src = ~clk_src;
@@ -22,6 +23,10 @@ module lsu_top;
     logic rst_n = 1'b0;
 
     lsu_if vif (.clk(clk), .rst_n(rst_n));
+
+    assign vif.data_gnt_i = IMMEDIATE_GNT
+                          ? vif.data_req_o
+                          : vif.data_gnt_mem;
 
     rv32i_load_store_unit dut (
         .clk                  (clk),
@@ -80,20 +85,20 @@ module lsu_top;
         $dumpvars(0, lsu_top);
 
         clk_en = 1'b1;
-        rst_n  = 1'b0;
+        rst_n = 1'b0;
         repeat (4) @(posedge clk);
         rst_n = 1'b1;
         repeat (2) @(posedge clk);
 
         begin
             test t;
-            t = new(vif, NUM_RAND_TXN, GNT_DELAY, RVALID_DELAY);
+            t = new(vif, NUM_RAND_TXN, GNT_DELAY,
+                    RVALID_DELAY, IMMEDIATE_GNT);
             t.run();
         end
 
         $finish;
     end
-
 
     initial begin
         #2000000;

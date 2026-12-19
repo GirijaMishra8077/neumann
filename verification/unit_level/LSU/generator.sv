@@ -12,7 +12,7 @@ class generator;
     task run();
         transaction tr;
 
-        for (int t = 0; t < 3; t++) begin
+        for (int t = 0; t < 4; t++) begin
             for (int off = 0; off < 4; off++) begin
                 for (int w = 0; w < 2; w++) begin
                     for (int s = 0; s < 2; s++) begin
