@@ -1,4 +1,6 @@
+
 `include "rv32i_defines.vh"
+
 class Id_Transaction;
     rand logic [31:0] next_instr;
     rand logic fetch_valid;
@@ -33,6 +35,7 @@ class Id_Transaction;
     logic dbg_req_i;
     logic dbg_stall_i;
     logic dbg_jump_req_i;
+
     logic ctrl_busy_o;
     logic core_ctrl_firstfetch_o;
     logic is_decoding_o;
@@ -74,13 +77,11 @@ class Id_Transaction;
     logic dbg_wb_cs;
     logic dbg_halt_id;
 
-    constraint c_kind
-    {
+    constraint c_kind {
         kind dist {[0:9] :/ 95, [10:11] :/ 5};
     }
 
-    constraint c_env
-    {
+    constraint c_env {
         fetch_valid dist {1 := 85, 0 := 15};
         branch_decision_i dist {1 := 50, 0 := 50};
         ex_ready_i dist {1 := 70, 0 := 30};
@@ -89,71 +90,107 @@ class Id_Transaction;
         dbg_reg_wreq_i dist {1 := 3, 0 := 97};
     }
 
+    function void init_control_inputs();
+        test_en_i       = 1'b0;
+        fetch_enable_i  = 1'b1;
+        irq_i           = 1'b0;
+        irq_id_i        = 5'b0;
+        m_irq_enable_i  = 1'b0;
+        lsu_load_err_i  = 1'b0;
+        lsu_store_err_i = 1'b0;
+        dbg_settings_i  = '0;
+        dbg_req_i       = 1'b0;
+        dbg_stall_i     = 1'b0;
+        dbg_jump_req_i  = 1'b0;
+    endfunction
+
     static function logic [31:0] make_instr(int unsigned kind);
-        logic [4:0]  rd, rs1, rs2;
-        logic [2:0]  f3;
+        logic [4:0] rd, rs1, rs2;
+        logic [2:0] f3;
         logic [11:0] imm;
         logic [31:0] r;
-        logic [2:0]  ops3[$];
+        logic [2:0] ops3[$];
+
         r   = $urandom();
         rd  = $urandom();
         rs1 = $urandom();
         rs2 = $urandom();
         imm = $urandom();
         f3  = $urandom();
+
         case (kind % 12)
             0: begin
-                ops3 = '{3'b000, 3'b001, 3'b010, 3'b011, 3'b100, 3'b101, 3'b110, 3'b111};
+                ops3 = '{3'b000, 3'b001, 3'b010, 3'b011,
+                         3'b100, 3'b101, 3'b110, 3'b111};
                 f3 = ops3[$urandom_range(0, 7)];
                 if (f3 == 3'b000 || f3 == 3'b101)
-                    return {($urandom_range(0, 1) ? 7'b0100000 : 7'b0000000), rs2, rs1, f3, rd, `OPCODE_OP};
+                    return {($urandom_range(0, 1) ? 7'b0100000 : 7'b0000000),
+                            rs2, rs1, f3, rd, `OPCODE_OP};
                 return {7'b0000000, rs2, rs1, f3, rd, `OPCODE_OP};
             end
+
             1: begin
-                if (f3 == 3'b001) return {7'b0000000, imm[4:0], rs1, f3, rd, `OPCODE_OPIMM};
-                if (f3 == 3'b101) return {($urandom_range(0, 1) ? 7'b0100000 : 7'b0000000), imm[4:0], rs1, f3, rd, `OPCODE_OPIMM};
+                if (f3 == 3'b001)
+                    return {7'b0000000, imm[4:0], rs1, f3, rd, `OPCODE_OPIMM};
+                if (f3 == 3'b101)
+                    return {($urandom_range(0, 1) ? 7'b0100000 : 7'b0000000),
+                            imm[4:0], rs1, f3, rd, `OPCODE_OPIMM};
                 return {imm, rs1, f3, rd, `OPCODE_OPIMM};
             end
+
             2: return {r[31:12], rd, `OPCODE_LUI};
             3: return {r[31:12], rd, `OPCODE_AUIPC};
+
             4: begin
                 ops3 = '{3'b000, 3'b001, 3'b010, 3'b100, 3'b101};
                 return {imm, rs1, ops3[$urandom_range(0, 4)], rd, `OPCODE_LOAD};
             end
-            5: return {imm[11:5], rs2, rs1, 1'b0, f3[1:0] == 2'b11 ? 2'b10 : f3[1:0], imm[4:0], `OPCODE_STORE};
+
+            5: return {imm[11:5], rs2, rs1, 1'b0,
+                       (f3[1:0] == 2'b11 ? 2'b10 : f3[1:0]),
+                       imm[4:0], `OPCODE_STORE};
+
             6: begin
                 ops3 = '{3'b000, 3'b001, 3'b100, 3'b101, 3'b110, 3'b111};
-                return {imm[11:5], rs2, rs1, ops3[$urandom_range(0, 5)], imm[4:0], `OPCODE_BRANCH};
+                return {imm[11:5], rs2, rs1,
+                        ops3[$urandom_range(0, 5)], imm[4:0], `OPCODE_BRANCH};
             end
+
             7: return {r[31:12], rd, `OPCODE_JAL};
             8: return {imm, rs1, 3'b000, rd, `OPCODE_JALR};
+
             9: begin
                 ops3 = '{3'b001, 3'b010, 3'b011, 3'b101, 3'b110, 3'b111};
-                return {($urandom_range(0, 3) == 0) ? 12'h300 : imm, rs1, ops3[$urandom_range(0, 5)], rd, `OPCODE_SYSTEM};
+                return {($urandom_range(0, 3) == 0) ? 12'h300 : imm,
+                        rs1, ops3[$urandom_range(0, 5)], rd, `OPCODE_SYSTEM};
             end
+
             10: begin
                 ops3 = '{3'b000, 3'b001, 3'b010, 3'b011};
                 case (ops3[$urandom_range(0, 3)])
-                    3'b000:  return 32'h0000_0073;
-                    3'b001:  return 32'h0010_0073;
-                    3'b010:  return 32'h3020_0073;
+                    3'b000: return 32'h0000_0073;
+                    3'b001: return 32'h0010_0073;
+                    3'b010: return 32'h3020_0073;
                     default: return 32'h1050_0073;
                 endcase
             end
+
             default: return r;
         endcase
     endfunction
 
     function void display(string tag="TX");
         $display("[%s] iv=%b instr=%h pc=%h exrdy=%b bd=%b mis=%b | dec=%b rdy=%b valid=%b wb=%b op=%h a=%h b=%h req=%b pcset=%b",
-                 tag, instr_valid_i, instr_rdata_i, pc_id_i, ex_ready_i, branch_decision_i, data_misaligned_i,
-                 is_decoding_o, id_ready_o, id_valid_o, dbg_wb_cs, alu_operator_ex_o, alu_operand_a_ex_o, alu_operand_b_ex_o,
-                 data_req_ex_o, pc_set_o);
+                 tag, instr_valid_i, instr_rdata_i, pc_id_i, ex_ready_i,
+                 branch_decision_i, data_misaligned_i, is_decoding_o,
+                 id_ready_o, id_valid_o, dbg_wb_cs, alu_operator_ex_o,
+                 alu_operand_a_ex_o, alu_operand_b_ex_o, data_req_ex_o, pc_set_o);
     endfunction
 
     function Id_Transaction do_copy();
         Id_Transaction copy;
         copy = new();
+
         copy.next_instr = this.next_instr;
         copy.fetch_valid = this.fetch_valid;
         copy.branch_decision_i = this.branch_decision_i;
@@ -169,6 +206,7 @@ class Id_Transaction;
         copy.regfile_wdata_ex_i = this.regfile_wdata_ex_i;
         copy.csr_rdata_i = this.csr_rdata_i;
         copy.kind = this.kind;
+
         copy.rst_n = this.rst_n;
         copy.test_en_i = this.test_en_i;
         copy.fetch_enable_i = this.fetch_enable_i;
@@ -186,6 +224,7 @@ class Id_Transaction;
         copy.dbg_req_i = this.dbg_req_i;
         copy.dbg_stall_i = this.dbg_stall_i;
         copy.dbg_jump_req_i = this.dbg_jump_req_i;
+
         copy.ctrl_busy_o = this.ctrl_busy_o;
         copy.core_ctrl_firstfetch_o = this.core_ctrl_firstfetch_o;
         copy.is_decoding_o = this.is_decoding_o;
@@ -226,6 +265,7 @@ class Id_Transaction;
         copy.perf_tbranch_o = this.perf_tbranch_o;
         copy.dbg_wb_cs = this.dbg_wb_cs;
         copy.dbg_halt_id = this.dbg_halt_id;
+
         return copy;
     endfunction
 endclass

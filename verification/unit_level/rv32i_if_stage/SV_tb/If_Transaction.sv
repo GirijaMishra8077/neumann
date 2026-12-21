@@ -1,4 +1,5 @@
 `include "rv32i_defines.vh"
+
 class If_Transaction;
     rand logic req_i;
     rand logic clear_instr_valid_i;
@@ -11,7 +12,7 @@ class If_Transaction;
     rand logic [31:0] dbg_jump_addr_i;
     rand logic halt_if_i;
     rand logic id_ready_i;
-    rand logic        instr_gnt_i;
+    rand logic instr_gnt_i;
     rand int unsigned lat;
 
     logic rst_n;
@@ -30,22 +31,34 @@ class If_Transaction;
     logic if_busy_o;
     logic perf_imiss_o;
 
-    constraint c_core
-    {
+    constraint c_core {
         req_i dist {1 := 95, 0 := 5};
         pc_set_i dist {1 := 5, 0 := 95};
         pc_set_i -> req_i;
         !req_i -> halt_if_i;
-        pc_mux_i dist {`PC_BOOT := 10, `PC_JUMP := 40, `PC_EXCEPTION := 25, `PC_ERET := 15, `PC_DBG_NPC := 10};
-        exc_pc_mux_i dist {`EXC_PC_ILLINSN := 30, `EXC_PC_ECALL := 30, `EXC_PC_IRQ := 30, `EXC_PC_LOAD := 10};
+
+        pc_mux_i dist {
+            `PC_BOOT := 10,
+            `PC_JUMP := 40,
+            `PC_EXCEPTION := 25,
+            `PC_ERET := 15,
+            `PC_DBG_NPC := 10
+        };
+
+        exc_pc_mux_i dist {
+            `EXC_PC_ILLINSN := 30,
+            `EXC_PC_ECALL := 30,
+            `EXC_PC_IRQ := 30,
+            `EXC_PC_LOAD := 10
+        };
+
         jump_target_ex_i[0] == 1'b0;
         halt_if_i dist {1 := 10, 0 := 90};
         id_ready_i dist {1 := 80, 0 := 20};
         clear_instr_valid_i dist {1 := 50, 0 := 50};
     }
 
-    constraint c_mem
-    {
+    constraint c_mem {
         instr_gnt_i dist {1 := 70, 0 := 30};
         lat dist {0 := 60, 1 := 25, [2:3] :/ 15};
     }
@@ -53,34 +66,132 @@ class If_Transaction;
     static function logic [31:0] mem_word(logic [31:0] addr);
         logic [31:0] h;
         logic [31:0] w;
+
+        logic [15:0] c_addi16sp;
+        logic [15:0] c_srli_zero;
+        logic [15:0] c_srai_zero;
+        logic [15:0] c_sub;
+        logic [15:0] c_and;
+        logic [15:0] c_or;
+        logic [15:0] c_slli_zero;
+        logic [15:0] c_jr_valid;
+        logic [15:0] c_jr_reserved;
+        logic [15:0] c_ebreak;
+        logic [15:0] c_ebreak_illegal;
+
+        c_addi16sp = {3'b011, 1'b0, 5'd2, 5'b00001, 2'b01};
+
+        c_srli_zero = {
+            3'b100, 1'b0, 2'b00, 3'b001,
+            5'b00000, 2'b01
+        };
+
+        c_srai_zero = {
+            3'b100, 1'b0, 2'b01, 3'b001,
+            5'b00000, 2'b01
+        };
+
+        c_sub = {
+            3'b100, 1'b0, 2'b11, 3'b001,
+            2'b00, 3'b010, 2'b01
+        };
+
+        c_and = {
+            3'b100, 1'b0, 2'b11, 3'b001,
+            2'b11, 3'b010, 2'b01
+        };
+
+        c_or = {
+            3'b100, 1'b0, 2'b11, 3'b001,
+            2'b10, 3'b010, 2'b01
+        };
+
+        c_slli_zero = {
+            3'b000, 1'b0, 5'd5,
+            5'b00000, 2'b10
+        };
+
+        c_jr_valid = {
+            3'b100, 1'b0, 5'd5,
+            5'b00000, 2'b10
+        };
+
+        c_jr_reserved = {
+            3'b100, 1'b0, 5'd0,
+            5'b00000, 2'b10
+        };
+
+        c_ebreak = {
+            3'b100, 1'b1, 5'b00000,
+            5'b00000, 2'b10
+        };
+
+        c_ebreak_illegal = {
+            3'b100, 1'b1, 5'b00000,
+            5'b00001, 2'b10
+        };
+
         h = {addr[31:2], 2'b00} * 32'h9E37_79B1;
         h = h ^ (h >> 15) ^ 32'h5bd1_e995;
+
         w = h * 32'h85EB_CA6B;
         w = w ^ (w >> 13);
-        if (h[3]) w[1:0]   = 2'b11;
-        if (h[7]) w[17:16] = 2'b11;
+
+        if (h[3])
+            w[1:0] = 2'b11;
+
+        if (h[7])
+            w[17:16] = 2'b11;
+
+        case ({addr[31:2], 2'b00})
+            32'h1000_0000:
+                w = {c_srli_zero, c_addi16sp};
+
+            32'h1000_0004:
+                w = {c_sub, c_srai_zero};
+
+            32'h1000_0008:
+                w = {c_jr_valid, c_and};
+
+            32'h1000_000C:
+                w = {c_ebreak, c_jr_reserved};
+
+            32'h1000_0010:
+                w = {c_slli_zero, 16'h0001};
+
+            32'h1000_0014:
+                w = {c_ebreak_illegal, c_or};
+
+            default: ;
+        endcase
+
         return w;
     endfunction
 
     function void legalize();
         if (pc_set_i)
             req_i = 1'b1;
+
         if (!req_i)
             halt_if_i = 1'b1;
+
         jump_target_ex_i[0] = 1'b0;
         lat = lat % 4;
     endfunction
 
     function void display(string tag="TX");
         $display("[%s] req=%b pcset=%b mux=%0d exc=%0d halt=%b rdy=%b clr=%b | ifv=%b pc_if=%h | idv=%b pc_id=%h instr=%h c=%b ill=%b | mreq=%b gnt=%b rv=%b",
-                 tag, req_i, pc_set_i, pc_mux_i, exc_pc_mux_i, halt_if_i, id_ready_i, clear_instr_valid_i,
-                 if_valid_o, pc_if_o, instr_valid_id_o, pc_id_o, instr_rdata_id_o, is_compressed_id_o, illegal_c_insn_id_o,
+                 tag, req_i, pc_set_i, pc_mux_i, exc_pc_mux_i,
+                 halt_if_i, id_ready_i, clear_instr_valid_i,
+                 if_valid_o, pc_if_o, instr_valid_id_o, pc_id_o,
+                 instr_rdata_id_o, is_compressed_id_o, illegal_c_insn_id_o,
                  instr_req_o, instr_gnt_i, instr_rvalid_i);
     endfunction
 
     function If_Transaction do_copy();
         If_Transaction copy;
         copy = new();
+
         copy.req_i = this.req_i;
         copy.clear_instr_valid_i = this.clear_instr_valid_i;
         copy.pc_set_i = this.pc_set_i;
@@ -94,6 +205,7 @@ class If_Transaction;
         copy.id_ready_i = this.id_ready_i;
         copy.instr_gnt_i = this.instr_gnt_i;
         copy.lat = this.lat;
+
         copy.rst_n = this.rst_n;
         copy.boot_addr_i = this.boot_addr_i;
         copy.instr_rvalid_i = this.instr_rvalid_i;
@@ -109,6 +221,8 @@ class If_Transaction;
         copy.if_valid_o = this.if_valid_o;
         copy.if_busy_o = this.if_busy_o;
         copy.perf_imiss_o = this.perf_imiss_o;
+
         return copy;
     endfunction
+
 endclass
