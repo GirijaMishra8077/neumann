@@ -1,0 +1,105 @@
+============================================================
+RV32I DEBUG UNIT - VERIFICATION EVIDENCE
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+DUT: rv32i_debug_unit
+Testbench top: Dbg_tb_top
+Simulator: QuestaSim 2023.4_5
+Seed: 42
+Configured random transactions: 2000
+Directed cycles: 177
+
+Generated transactions : 2177
+Driven transactions    : 2177
+Monitored transactions : 2186
+Scoreboard transactions: 2186
+
+Scoreboard PASS: 2186
+Scoreboard FAIL: 0
+Additional scoreboard counts:
+  Reads   : 788
+  Resumes : 42
+
+Test result: TEST PASSED
+Simulation errors: 0
+Simulation warnings: 0
+
+2. FUNCTIONAL COVERAGE
+----------------------
+Testbench functional coverage: 100.00%
+Covergroup bins: 39/39 (100%)
+Uncovered covergroup bins: 0
+Filtered instance coverage: 93.56%
+
+Coverpoints:
+  cp_target  : 4/4 (100%)
+  cp_dbg_reg : 5/5 (100%)
+  cp_dir     : 2/2 (100%)
+  cp_halted  : 2/2 (100%)
+  cp_halt_seq: 3/3 (100%)
+  cp_side    : 5/5 (100%)
+  cp_trap    : 2/2 (100%)
+
+Cross:
+  x_target_dir_halted: 16/16 (100%)
+
+DUT CODE COVERAGE:
+  Branches    : 83/84 (98.80%)
+  Conditions  : 9/10 (90.00%)
+  Expressions : 2/2 (100%)
+  Statements  : 118/118 (100%)
+  Toggles     : 704/714 (98.59%)
+
+Uncovered DUT items:
+  - One branch remains uncovered.
+  - dbg_resume input term at RTL line 238 is uncovered.
+
+FSM COVERAGE:
+  FSM: stall_cs
+  States: 3/3 (100%)
+  Transitions: 4/4 (100%)
+
+States:
+  RUNNING
+  HALT_REQ
+  HALT
+
+Transitions:
+  RUNNING -> HALT_REQ
+  HALT_REQ -> RUNNING
+  HALT_REQ -> HALT
+  HALT -> RUNNING
+
+3. ASSERTIONS AND DIRECTIVES
+----------------------------
+Assertion module: Dbg_Assertions
+Assertion instance: /Dbg_tb_top/dut/u_assert
+
+Assertions: 10/10 covered
+Assertion failures: 0
+
+Assertions:
+  a_rvalid
+  a_rvalid_only_after_gnt
+  a_gnt_needs_req
+  a_csr_write_two_cycles
+  a_stall_halted
+  a_halt_after_ack
+  a_halt_req
+  a_gpr_write_halted
+  a_jump_after_halted
+  a_state_legal
+
+Cover directives: 4/4 covered (100%)
+
+Directive hit counts:
+  c_halt   : 1051
+  c_csr_wr : 82
+  c_gpr_rd : 25
+  c_jump   : 11
+
+============================================================
+END OF RV32I DEBUG UNIT VERIFICATION EVIDENCE
+============================================================

@@ -1,0 +1,94 @@
+MODULE: rv32i_cs_registers
+SIMULATOR: Questa Sim-64 2023.4_5
+TOP: Csr_tb_top
+SEED: 42
+CONFIGURED RANDOM TRANSACTIONS: 2000
+DUT PARAMETER: N_PERF_CNT = 11
+
+============================================================
+1. BASELINE SIMULATION
+============================================================
+
+Generated transactions : 2430
+Driven transactions    : 2430
+Monitored transactions : 2436
+Scoreboard transactions: 2436
+
+Scoreboard total : 2436
+Scoreboard pass  : 2436
+Scoreboard fail  : 0
+CSR reads        : 1790
+
+Result: TEST PASSED
+Simulation errors: 0
+Simulation warnings: 0
+
+============================================================
+2. FUNCTIONAL AND RTL COVERAGE
+============================================================
+
+Testbench functional coverage: 100.00%
+
+Covergroup:
+  Total bins: 121
+  Covered bins: 121
+  Uncovered bins: 0
+  Coverage: 100.00%
+
+Coverpoints:
+  cp_addr : 20/20
+  cp_op   : 4/4
+  cp_exc  : 4/4
+  cp_mie  : 2/2
+  cp_sat  : 3/3
+
+Crosses:
+  x_addr_op : 80/80
+  x_exc_mie : 8/8
+
+DUT RTL coverage:
+  Branch coverage    : 61/66  (92.42%)
+  Condition coverage : 11/11  (100.00%)
+  Expression coverage: 10/10  (100.00%)
+  Statement coverage : 94/94  (100.00%)
+  Toggle coverage    : 624/772 (80.82%)
+
+Filtered instance coverage: 91.55%
+
+Uncovered RTL branch bins: 5
+Uncovered RTL toggle bins: 148
+
+FSM coverage: No FSM coverage result reported.
+
+============================================================
+3. ASSERTIONS AND COVER DIRECTIVES
+============================================================
+
+Assertion instance: /Csr_tb_top/dut/u_assert
+Assertion module: Csr_Assertions
+
+Assertion results:
+  a_save_mie       : Pass=1, Fail=0
+  a_save_mpie      : Pass=1, Fail=0
+  a_save_cause     : Pass=1, Fail=0
+  a_save_if_pc     : Pass=1, Fail=0
+  a_save_id_pc     : Pass=1, Fail=0
+  a_mret           : Pass=1, Fail=0
+  a_mtvec_ro       : Pass=1, Fail=0
+  a_no_x_read      : Pass=1, Fail=0
+  a_mstatus_mpp    : Pass=1, Fail=0
+
+Assertion coverage: 9/9 (100.00%)
+Assertion failures: 0
+
+Cover directives:
+  c_save  : 106 hits
+  c_mret  : 88 hits
+  c_sat   : 4 hits
+  c_csrrc : 360 hits
+
+Directive coverage: 4/4 (100.00%)
+
+============================================================
+END OF rv32i_cs_registers VERIFICATION EVIDENCE
+============================================================

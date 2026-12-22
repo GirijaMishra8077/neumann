@@ -1,0 +1,85 @@
+MODULE: rv32i_ex_block
+SIMULATOR: Questa Sim-64 2023.4_5
+TOP: Ex_tb_top
+SEED: 42
+CONFIGURED RANDOM TRANSACTIONS: 1000
+DIRECTED TRANSACTIONS: 5674
+
+============================================================
+1. BASELINE SIMULATION
+============================================================
+
+Generated transactions : 6674
+Driven transactions    : 6674
+Monitored transactions : 6674
+Scoreboard transactions: 6674
+
+Scoreboard total : 6674
+Scoreboard pass  : 6674
+Scoreboard fail  : 0
+
+Result: TEST PASSED
+Simulation errors: 0
+Simulation warnings: 0
+
+============================================================
+2. FUNCTIONAL AND RTL COVERAGE
+============================================================
+
+Testbench functional coverage: 100.00%
+
+Covergroup:
+  Total bins: 191
+  Covered bins: 191
+  Uncovered bins: 0
+  Coverage: 100.00%
+
+Coverpoints:
+  cp_op     : 22/22
+  cp_a      : 6/6
+  cp_b      : 5/5
+  cp_branch : 2/2
+  cp_lsu    : 4/4
+
+Crosses:
+  x_op_branch : 20/20
+  x_op_a      : 132/132
+
+Filtered instance coverage: 87.66%
+
+DUT RTL coverage:
+  Detailed branch/condition/expression/statement/toggle
+  percentages are not included in the supplied summary.
+
+FSM coverage: No FSM coverage result reported.
+
+============================================================
+3. ASSERTIONS AND COVER DIRECTIVES
+============================================================
+
+Assertion instance: /Ex_tb_top/dut/u_assert
+Assertion module: Ex_Assertions
+
+Assertion results:
+  a_jump_eq_adder   : Pass=1, Fail=0
+  a_ready_no_lsu    : Pass=1, Fail=0
+  a_ready_lsu       : Pass=1, Fail=0
+  a_add             : Pass=1, Fail=0
+  a_sub             : Pass=1, Fail=0
+  a_eq_branch       : Pass=1, Fail=0
+  a_ne_branch       : Pass=1, Fail=0
+  a_no_x_out        : Pass=1, Fail=0
+
+Assertion coverage: 8/8 (100.00%)
+Assertion failures: 0
+
+Cover directives:
+  c_stall    : 159 hits
+  c_lsu_done : 141 hits
+  c_taken    : 128 hits
+
+Directive coverage: 3/3 (100.00%)
+
+============================================================
+END OF rv32i_ex_block VERIFICATION EVIDENCE
+============================================================

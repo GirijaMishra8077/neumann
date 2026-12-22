@@ -1,0 +1,89 @@
+============================================================
+RV32I CONTROLLER - UNIT LEVEL VERIFICATION EVIDENCE
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+DUT              : rv32i_controller
+Testbench Top    : Ctrl_tb_top
+Simulator        : QuestaSim 2023.4_5
+Random Seed      : 42
+Configured Random Transactions : 2000
+Directed Stimulus Cycles       : 377
+
+Generated Transactions : 2377
+Driven Transactions    : 2377
+Monitored Samples      : 2383
+Scoreboard Samples     : 2383
+
+Scoreboard PASS : 2383
+Scoreboard FAIL : 0
+Regression      : TEST PASSED
+Simulation Errors   : 0
+Simulation Warnings : 0
+
+Note: Monitor and scoreboard recorded six more samples
+than the generator and driver transaction counts.
+
+2. FUNCTIONAL AND RTL COVERAGE
+------------------------------
+Testbench Functional Coverage : 100.00%
+
+DUT RTL CODE COVERAGE:
+Statement   : 141/142 (99.29%)
+Branch      : 75/76   (98.68%)
+Condition   : 21/24   (87.50%)
+Expression  : 11/11   (100.00%)
+Toggle      : 102/104 (98.07%)
+
+FSM COVERAGE:
+States      : 12/12 (100.00%)
+Transitions : 20/33 (60.60%)
+
+Uncovered meaningful transitions:
+- RESET -> DBG_SIGNAL
+- FIRST_FETCH -> IRQ_TAKEN
+
+Other uncovered transitions are reset-related transitions
+from the asynchronous reset assignment.
+
+Coverage-model limitation:
+The RTL declares 13 states, including DBG_WAIT_BRANCH.
+The functional covergroup defines only 12 states and omits
+DBG_WAIT_BRANCH. Therefore, 100% functional coverage applies
+only to the existing defined coverage bins.
+
+Additional uncovered DUT conditions:
+- irq_req_ctrl_i independently asserted at line 185.
+- dbg_stall_i asserted at line 202.
+- irq_enable_int deasserted at line 205.
+
+3. ASSERTIONS AND DIRECTIVES
+----------------------------
+Assertion Instance : /Ctrl_tb_top/dut/u_assert
+Assertion Properties Covered : 10/10
+Assertion Failures            : 0
+
+Assertions:
+- a_legal_state
+- a_reset_state
+- a_boot
+- a_irq_ack
+- a_irq_to_decode
+- a_save_onehot
+- a_mret_eret
+- a_dbg_ack
+- a_sleep_quiet
+- a_deassert_we
+
+Cover Directives : 4/4 (100.00%)
+
+Directive Hits:
+- c_sleep     : 25
+- c_dbg_sleep : 9
+- c_irq       : 50
+- c_boot      : 1
+
+============================================================
+END OF RV32I CONTROLLER VERIFICATION EVIDENCE
+============================================================

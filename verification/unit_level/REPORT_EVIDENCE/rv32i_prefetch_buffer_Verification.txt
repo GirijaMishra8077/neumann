@@ -1,0 +1,96 @@
+============================================================
+RV32I PREFETCH BUFFER - UNIT-LEVEL VERIFICATION EVIDENCE
+Simulator: QuestaSim 2023.4_5
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+Testbench: Pref_tb_top
+
+Generated transactions : 2744
+Driven transactions    : 2744
+Monitored transactions : 2757
+Scoreboard transactions: 2757
+Memory grants          : 1159
+Memory responses       : 1159
+
+Scoreboard total       : 2757
+PASS                   : 2757
+FAIL                   : 0
+
+TEST RESULT            : PASS
+Simulation errors      : 0
+Simulation warnings    : 0
+
+2. FUNCTIONAL COVERAGE
+----------------------
+Functional covergroup coverage : 100.00%
+Covered bins                  : 23/23
+Uncovered bins                : 0
+
+Coverpoints:
+  cp_branch      : 2/2   (100%)
+  cp_mem         : 3/3   (100%)
+  cp_rvalid      : 2/2   (100%)
+  cp_out         : 3/3   (100%)
+  cp_kind        : 4/4   (100%)
+  cp_branch_ctx  : 3/3   (100%)
+
+Cross:
+  x_req_gnt_rvalid : 6/6 (100%)
+
+Filtered instance coverage : 89.56%
+
+DUT rv32i_prefetch_buffer:
+  Branch coverage     : 37/37   (100%)
+  Condition coverage  : 6/6     (100%)
+  Expression coverage : 2/2     (100%)
+  Statement coverage  : 45/45   (100%)
+  Toggle coverage     : 222/344 (64.53%)
+
+FSM coverage:
+  States      : 4/4   (100%)
+  Transitions : 8/10  (80%)
+
+FSM states:
+  IDLE
+  WAIT_GNT
+  WAIT_RVALID
+  WAIT_ABORTED
+
+Uncovered FSM transitions:
+  WAIT_GNT -> IDLE
+  WAIT_ABORTED -> IDLE
+
+Submodule rv32i_fetch_fifo:
+  Branch coverage    : 32/32   (100%)
+  Statement coverage : 80/80   (100%)
+  Toggle coverage    : 240/336 (71.42%)
+
+3. ASSERTIONS AND COVER DIRECTIVES
+----------------------------------
+Assertion instance: /Pref_tb_top/dut/u_assert
+
+Assertions:
+  a_branch_needs_req : PASS
+  a_busy             : PASS
+  a_wait_gnt_req     : PASS
+  a_wait_gnt_addr    : PASS
+  a_branch_addr      : PASS
+  a_grant_next       : PASS
+  a_abort            : PASS
+  a_idle_quiet       : PASS
+
+Assertion coverage : 8/8 (100%)
+Assertion failures : 0
+
+Cover directives:
+  c_aborted  : 124 hits
+  c_wait_gnt : 433 hits
+  c_b2b      : 724 hits
+
+Directive coverage : 3/3 (100%)
+
+============================================================
+END OF PREFETCH BUFFER VERIFICATION EVIDENCE
+============================================================

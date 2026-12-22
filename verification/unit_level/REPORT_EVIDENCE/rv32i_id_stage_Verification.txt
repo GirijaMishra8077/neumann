@@ -1,0 +1,111 @@
+============================================================
+           RV32I ID STAGE UNIT-LEVEL VERIFICATION EVIDENCE
+============================================================
+
+Module: rv32i_id_stage
+Testbench: Id_tb_top
+Simulator: QuestaSim 2023.4_5
+Seed: 42
+
+------------------------------------------------------------
+1. BASELINE SIMULATION
+------------------------------------------------------------
+
+Source: sim/sim.log
+
+Requested random transactions: 2000
+Generated transactions: 3057
+Driven transactions: 3057
+Monitored transactions: 3068
+Scoreboard checked: 3068
+
+PASS: 3068
+FAIL: 0
+Scoreboard result: TEST PASSED
+
+Decoded transactions: 2182
+Register-file writes: 903
+Debug reads: 317
+Stall cycles: 674
+
+Simulation errors: 0
+Simulation warnings: 0
+
+Compilation errors: 0
+Compilation warnings: 1
+
+Warning: bind found in compilation unit scope.
+
+------------------------------------------------------------
+2. FUNCTIONAL COVERAGE
+------------------------------------------------------------
+
+Source: sim/id.ucdb
+Report: ID_Stage_Coverage_Output.txt
+
+Total Coverage By Instance (filtered view): 79.83%
+
+ID-stage DUT branch coverage:
+- Covered: 38/46
+- Uncovered: 8
+- Coverage: 82.60%
+
+Main controller FSM:
+- States covered: 10/12 (83.33%)
+- Transitions covered: 13/33 (39.39%)
+
+Uncovered main controller states:
+- DBG_SIGNAL_SLEEP
+- DBG_WAIT_SLEEP
+
+Main controller statement coverage:
+- Covered: 123/142
+- Coverage: 86.61%
+
+Interrupt controller FSM:
+- States: 3/3 (100%)
+- Transitions: 4/4 (100%)
+
+Interface coverage:
+- Statement coverage: 71/71 (100%)
+- Toggle coverage: 873/906 (96.35%)
+
+------------------------------------------------------------
+3. ASSERTIONS AND COVER DIRECTIVES
+------------------------------------------------------------
+
+Assertion instance:
+ /Id_tb_top/dut/u_assert
+
+Assertion coverage:
+- Total: 8
+- Covered: 8
+- Uncovered: 0
+- Failures: 0
+- Coverage: 100%
+
+Assertions:
+- a_valid_ready
+- a_clear
+- a_load_stall
+- a_jump_stall
+- a_wait_done
+- a_taken_branch
+- a_branch_redirect
+- a_no_x0_write
+
+Cover directives:
+- Total: 4
+- Covered: 4
+- Uncovered: 0
+- Coverage: 100%
+
+Directive hit counts:
+- c_load: 279
+- c_ex_wait: 183
+- c_taken: 73
+- c_dbg_wr: 111
+
+============================================================
+                    END OF EVIDENCE
+============================================================

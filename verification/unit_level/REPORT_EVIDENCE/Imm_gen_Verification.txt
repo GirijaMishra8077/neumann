@@ -1,0 +1,72 @@
+============================================================
+IMM_GEN UNIT-LEVEL VERIFICATION EVIDENCE
+Simulator: QuestaSim 2023.4_5
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+Baseline transaction count: 81
+Generated transactions:     81
+Driven transactions:        81
+Monitored transactions:     81
+Scoreboard checked:         81
+
+Scoreboard PASS:            81
+Scoreboard FAIL:             0
+Simulation result:           PASS
+Transaction accounting:     PASSED
+Simulation errors:            0
+Simulation warnings:          0
+Compilation errors:           0
+Compilation warnings:         0
+
+2. FUNCTIONAL AND DUT CODE COVERAGE
+-----------------------------------
+A. Functional coverage - 81-transaction baseline
+
+Covergroup coverage:         96.42%
+Covered bins:                140/141
+Uncovered bins:                1/141
+
+Coverpoint results:
+  cp_sel:                    16/16 (100%)
+  cp_sign:                    2/2  (100%)
+  cp_instr_pattern:           5/5  (100%)
+  cp_imm_sign:                2/2  (100%)
+  cp_imm_low2:                3/4  (75%)
+
+Uncovered bin:
+  cp_imm_low2.low_01          0 hits
+
+Cross coverage:
+  x_sel_pattern:             80/80 (100%)
+  x_sel_sign:                32/32 (100%)
+
+The simulation transcript displays 96.43%; the detailed
+coverage report records 96.42% (140/141 bins).
+
+B. DUT code coverage - separate 5,000-transaction run
+
+Branch coverage:              7/7  (100%)
+Statement coverage:           8/8  (100%)
+Toggle coverage:             64/64 (100%)
+
+Note: DUT code coverage above is from the separate
+5,000-transaction run. It is not combined with the
+81-transaction baseline results.
+
+3. ASSERTIONS AND COVER DIRECTIVES
+----------------------------------
+Explicit SVA assertion definitions: Not found in RTL/SV_TB.
+Explicit cover property directives:  Not found in RTL/SV_TB.
+
+Assertion pass/fail counts: Not applicable.
+Cover-directive results:    Not applicable.
+
+The scoreboard reports 81 PASS and 0 FAIL. This is
+functional scoreboard checking and is not counted as
+SVA assertion coverage.
+
+============================================================
+                    END OF EVIDENCE
+============================================================

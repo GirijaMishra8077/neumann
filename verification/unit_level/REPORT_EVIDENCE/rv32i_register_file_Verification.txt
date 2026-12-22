@@ -1,0 +1,97 @@
+============================================================
+RV32I REGISTER FILE - UNIT LEVEL VERIFICATION EVIDENCE
+============================================================
+
+DUT: rv32i_register_file
+Testbench Top: Reg_tb_top
+Simulator: QuestaSim 2023.4_5
+Seed: 42
+Requested Transactions: 1000
+Data Width: 32
+Register Count: 32
+
+------------------------------------------------------------
+1. BASELINE SIMULATION
+------------------------------------------------------------
+
+Generated Transactions : 12248
+Driven Transactions    : 12248
+Monitored Transactions : 12252
+Scoreboard Transactions: 12252
+
+Scoreboard Total       : 12252
+Scoreboard PASS        : 12252
+Scoreboard FAIL        : 0
+Unwritten Reads        : 89
+Reset Cycles           : 0
+
+Test Result            : TEST PASSED
+Simulation Errors      : 0
+Simulation Warnings    : 0
+
+------------------------------------------------------------
+2. FUNCTIONAL COVERAGE
+------------------------------------------------------------
+
+Testbench Functional Coverage : 99.88%
+Questa Covergroup Metric      : 99.87%
+Covergroup Bins               : 270/272
+Bin Hit Percentage            : 99.26%
+Filtered Instance Coverage    : 85.59%
+
+Covered coverage points:
+- cp_we
+- cp_test_en
+- cp_waddr
+- cp_raddr_a
+- cp_raddr_b
+- cp_wdata
+- cp_raw
+- cp_same_port
+- x_we_ten
+
+Cross Coverage:
+- x_we_ten       : 4/4 bins (100%)
+- x_waddr_wdata  : 158/160 bins (98.75%)
+
+Uncovered bins:
+- x_waddr_wdata: <x0, altA>
+- x_waddr_wdata: <x0, alt5>
+
+FSM Coverage:
+- Not applicable; no FSM coverage reported for this DUT.
+
+------------------------------------------------------------
+3. ASSERTIONS AND DIRECTIVES
+------------------------------------------------------------
+
+Assertion Coverage: 6/6 (100%)
+Assertion Failures: 0
+
+Assertions:
+1. a_x0_a
+2. a_x0_b
+3. a_write_read_a
+4. a_write_read_b
+5. a_same_addr_same_data
+6. a_no_write_hold
+
+All six assertions reported:
+- Failure Count: 0
+- Pass Count: 1
+
+Directive Coverage: 4/4 (100%)
+
+Cover Directives and Hits:
+- c_write_x0   : 820 hits
+- c_write_x31  : 190 hits
+- c_test_en_we : 21 hits
+- c_raw        : 3241 hits
+
+Coverage Utility:
+- Errors: 0
+- Warnings: 0
+
+============================================================
+END OF REGISTER FILE VERIFICATION EVIDENCE
+============================================================

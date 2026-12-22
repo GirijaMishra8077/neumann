@@ -1,0 +1,107 @@
+============================================================
+RV32I COMPRESSED DECODER - VERIFICATION EVIDENCE
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+DUT                 : rv32i_compressed_decoder
+Testbench top       : Cdec_tb_top
+Simulator           : QuestaSim 2023.4_5
+Random seed         : 42
+Configured NUMTXN   : 1000
+Exhaustive sweep    : 49,152 compressed encodings
+
+Generated           : 50,152
+Driven              : 50,152
+Monitored           : 50,152
+Scoreboard checked  : 50,152
+Scoreboard PASS     : 50,152
+Scoreboard FAIL     : 0
+Illegal instructions: 20,965
+
+Regression result   : PASS
+Simulation errors   : 0
+Simulation warnings : 0
+
+Compile diagnostics : 0 errors, 1 warning
+Warning             : bind found in compilation unit scope;
+                      Questa recommends -mfcu -cuname.
+
+2. FUNCTIONAL COVERAGE
+----------------------
+Testbench coverage summary : 100.00%
+
+Functional covergroup:
+  Total bins       : 91
+  Covered bins     : 91
+  Uncovered bins   : 0
+  Coverage         : 100.00%
+
+Coverpoints:
+  cp_quadrant      : 4/4
+  cp_funct3        : 8/8
+  cp_rd            : 3/3
+  cp_rs2           : 2/2
+  cp_illegal       : 2/2
+
+Cross coverage:
+  x_q_f3           : 24/24
+  x_q2_f3_rd_rs2   : 48/48
+
+RTL branch coverage:
+  Covered branches : 65/67
+  Uncovered        : 2
+  Coverage         : 97.01%
+
+Uncovered branch outcomes reported:
+  RTL line 158, branch item 1: 0 hits
+  RTL line 100, all-false/default outcome: 0 hits
+
+Filtered instance coverage: 91.24%
+
+FSM coverage:
+  No FSM coverage section reported for this DUT.
+
+3. ASSERTIONS AND DIRECTIVES
+----------------------------
+Assertion module : Cdec_Assertions
+Instance         : /Cdec_tb_top/dut/u_assert
+
+Assertions:
+  a_comp_flag      : 0 failures, 1 pass
+  a_passthrough    : 0 failures, 1 pass
+  a_out_32bit      : 0 failures, 1 pass
+  a_out_opcode     : 0 failures, 1 pass
+  a_reserved_q0    : 0 failures, 1 pass
+  a_no_x_out       : 0 failures, 1 pass
+
+Assertion summary:
+  Total assertions : 6
+  Passed           : 6
+  Failed           : 0
+  Assertion coverage: 100.00%
+
+Cover directives:
+  c_ebreak         : 1 hit
+  c_jr             : 35 hits
+  c_ill_q1         : 962 hits
+
+Directive summary:
+  Total directives : 3
+  Covered          : 3
+  Uncovered        : 0
+  Directive coverage: 100.00%
+
+============================================================
+END OF EVIDENCE
+============================================================
+
+Source files:
+  COMPRESSED_DECODER_BASELINE_RESULTS.txt
+  sim/sim.log
+  sim/coverage.txt
+  sim/cdec.ucdb
+  SV_tb/Cdec_Assertions.sv
+  SV_tb/Cdec_Coverage.sv
+  QuestaSim coverage report
+============================================================

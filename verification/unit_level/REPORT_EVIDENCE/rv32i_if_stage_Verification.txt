@@ -1,0 +1,107 @@
+============================================================
+          RV32I IF STAGE UNIT-LEVEL VERIFICATION EVIDENCE
+============================================================
+
+Module       : rv32i_if_stage
+Testbench    : If_tb_top
+Simulator    : QuestaSim 2023.4_5
+Coverage DB  : sim/if.ucdb
+
+------------------------------------------------------------
+1. BASELINE SIMULATION
+------------------------------------------------------------
+
+Source: sim/sim.log
+
+Generated transactions : 2571
+Driven transactions    : 2571
+Monitored transactions : 2584
+Scoreboard transactions: 2584
+
+PASS: 2584
+FAIL: 0
+
+Scoreboard result: TEST PASSED
+
+Instructions       : 1264
+Compressed         : 487
+PC sets            : 163
+Memory grants      : 1247
+Memory responses   : 1247
+
+Simulation errors  : 0
+Simulation warnings: 0
+
+------------------------------------------------------------
+2. FUNCTIONAL COVERAGE
+------------------------------------------------------------
+
+Source: sim/coverage.txt
+Coverage database: sim/if.ucdb
+
+Testbench functional coverage: 100.00%
+
+Total Coverage By Instance (filtered view): 91.33%
+
+IF-stage DUT branch coverage:
+- Covered: 27/28
+- Missed: 1
+- Coverage: 96.42%
+
+Prefetch buffer FSM:
+- States covered: 4/4 (100%)
+- Transitions covered: 8/10 (80%)
+
+Uncovered FSM transitions:
+- WAIT_GNT -> IDLE
+- WAIT_ABORTED -> IDLE
+
+Prefetch buffer statement coverage:
+- Covered: 45/45 (100%)
+
+Interface coverage:
+- Statement: 29/29 (100%)
+- Toggle: 555/628 (88.37%)
+
+Compressed decoder branch coverage:
+- Covered: 65/67
+- Coverage: 97.01%
+
+------------------------------------------------------------
+3. ASSERTIONS AND COVER DIRECTIVES
+------------------------------------------------------------
+
+Assertion instance:
+ /If_tb_top/dut/u_assert
+
+Assertion coverage:
+- Total: 9
+- Covered: 9
+- Failed: 0
+- Coverage: 100%
+
+Assertions:
+- a_req_low_halts
+- a_if_valid_cond
+- a_id_load
+- a_id_clear
+- a_id_hold
+- a_branch_on_set
+- a_imiss
+- a_busy
+- a_halfword_pc
+
+Cover directives:
+- Total: 3
+- Covered: 3
+- Uncovered: 0
+- Coverage: 100%
+
+Directive hit counts:
+- c_stall: 299
+- c_halt: 199
+- c_b2b: 435
+
+============================================================
+                    END OF EVIDENCE
+============================================================

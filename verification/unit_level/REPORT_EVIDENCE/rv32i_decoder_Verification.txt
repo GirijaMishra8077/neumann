@@ -1,0 +1,116 @@
+============================================================
+          RV32I DECODER UNIT-LEVEL VERIFICATION EVIDENCE
+============================================================
+
+Module: rv32i_decoder
+Testbench: Decoder_tb_top
+Simulator: QuestaSim 2023.4_5
+Baseline simulation seed: 2026
+
+------------------------------------------------------------
+1. BASELINE SIMULATION
+------------------------------------------------------------
+
+Source: sim/sim.log
+
+Generated transactions: 1000
+Driven transactions:    1000
+Monitored transactions: 1000
+Scoreboard transactions: 1000
+
+PASS: 1000
+FAIL: 0
+
+Scoreboard result: TEST PASSED
+
+Functional coverage reported by simulation: 100.00%
+
+Simulation errors: 0
+Simulation warnings: 0
+
+Compilation:
+Errors: 0
+Warnings: 1
+
+Compilation warning:
+'bind' found in compilation unit scope. Questa recommends
+-mfcu -cuname to ensure bind is elaborated.
+
+------------------------------------------------------------
+2. FUNCTIONAL COVERAGE
+------------------------------------------------------------
+
+Source: sim/sim.log
+
+Reported functional coverage: 100.00%
+
+The simulation log does not provide individual coverpoint,
+cross-coverage, or uncovered-bin details.
+
+No separate UCDB or standalone coverage report was found
+in the inspected sim directory.
+
+------------------------------------------------------------
+3. ASSERTIONS AND COVER DIRECTIVES
+------------------------------------------------------------
+
+Source: SV_tb/Decoder_Assertions.sv
+
+Assertion properties defined: 17
+
+Assertion property names:
+- a_no_x_out
+- a_sys_onehot
+- a_reg_offset_zero
+- a_deassert
+- a_illegal_c
+- a_misaligned
+- a_unknown_opcode
+- a_sys_only
+- a_csr_only
+- a_csr_status
+- a_mem_only
+- a_store_only
+- a_load_event
+- a_jump_only
+- a_branch_only
+- a_jal_jump
+- a_branch_target
+
+Cover properties defined: 18
+
+Cover property names:
+- c_lui
+- c_auipc
+- c_jal
+- c_jalr
+- c_branch
+- c_load
+- c_store
+- c_csr
+- c_mstatus
+- c_ecall
+- c_ebreak
+- c_mret
+- c_wfi
+- c_illegal
+- c_ill_c
+- c_load_ev
+- c_stall_j
+- c_mis_load
+
+Assertion instance lookup:
+Confirmed at /Decoder_tb_top/dut/u_assert
+
+Assertion pass/fail counts:
+Not available in the inspected simulation log.
+
+Cover directive hit counts:
+Not available in the inspected simulation log.
+
+The scoreboard PASS result is functional verification and
+is not an assertion pass count.
+
+============================================================
+                    END OF EVIDENCE
+============================================================

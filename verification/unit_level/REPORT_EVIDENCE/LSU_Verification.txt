@@ -1,0 +1,88 @@
+============================================================
+              LSU UNIT-LEVEL VERIFICATION EVIDENCE
+============================================================
+
+Simulator: QuestaSim
+Module: rv32i_load_store_unit
+Evidence sources: sim/sim_baseline.log,
+                  sim/coverage_baseline.txt,
+                  lsu_assertions.sv
+
+------------------------------------------------------------
+1. BASELINE SIMULATION
+------------------------------------------------------------
+
+Baseline simulation results from sim/sim_baseline.log:
+
+Logical transactions: 548
+PASS: 548
+FAIL: 0
+Result: PASS
+
+Functional coverage reported by the simulation: 100.00%
+FSM coverage reported by the simulation: 100.00%
+
+No transaction failures were reported in the baseline summary.
+
+Note: Other immediate-grant and delayed-grant runs are separate
+runs and are not combined with these baseline transaction counts.
+
+------------------------------------------------------------
+2. FUNCTIONAL COVERAGE
+------------------------------------------------------------
+
+Transaction covergroup (cg_txn):
+Total bins: 55
+Covered bins: 55
+Uncovered bins: 0
+Coverage: 100.00%
+
+Coverage points:
+- cp_type:       4/4   (100%)
+- cp_off:        4/4   (100%)
+- cp_we:         2/2   (100%)
+- cp_sext:       2/2   (100%)
+- cp_mis:        2/2   (100%)
+- cp_be:         9/9   (100%)
+
+Cross coverage:
+- x_type_off:    16/16 (100%)
+- x_type_we:      8/8  (100%)
+- x_type_sext:    8/8  (100%)
+
+DUT FSM coverage from coverage_baseline.txt:
+- FSM states:       5/5   (100%)
+- FSM transitions:  6/12  (50%)
+
+All five states were covered. Six FSM transitions remain
+uncovered in the DUT FSM coverage report.
+
+------------------------------------------------------------
+3. ASSERTIONS AND COVER DIRECTIVES
+------------------------------------------------------------
+
+Assertion definitions:
+- 12 SystemVerilog assertions are defined in lsu_assertions.sv.
+- Checks include legal FSM state, request stability, address
+  stability, grant/response protocol, byte enables, alignment,
+  valid response behavior, and output X/Z checks.
+
+Assertion coverage:
+- Total assertions: 12
+- Covered/exercised: 11
+- Uncovered/not exercised: 1
+- Assertion coverage: 91.66%
+- Assertion failures: 0
+
+Unexercised assertion:
+- a_idle_to_rvalid
+
+Cover directives:
+- Total cover directives: 6
+- Covered: 6
+- Uncovered: 0
+- Directive coverage: 100.00%
+
+============================================================
+                    END OF EVIDENCE
+============================================================

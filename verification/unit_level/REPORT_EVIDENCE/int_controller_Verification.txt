@@ -1,0 +1,92 @@
+============================================================
+INTERRUPT CONTROLLER — UNIT VERIFICATION EVIDENCE
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+Simulator       : QuestaSim 2023.4_5
+Top             : Controller_tb_top
+Seed            : 42
+
+Configured transactions : 1000
+Generated transactions  : 1000
+Driven transactions     : 1000
+Monitored transactions  : 1005
+Scoreboard transactions : 1005
+
+PASS : 1005
+FAIL : 0
+
+Result          : TEST PASSED
+Simulation Errors   : 0
+Simulation Warnings : 1
+
+2. FUNCTIONAL COVERAGE
+----------------------
+Reported functional coverage: 100.00%
+
+Coverpoints:
+- cp_irq
+- cp_mie
+- cp_irq_id
+- cp_hs
+- cp_req
+- cp_req_trans
+- cp_id_o
+
+Cross coverage:
+- x_irq_mie
+- x_req_hs
+
+FSM states:
+- IDLE
+- IRQ_PENDING
+- IRQ_DONE
+
+Individual bin-level coverage:
+Not available in the supplied results.
+
+RTL code coverage:
+Not collected.
+
+3. ASSERTIONS AND COVER DIRECTIVES
+----------------------------------
+Assertion properties defined: 11
+
+- a_reset
+- a_state_legal
+- a_req_eq_pending
+- a_no_x_out
+- a_idle_take
+- a_idle_stay
+- a_id_stable
+- a_pend_ack
+- a_pend_kill
+- a_pend_hold
+- a_done_idle
+
+Reported assertion failures in verification report: 0
+
+Cover properties defined: 8
+
+- c_idle
+- c_pending
+- c_done
+- c_ack_path
+- c_kill
+- c_ack_kill
+- c_masked
+- c_long_pend
+
+Individual assertion pass counts and cover-property
+hit counts: Not available.
+
+Compilation:
+Errors   : 0
+Warnings : 1
+
+Warning: bind found in compilation-unit scope.
+
+============================================================
+END OF EVIDENCE
+============================================================

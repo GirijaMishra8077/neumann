@@ -1,0 +1,88 @@
+============================================================
+RV32I FETCH FIFO - UNIT LEVEL VERIFICATION EVIDENCE
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+Testbench top       : Fifo_tb_top
+DUT                 : rv32i_fetch_fifo
+Simulator           : QuestaSim
+
+Generated           : 2669
+Driven              : 2669
+Monitored           : 2675
+Scoreboard total    : 2675
+Scoreboard PASS     : 2675
+Scoreboard FAIL     : 0
+
+Instruction count   : 1312
+Compressed count    : 464
+Clear count         : 104
+
+Regression result   : TEST PASSED
+Testbench coverage  : 100.00%
+Simulation errors   : 0
+Simulation warnings : 0
+
+2. FUNCTIONAL COVERAGE
+----------------------
+Functional covergroup:
+  Total bins        : 24
+  Covered bins      : 24
+  Uncovered bins    : 0
+  Coverage          : 100.00%
+
+Coverpoints and cross:
+  cp_clear          : 2/2   (100%)
+  cp_in             : 4/4   (100%)
+  cp_out            : 3/3   (100%)
+  cp_kind           : 4/4   (100%)
+  cp_stored         : 2/2   (100%)
+  cp_ready_trans    : 2/2   (100%)
+  x_kind_stored     : 7/7   (100%)
+
+DUT code coverage:
+  Branch            : 32/32   (100%)
+  Condition         : 2/2     (100%)
+  Expression        : 9/9     (100%)
+  Statement         : 80/80   (100%)
+  Toggle            : 268/402 (66.66%)
+
+Filtered instance coverage: 86.28%
+
+FSM coverage:
+  No FSM coverage section was reported in the supplied
+  coverage output.
+
+3. ASSERTIONS AND COVER DIRECTIVES
+----------------------------------
+Assertion module: Fifo_Assertions
+Instance        : /Fifo_tb_top/dut/u_assert
+
+Seven assertion properties:
+  a_ready
+  a_ordered
+  a_no_overflow
+  a_clear
+  a_hold
+  a_halfword
+  a_no_x
+
+Assertion results:
+  Assertions passed : 7
+  Assertions failed : 0
+  Assertion coverage: 7/7 (100%)
+
+Cover directives:
+  c_full      : 236 hits
+  c_bypass    : 219 hits
+  c_unaligned : 457 hits
+
+Directive coverage:
+  Covered   : 3/3
+  Uncovered : 0
+  Coverage  : 100%
+
+============================================================
+END OF RV32I FETCH FIFO VERIFICATION EVIDENCE
+============================================================

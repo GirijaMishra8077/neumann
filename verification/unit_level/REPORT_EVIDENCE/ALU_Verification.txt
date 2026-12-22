@@ -1,0 +1,60 @@
+============================================================
+ALU UNIT-LEVEL VERIFICATION EVIDENCE
+Simulator: QuestaSim 2023.4_5
+============================================================
+
+1. BASELINE SIMULATION
+----------------------
+Expected transactions : 6182
+Generated transactions: 6182
+Driven transactions   : 6182
+Monitored transactions: 6182
+Scoreboard transactions: 6182
+
+Scoreboard checked: 6182
+Passed            : 6182
+Failed            : 0
+Simulation status : PASS
+
+Simulator errors  : 0
+Simulator warnings: 0
+
+2. FUNCTIONAL COVERAGE
+----------------------
+Total covergroup coverage: 100.00%
+Total covergroup types   : 1
+
+Coverage model includes:
+- 22 ALU operations
+- Operand A and B corner-case bins
+- Positive and negative operand signs
+- Comparison and equality results
+- Shift amounts and shift operations
+- Signed and unsigned operand relationships
+- Operation/comparison cross coverage
+- Operand-sign cross coverage
+- Shift-operation/amount cross coverage
+
+Total functional coverage bins: 107/107
+Covered bins                  : 107
+Uncovered bins                : 0
+
+3. ASSERTIONS AND DIRECTIVES
+----------------------------
+Assertions defined: 15
+Assertions passed : 15
+Assertion failures: 0
+
+Cover directives:
+- c_add: 281 hits, Covered
+- c_sub: 281 hits, Covered
+- c_sll: 281 hits, Covered
+- c_lts: 281 hits, Covered
+
+Total directives: 4
+Covered directives: 4
+Directive coverage: 100.00%
+
+============================================================
+FINAL STATUS: PASS
+============================================================
