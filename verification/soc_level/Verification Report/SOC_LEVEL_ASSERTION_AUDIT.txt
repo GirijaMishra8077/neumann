@@ -1,0 +1,524 @@
+======================================================================
+             NEUMANN SoC-LEVEL VERIFICATION
+             ASSERTION AND DIRECTIVE AUDIT
+======================================================================
+
+Repository       : Neumann
+Verification     : SoC-Level
+Simulator        : Questa Sim-64 2023.4_5
+Audit Scope      : Six SoC-level regression suites
+Audit Type       : Source and Simulation-Log Inspection
+
+======================================================================
+1. OBJECTIVE
+======================================================================
+
+The objective of this audit is to identify and document the
+assertion-based and directive-based verification mechanisms
+implemented within the SoC-level verification environment.
+
+The inspection specifically investigates:
+
+1. SystemVerilog Assertions (SVA).
+2. Immediate assertions.
+3. Concurrent assertions.
+4. assert property statements.
+5. cover property statements.
+6. Assertion pass/fail reporting.
+7. Functional testbench checks.
+8. Simulation-log evidence of assertion execution.
+
+The purpose is to distinguish formal or assertion-based
+verification evidence from conventional procedural testbench
+checking and functional coverage.
+
+This distinction is important because successful regression
+execution does not, by itself, demonstrate that SVA properties
+or cover directives were executed.
+
+======================================================================
+2. INSPECTION SCOPE
+======================================================================
+
+The following six SoC-level verification suites were inspected:
+
+1. Test_via_sdc
+2. Test_boot_programs
+3. Test_arch
+4. Test_periph_irq
+5. Test_bus
+6. Test_random
+
+Source inspection covered files with the following extensions:
+
+    .sv  - SystemVerilog source files
+    .v   - Verilog source files
+    .py  - Python build and simulation runner scripts
+
+Simulation-log inspection covered:
+
+    .log
+    .txt
+
+The source search targeted assertion-related keywords,
+cover-property constructs, SVA references, error counters,
+functional error messages, and regression PASS/FAIL reporting.
+
+The audit is limited to the inspected SoC-level suites and
+their available source and simulation-log files.
+
+======================================================================
+3. SYSTEMVERILOG ASSERTION AND DIRECTIVE INSPECTION
+======================================================================
+
+The source inspection searched for:
+
+    assert
+    cover property
+    cover directive
+    directive
+    SVA
+
+No SystemVerilog assertion properties or cover-property
+directives were identified in the inspected test-suite sources.
+
+The inspection did not identify:
+
+    - assert property statements.
+    - cover property statements.
+    - Explicit SVA property definitions.
+    - Assertion pass/fail counters.
+    - Cover-property execution summaries.
+
+One occurrence of the keyword "assert" was found in:
+
+    Test_boot_programs/programs/gen_golden.py
+
+This is a Python assertion:
+
+    assert len(words) <= 64, name
+
+It checks the size of generated program data. It is a
+software-side generation check, not a SystemVerilog hardware
+assertion.
+
+Another occurrence was found in:
+
+    Test_via_sdc/tb/tb_sdc_boot.sv
+
+The testbench contains a procedural condition:
+
+    if (sdc_cs[0] !== 1'b1)
+
+This checks the SDC chip-select signal and increments the
+testbench error counter if the expected condition is violated.
+It is a functional procedural check, not an SVA property.
+
+======================================================================
+4. FUNCTIONAL CHECKING MECHANISMS IDENTIFIED
+======================================================================
+
+Although SVA properties were not identified, the inspected
+testbenches implement several functional checking mechanisms.
+
+These checks validate expected hardware and program behaviour
+during simulation.
+
+----------------------------------------------------------------------
+4.1 Test_via_sdc
+----------------------------------------------------------------------
+
+Source files inspected include:
+
+    Test_via_sdc/tb/tb_sdc_boot.sv
+    Test_via_sdc/run_questa.py
+    Test_via_sdc/run_verilator.py
+
+Functional checking mechanisms identified:
+
+    - Boot image loading and file-access checks.
+    - Program completion and timeout checks.
+    - Boot-status validation.
+    - Expected trap and failure-status validation.
+    - Golden-result comparison.
+    - Result-count validation.
+    - SDC chip-select signal validation.
+    - Detection of unexpected instruction fetches outside ROM.
+
+The testbench maintains an error counter.
+
+Detected errors increment the counter and produce an ERROR
+message. At the end of the test, the testbench reports:
+
+    RESULT: PASS
+
+when the error counter is zero, and:
+
+    RESULT: FAIL
+
+when one or more errors have been detected.
+
+The Questa runner reads the simulation output and aggregates
+the individual test results into a suite-level PASS/FAIL result.
+
+Assessment:
+
+    Procedural functional checking is present.
+    SVA assertion evidence was not identified.
+
+----------------------------------------------------------------------
+4.2 Test_boot_programs
+----------------------------------------------------------------------
+
+Source files inspected include:
+
+    Test_boot_programs/tb/tb_boot.sv
+    Test_boot_programs/run_questa.py
+    Test_boot_programs/run_verilator.py
+
+Functional checking mechanisms identified:
+
+    - Boot ROM image loading checks.
+    - Program completion and timeout detection.
+    - Debug-link response validation.
+    - Debug memory-write acknowledgement checking.
+    - Debug memory-read data checking.
+    - Mailbox-clearing validation.
+    - Golden-output comparison.
+    - Result-count validation.
+    - Boot-status validation.
+
+The testbench uses an error counter to record functional
+mismatches and unexpected behaviour.
+
+Golden results are compared against the values observed
+during simulation. Mismatches are reported and counted.
+
+The final test result is determined using the error counter:
+
+    errors == 0  : RESULT: PASS
+    errors != 0  : RESULT: FAIL
+
+The Questa and Verilator runners aggregate individual
+program and boot-configuration results.
+
+Assessment:
+
+    Procedural functional checking is present.
+    Golden-result checking is explicitly implemented.
+    SVA assertion evidence was not identified.
+
+----------------------------------------------------------------------
+4.3 Test_arch
+----------------------------------------------------------------------
+
+Source files inspected include:
+
+    Test_arch/tb/tb_arch.sv
+    Test_arch/run_questa.py
+    Test_arch/run_verilator.py
+
+Functional checking mechanisms identified:
+
+    - ROM image loading validation.
+    - Instruction-image loading validation.
+    - Program completion detection.
+    - Maximum-cycle timeout checking.
+    - Simulation completion status reporting.
+    - Per-test PASS/FAIL aggregation.
+
+The testbench checks whether the required program images
+are available and whether the program completes within
+the configured maximum cycle limit.
+
+The testbench emits completion or failure messages.
+The simulation runner evaluates the test outcomes and
+generates the suite-level PASS/FAIL summary.
+
+The runner supports execution with different clock-gating
+configurations.
+
+Assessment:
+
+    Program execution and timeout checking are present.
+    PASS/FAIL aggregation is performed by the simulation runner.
+    SVA assertion evidence was not identified.
+
+----------------------------------------------------------------------
+4.4 Test_periph_irq
+----------------------------------------------------------------------
+
+Source files inspected include:
+
+    Test_periph_irq/tb/tb_periph.sv
+    Test_periph_irq/run_questa.py
+    Test_periph_irq/run_verilator.py
+
+Functional checking mechanisms identified:
+
+    - ROM and instruction-image loading validation.
+    - Program completion and timeout detection.
+    - Golden-result comparison.
+    - Result-count validation.
+    - Error-counter-based functional checking.
+
+The testbench compares the observed results with the
+corresponding golden reference values.
+
+Mismatches and unexpected program behaviour increment
+the error counter.
+
+The final result is reported using:
+
+    RESULT: PASS
+    RESULT: FAIL
+
+The simulation runner aggregates the results across
+the peripheral and interrupt test programs.
+
+Assessment:
+
+    Procedural functional checking is present.
+    Golden-result comparison is implemented.
+    SVA assertion evidence was not identified.
+
+----------------------------------------------------------------------
+4.5 Test_bus
+----------------------------------------------------------------------
+
+Source files inspected include:
+
+    Test_bus/tb/tb_bus.sv
+    Test_bus/run_questa.py
+    Test_bus/run_verilator.py
+
+Functional checking mechanisms identified:
+
+    - Debug-link response validation.
+    - Memory-write acknowledgement checking.
+    - Memory-read data validation.
+    - Expected-value comparisons.
+    - Debug framing-error handling.
+    - Single-step program-counter movement checking.
+    - Golden-result comparison.
+    - Result-count validation.
+    - Program completion and timeout checking.
+
+The testbench checks expected debug and memory-interface
+behaviour and verifies that the observed values match
+the expected values.
+
+It also checks that a framing-error byte does not produce
+an unexpected response and that single-step operations
+result in the expected program-counter movement.
+
+Detected failures increment the error counter.
+
+The final test result is determined from the error counter.
+
+Assessment:
+
+    Procedural functional checking is present.
+    Debug and memory-interface behaviour is checked.
+    SVA assertion evidence was not identified.
+
+----------------------------------------------------------------------
+4.6 Test_random
+----------------------------------------------------------------------
+
+Source files inspected include:
+
+    Test_random/tb/tb_random.sv
+    Test_random/run_questa.py
+    Test_random/run_verilator.py
+    Test_random/run_spike.py
+
+Functional checking mechanisms identified:
+
+    - ROM image loading validation.
+    - Instruction-image loading validation.
+    - Program completion detection.
+    - Maximum-cycle timeout checking.
+    - Simulation outcome reporting.
+    - PASS/FAIL aggregation across random programs.
+
+The testbench checks whether the required program images
+are available and whether execution completes within
+the configured cycle limit.
+
+The Questa and Verilator runners aggregate the individual
+random-program results.
+
+The Spike runner also checks program outcomes against
+the expected signature-based results.
+
+Assessment:
+
+    Program execution and timeout checking are present.
+    Regression result aggregation is implemented.
+    SVA assertion evidence was not identified.
+
+======================================================================
+5. SIMULATION-LOG ASSERTION INSPECTION
+======================================================================
+
+The available simulation .log and .txt files within the
+six inspected suites were searched for assertion-related
+messages.
+
+The search included terms associated with:
+
+    - Assertion execution.
+    - Assertion pass/fail results.
+    - SVA.
+    - Property pass/fail reporting.
+
+Result:
+
+    No assertion-related matches were identified in the
+    inspected simulation .log and .txt files.
+
+Consequently, the inspected logs do not provide evidence
+of assertion execution summaries or assertion pass/fail
+counts.
+
+This finding is limited to the available and inspected
+simulation-log files.
+
+It does not establish that assertion-related information
+cannot exist in other files, external verification tools,
+or uninspected simulation configurations.
+
+======================================================================
+6. CONSOLIDATED AUDIT RESULTS
+======================================================================
+
++--------------------------------------+--------------------------+
+| Verification Item                   | Audit Finding            |
++--------------------------------------+--------------------------+
+| Six SoC-level suites inspected      | Yes                      |
+| Procedural testbench checks         | Identified               |
+| Error-counter checking              | Identified               |
+| Golden-result comparisons           | Identified in applicable |
+|                                      | suites                   |
+| Program timeout checks              | Identified               |
+| Debug and memory checks             | Identified in applicable |
+|                                      | suites                   |
+| Regression PASS/FAIL aggregation    | Identified               |
+| SystemVerilog assert property       | Not identified           |
+| SystemVerilog cover property        | Not identified           |
+| Explicit SVA property definitions   | Not identified           |
+| Assertion pass/fail counts          | Not available in         |
+|                                      | inspected logs           |
+| Cover-property results              | Not available in         |
+|                                      | inspected logs           |
++--------------------------------------+--------------------------+
+
+======================================================================
+7. DISTINCTION BETWEEN FUNCTIONAL CHECKING AND SVA
+======================================================================
+
+The SoC-level verification environment performs functional
+checking through procedural testbench code.
+
+Examples include:
+
+    - Comparing actual results with golden reference data.
+    - Checking expected boot and program status.
+    - Validating debug-link responses.
+    - Checking memory read and write operations.
+    - Detecting program timeouts.
+    - Checking expected peripheral and interrupt behaviour.
+    - Reporting errors through testbench counters.
+
+These mechanisms provide functional verification evidence.
+
+However, they should not be classified as SystemVerilog
+Assertions unless they are implemented using assertion
+constructs such as immediate assertions or concurrent
+assertion properties.
+
+Similarly, functional coverage collected through Questa
+coverage instrumentation is distinct from SVA cover-property
+directives.
+
+Therefore, the functional coverage results obtained from
+the separate SoC-level coverage regression must be reported
+independently from assertion and directive results.
+
+======================================================================
+8. AUDIT LIMITATIONS
+======================================================================
+
+The following limitations apply to this audit:
+
+1. The inspection was restricted to the six listed SoC-level
+   verification suites.
+
+2. Source searches covered .sv, .v, and .py files.
+
+3. Simulation-log searches covered available .log and .txt
+   files in the inspected suite directories.
+
+4. No separate assertion-specific regression or assertion
+   coverage report was identified during this inspection.
+
+5. The absence of matching source or log entries should not
+   be interpreted as proof that no assertions exist anywhere
+   else in the complete Neumann project.
+
+6. This audit does not establish assertion pass/fail counts
+   because no corresponding execution evidence was found.
+
+7. Functional coverage percentages must not be presented as
+   assertion coverage or cover-property completion.
+
+======================================================================
+9. FINAL CONCLUSION
+======================================================================
+
+The inspected Neumann SoC-level verification environment
+contains procedural functional checking across all six
+regression suites.
+
+The identified checking mechanisms include error counters,
+golden-result comparisons, program completion checks,
+timeout detection, debug-interface validation, memory
+checks, and test-runner PASS/FAIL aggregation.
+
+The source inspection did not identify explicit
+SystemVerilog Assertion properties or cover-property
+directives in the six inspected suites.
+
+The simulation-log inspection also did not identify
+assertion-specific execution results or pass/fail counts.
+
+Accordingly, the available evidence supports the following
+conclusion:
+
+    FUNCTIONAL TESTBENCH CHECKING:
+        PRESENT
+
+    REGRESSION PASS/FAIL REPORTING:
+        PRESENT
+
+    SVA ASSERTION DEFINITIONS:
+        NOT IDENTIFIED IN THE INSPECTED SCOPE
+
+    ASSERTION PASS/FAIL EXECUTION RESULTS:
+        NOT AVAILABLE IN THE INSPECTED LOGS
+
+    SVA COVER-PROPERTY DIRECTIVE RESULTS:
+        NOT AVAILABLE IN THE INSPECTED LOGS
+
+The SoC-level verification results should therefore be
+presented using the available simulation, functional
+checking, and functional coverage evidence.
+
+No assertion pass/fail percentages or cover-property
+completion percentages should be reported without
+additional supporting evidence.
+
+======================================================================
+                         END OF AUDIT
+======================================================================
